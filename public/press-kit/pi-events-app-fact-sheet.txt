@@ -4,10 +4,9 @@ Performance Interpreting | performanceinterpreting.co.uk
 
 ONE-LINE PITCH
 A free iOS and Android app that helps Deaf and hard of hearing
-audiences find every PI-delivered BSL/ISL interpreted live event
-in the UK and Ireland — each one staffed by NRCPD-registered
-interpreters — request access at events that do not yet have it,
-and use practical communication tools on the day.
+audiences find BSL/ISL interpreted live events in the UK and
+Ireland, request access at events that do not yet have it, and
+use practical communication tools on the day.
 
 AT A GLANCE
 - Product:       PI Events App
@@ -17,45 +16,49 @@ AT A GLANCE
 - App Store:     https://apps.apple.com/gb/app/pi-events/id6760933712
 - Google Play:   https://play.google.com/store/apps/details?id=uk.co.performanceinterpreting.app
 - Smart link:    performanceinterpreting.co.uk/get-app (detects device)
-- Coverage:      Every PI-delivered BSL/ISL event nationwide.
-                 Each one staffed by NRCPD-registered interpreters,
-                 many of them PI Academy graduates.
+- Coverage:      PI's BSL/ISL interpreted events in the UK and
+                 Ireland, with the interpreters named on
+                 PI-booked events. Events where the venue booked
+                 its own interpreter are marked as venue-arranged.
 - Languages:     British Sign Language (BSL), Irish Sign Language (ISL)
 - Built by:      Performance Interpreting
 - Founder:       Marie Pascall (born with unilateral deafness)
-- NRCPD:         Every PI interpreter is NRCPD-registered
+- Registration:  PI uses NRCPD-registered interpreters (UK) and
+                 RISLI-registered interpreters (Ireland)
 - Training arm:  PI Academy (in-house interpreter training)
 
 WHAT MAKES IT DIFFERENT FROM A GENERIC LISTINGS APP
-Every event in the app is one PI is delivering. That means every
-interpreter in the listing is NRCPD-registered, has been briefed
-by PI for the specific show, and meets the same professional bar
-PI applies at Wembley, Arsenal and the BBC. Many of those
-interpreters trained or are training through PI Academy — creating
-a continuous quality loop. For events PI does not deliver, the
+Events PI interprets show the interpreters' names, so audiences
+know who is interpreting before they book. PI uses NRCPD-registered
+interpreters in the UK and RISLI-registered interpreters in
+Ireland. Many of those interpreters trained or are training through
+PI Academy — creating a continuous quality loop. Where a venue has
+booked its own interpreter, the app marks the event as
+venue-arranged. For events with no interpreter booked, the
 Request an Interpreter feature is how audiences ask for access.
 
 KEY FEATURES
 1. Browse interpreted events
-   Every confirmed PI-delivered BSL/ISL event nationwide. Filter by
-   date, location, type and language.
+   PI's BSL/ISL interpreted events across the UK and Ireland.
+   Filter by date, location, type and language.
 
 2. Smart search
    Type-ahead fuzzy search across events, venues and categories.
 
 3. Request an interpreter
-   If an event has no interpreter booked, users submit a request
-   directly through the app. PI liaises with the organiser, and any
-   confirmed event is staffed by an NRCPD-registered interpreter.
+   If an event has no interpreter booked, users enter the event
+   name, venue and date, and the app writes the request email. It
+   goes to the venue's access team with PI copied in, or to PI when
+   the app has no contact for the venue, and PI contacts the venue.
 
 4. Know your rights
    Plain-English guide to the Equality Act 2010, the DDA 1995 and
    the Irish Equal Status Acts. No legal jargon.
 
-5. BSL and ISL videos on every screen
-   The app is BSL & ISL first by design — onboarding lets users pick
-   their preferred language before any English appears, and every
-   screen carries a signed video walkthrough.
+5. Signed BSL and ISL guides
+   The app is BSL & ISL first by design. Users choose BSL or ISL
+   when they first open it, and signed video guides show how to use
+   the app.
 
 6. Communication Tool Kit (in-app)
    For the moments when there isn't an interpreter. Pre-made cards
@@ -76,8 +79,8 @@ KEY FEATURES
    in their preferred sign language after an event.
 
 WHY THE APP EXISTS
-Performance Interpreting has delivered BSL/ISL access at over 600
-live events a year for more than a decade — for clients including
+Performance Interpreting has delivered BSL/ISL access at over 650
+live events a year for more than ten years — for clients including
 Arsenal, Wembley Stadium, The O2, Royal Albert Hall, Live Nation,
 Festival Republic, BBC, UEFA and the NFL.
 
@@ -85,7 +88,7 @@ Through all of that, one problem kept surfacing on the audience
 side: Deaf attendees could not find out which events had access in
 the first place. Information sat scattered across organiser sites,
 ticketing platforms and accessibility teams. The PI Events App
-pulls every PI-delivered event into one place, lets users request
+brings PI's interpreted events into one place, lets users request
 access at events that do not yet have it, and gives them practical
 tools to use on the day.
 
@@ -152,12 +155,13 @@ already been through."
 BOILERPLATE — ABOUT PERFORMANCE INTERPRETING
 Performance Interpreting is the UK and Ireland's leading provider
 of BSL and ISL access at live events. Founded by Marie Pascall and
-inducted into Signature's Hall of Fame, PI delivers over 600
+inducted into Signature's Hall of Fame, PI delivers over 650
 events a year across festivals, arenas, stadiums and Royal
 occasions, for clients including Arsenal, The O2, Wembley Stadium,
 Royal Albert Hall, Live Nation, Festival Republic, BBC, UEFA and
-the NFL. Every PI interpreter is NRCPD-registered, with many
-trained through PI Academy, the in-house training arm. The PI
+the NFL. PI uses NRCPD-registered interpreters in the UK and
+RISLI-registered interpreters in Ireland, with many trained
+through PI Academy, the in-house training arm. The PI
 Events App is a free consumer app and the front end of that
 pipeline — equal access for Deaf audiences at every live event.
 

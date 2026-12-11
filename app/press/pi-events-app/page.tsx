@@ -34,7 +34,7 @@ const demos: Demo[] = [
   {
     feature: "Browse interpreted events",
     caption:
-      "Every PI-delivered BSL and ISL event in the UK and Ireland in one place. Filter by category - concerts, sports, festivals, theatre, comedy, family, pride and more.",
+      "PI's BSL and ISL interpreted events across the UK and Ireland in one place. Filter by category - concerts, sports, festivals, theatre, comedy, family, pride and more.",
     cardMp4: "/press-kit/mp4/pi-events-browse-card.mp4",
   },
   {
@@ -46,7 +46,7 @@ const demos: Demo[] = [
   {
     feature: "Request an interpreter",
     caption:
-      "If an event has no interpreter booked, users submit a request directly through the app and PI liaises with the organiser to get access in place.",
+      "If an event has no interpreter booked, users enter the event, venue and date, and the app writes the request email. It goes to the venue's access team with PI copied in, or to PI when the app has no contact for the venue, and PI contacts the venue.",
     cardMp4: "/press-kit/mp4/pi-events-request-card.mp4",
   },
   {
@@ -62,16 +62,10 @@ const demos: Demo[] = [
     cardMp4: "/press-kit/mp4/pi-events-toolkit-card.mp4",
   },
   {
-    feature: "BSL & ISL videos on every screen",
+    feature: "Signed BSL & ISL guides",
     caption:
       "Every major section has a signed video walkthrough in BSL or ISL - not subtitles, the actual primary content. Marie Pascall signs the guidance herself.",
     cardMp4: "/press-kit/mp4/pi-events-videos-card.mp4",
-  },
-  {
-    feature: "Push notifications",
-    caption:
-      "Get told when new interpreted events are added near you, or for the artists and venues you follow. Late ticket releases surface through here too.",
-    cardMp4: "/press-kit/mp4/pi-events-notifications-card.mp4",
   },
 ];
 
@@ -79,7 +73,7 @@ const facts: { k: string; v: string }[] = [
   { k: "Product", v: "PI Events App" },
   { k: "Audience", v: "Deaf and hard of hearing audiences in the UK and Ireland" },
   { k: "Cost", v: "Free for end users on iOS and Android" },
-  { k: "Coverage", v: "Every PI-delivered BSL and ISL event in the UK and Ireland, with interpreter names shown on each listing" },
+  { k: "Coverage", v: "PI's BSL and ISL interpreted events in the UK and Ireland, with the interpreters named on PI-booked events" },
   { k: "Built by", v: "Performance Interpreting, with development partner Tailored Tools" },
   { k: "Languages", v: "British Sign Language (BSL) and Irish Sign Language (ISL)" },
   { k: "Notable feature", v: "BSL & ISL first onboarding plus an in-app Communication Tool Kit for moments when an interpreter is not present" },
@@ -158,7 +152,7 @@ export default function PiEventsAppPressKitPage() {
                 The pitch in one paragraph
               </p>
               <p className="text-lg leading-relaxed text-pi-ink/80">
-                The PI Events App is a free iOS and Android app that helps Deaf and hard of hearing audiences find every confirmed PI-delivered BSL and ISL interpreted live event in the UK and Ireland, request access at events that do not yet have it, and use a set of communication tools on the day - from a food and drink order builder to live speech-to-text. Every event in the app is staffed by NRCPD-registered interpreters - many of them PI Academy graduates - so audiences know the quality bar before they book. It is built by Performance Interpreting, the company that already delivers BSL at over 600 live events a year for clients including Arsenal, Wembley Stadium, Live Nation and the BBC. The app is BSL & ISL first by design: every screen has a signed video, and the onboarding flow lets users choose their preferred language before any English appears.
+                The PI Events App is a free iOS and Android app that helps Deaf and hard of hearing audiences find BSL and ISL interpreted live events in the UK and Ireland, request access at events that do not yet have it, and use a set of communication tools on the day - from a food and drink order builder to live speech-to-text. PI uses NRCPD-registered interpreters in the UK and RISLI-registered interpreters in Ireland - many of them PI Academy graduates. It is built by Performance Interpreting, the company that already delivers BSL at over 650 live events a year for clients including Arsenal, Wembley Stadium, Live Nation and the BBC. The app is BSL & ISL first by design: users choose BSL or ISL when they first open it, and signed video guides show how to use the app.
               </p>
               <p className="mt-4 text-sm font-semibold text-pi-ink/80">
                 Get the app:{" "}
@@ -190,7 +184,7 @@ export default function PiEventsAppPressKitPage() {
                 For over a decade Performance Interpreting has been the company organisers call when they want BSL access done properly - across the Live Nation and Festival Republic portfolios, at Royal events and state ceremonies, and through the partnership with Wembley Stadium that made BSL interpreting the default at every concert at the national stadium.
               </p>
               <p>
-                Through all of that, one problem kept surfacing on the audience side: finding out which events were interpreted was often harder than attending them. Listings lived in different places, in different formats, and rarely mentioned access at all. The PI Events App pulls every confirmed interpreted event into one place, lets users request access where it is missing, and gives them practical tools to use on the day.
+                Through all of that, one problem kept surfacing on the audience side: finding out which events were interpreted was often harder than attending them. Listings lived in different places, in different formats, and rarely mentioned access at all. The PI Events App brings PI&apos;s interpreted events into one place, lets users request access where it is missing, and gives them practical tools to use on the day.
               </p>
               <p>
                 It is free, it is BSL & ISL first, and it was peer-recommended at DeafExpo 2026 before any paid marketing went out - which is the test that mattered most.
@@ -204,16 +198,16 @@ export default function PiEventsAppPressKitPage() {
               <p className="text-xs font-semibold uppercase tracking-widest text-pi-gold-dark mb-2">
                 What makes this different from a generic listings app
               </p>
-              <h2 className="font-display text-2xl font-bold text-pi-ink mb-3">Every event in the app is quality-assured</h2>
+              <h2 className="font-display text-2xl font-bold text-pi-ink mb-3">Know who is interpreting before you book</h2>
               <div className="space-y-3 text-pi-ink/75 leading-relaxed">
                 <p>
-                  The app only shows events that PI itself is delivering. That means every interpreter in the listing is NRCPD-registered, has been briefed by PI for the specific show, and meets the same professional bar PI brings to its stadium and broadcast work.
+                  Events PI interprets show the interpreters&apos; names. PI uses NRCPD-registered interpreters in the UK and RISLI-registered interpreters in Ireland. Where a venue has booked its own interpreter, the app marks the event as venue-arranged.
                 </p>
                 <p>
                   Many of those interpreters trained or are training through PI Academy. The result is a continuous quality loop - new interpreters come up through PI Academy, get experience on PI-delivered events, and the audience sees the standard in the app.
                 </p>
                 <p>
-                  For events PI does not deliver, the Request an Interpreter feature is how audiences ask for access - and how venues hear from their Deaf audience directly.
+                  For events with no interpreter booked, the Request an Interpreter feature is how audiences ask for access - and how venues get requests directly from their Deaf audience.
                 </p>
               </div>
             </div>
@@ -363,7 +357,7 @@ export default function PiEventsAppPressKitPage() {
           <AnimateIn>
             <h2 className="font-display text-2xl font-bold text-pi-ink mt-14 mb-4">About Performance Interpreting</h2>
             <p className="text-pi-ink/75 leading-relaxed">
-              Performance Interpreting is the UK and Ireland&apos;s leading provider of BSL and ISL access at live events. Founded by Marie Pascall and inducted into Signature&apos;s Hall of Fame, PI delivers over 600 events a year across festivals, arenas, stadiums and Royal occasions, for clients including Arsenal, The O2, Wembley Stadium, Royal Albert Hall, Live Nation, Festival Republic, BBC, UEFA and the NFL. Every PI interpreter is NRCPD-registered, with many trained through PI Academy, the in-house training arm. The PI Events App is a free consumer app and the front end of that pipeline - equal access for Deaf audiences at every live event. The app was designed and developed in partnership with <a href="https://tailored-tools.com" target="_blank" rel="external noopener" className="text-pi-accent underline underline-offset-4 hover:no-underline">Tailored Tools</a>.
+              Performance Interpreting is the UK and Ireland&apos;s leading provider of BSL and ISL access at live events. Founded by Marie Pascall and inducted into Signature&apos;s Hall of Fame, PI delivers over 650 events a year across festivals, arenas, stadiums and Royal occasions, for clients including Arsenal, The O2, Wembley Stadium, Royal Albert Hall, Live Nation, Festival Republic, BBC, UEFA and the NFL. PI uses NRCPD-registered interpreters in the UK and RISLI-registered interpreters in Ireland, with many trained through PI Academy, the in-house training arm. The PI Events App is a free consumer app and the front end of that pipeline - equal access for Deaf audiences at every live event. The app was designed and developed in partnership with <a href="https://tailored-tools.com" target="_blank" rel="external noopener" className="text-pi-accent underline underline-offset-4 hover:no-underline">Tailored Tools</a>.
             </p>
           </AnimateIn>
 
