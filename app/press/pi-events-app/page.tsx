@@ -64,7 +64,7 @@ const demos: Demo[] = [
   {
     feature: "Signed BSL & ISL guides",
     caption:
-      "Every major section has a signed video walkthrough in BSL or ISL - not subtitles, the actual primary content. Marie Pascall signs the guidance herself.",
+      "Every major section has a signed video walkthrough in BSL or ISL - not subtitles, the actual primary content.",
     cardMp4: "/press-kit/mp4/pi-events-videos-card.mp4",
   },
 ];
@@ -86,7 +86,7 @@ const quotes: { line: string; attribution: string; attributionLink?: { text: str
     attribution: "Marie Pascall, Founder, Performance Interpreting",
   },
   {
-    line: "The brief was to empower the user at every stage of the event they are enjoying. Before - you give the app the event details, AI drafts the access request email for you, the venue's address is autofilled, and you send it with the tap of a few buttons. No more wondering what to write or who to send it to. At the event - communication cards and live speech-to-text so a Deaf attendee can engage with bar staff or security without having to use their voice. After - feedback in sign language or by form, the choice always there. Designed to work offline at venues where the wifi gives up, BSL & ISL first by default, and built to disappear once you have got what you need. Every engineering decision came from those constraints.",
+    line: "The brief was to empower the user at every stage of the event they are enjoying. Before - you give the app the event details, it writes the access request email for you, the venue's address is autofilled, and you send it with the tap of a few buttons. No more wondering what to write or who to send it to. At the event - communication cards and live speech-to-text so a Deaf attendee can engage with bar staff or security without having to use their voice. After - feedback in sign language or by form, the choice always there. Designed to work offline at venues where the wifi gives up, BSL & ISL first by default, and built to disappear once you have got what you need. Every engineering decision came from those constraints.",
     attribution: "James Edwards, Tailored Tools",
     attributionLink: { text: "Tailored Tools", href: "https://tailored-tools.com" },
   },

@@ -124,7 +124,7 @@ ON THE BUILD
 "The brief was to empower the user at every stage of the event
 they are enjoying.
 
-Before — you give the app the event details, AI drafts the access
+Before — you give the app the event details, it writes the access
 request email for you, the venue's address is autofilled, and you
 send it with the tap of a few buttons. No more wondering what to
 write or who to send it to.
