@@ -58,3 +58,9 @@ export function skipsRequest(
   if (!event || !contact?.bslScope) return true;
   return isConcert(event);
 }
+
+/** The general order line is only for venues with no order and no steps of their own. */
+export function showsGeneralLine(contact?: AccessFields): boolean {
+  const known = !!contact?.accessOrder && contact.accessOrder !== "unknown";
+  return !known && stepsToShow(contact).length === 0;
+}

@@ -303,11 +303,11 @@ export default async function EventDetailPage({ params }: Params) {
               <h2 className="font-display text-xl text-pi-ink">
                 {isBooked ? "Book access tickets" : venueCopy.heading}
               </h2>
-              <p className="mt-2 text-base text-pi-ink/65">
-                {isBooked
-                  ? "Quickest route to your access ticket:"
-                  : venueCopy.intro}
-              </p>
+              {(isBooked || venueCopy.intro) && (
+                <p className="mt-2 text-base text-pi-ink/65">
+                  {isBooked ? "Quickest route to your access ticket:" : venueCopy.intro}
+                </p>
+              )}
               {showSteps && (
                 <ol className="mt-4 list-decimal space-y-2 pl-5 text-base text-pi-ink">
                   {venueSteps.map((step) => (

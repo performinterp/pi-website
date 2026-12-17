@@ -282,7 +282,9 @@ export default async function VenueDetailPage({ params }: Params) {
                 <h2 className="font-display text-2xl text-pi-ink md:text-3xl">
                   {copy.heading}
                 </h2>
-                <p className="mt-2 text-base text-pi-ink/65">{copy.intro}</p>
+                {copy.intro && (
+                  <p className="mt-2 text-base text-pi-ink/65">{copy.intro}</p>
+                )}
 
                 {steps.length > 0 && (
                   <ol className="mt-5 space-y-3">

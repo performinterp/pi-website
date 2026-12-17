@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { bslProvidedFor, skipsRequest, stepsToShow } from "../lib/venue-access.ts";
+import { bslProvidedFor, showsGeneralLine, skipsRequest, stepsToShow } from "../lib/venue-access.ts";
 
 const wembley = { bslGuaranteed: true, bslScope: "concerts", accessOrder: "register_then_buy" };
 
@@ -28,4 +28,11 @@ test("request is skipped only for no-request orders, and only in scope for event
   assert.equal(skipsRequest(wembley, { categories: ["Sport"] }), false);
   assert.equal(skipsRequest({ accessOrder: "ticket_first" }), false);
   assert.equal(skipsRequest({ accessOrder: "provided_no_request" }, { categories: ["Sport"] }), true);
+});
+
+test("general line only when there is no known order and no steps", () => {
+  assert.equal(showsGeneralLine(undefined), true);
+  assert.equal(showsGeneralLine({ accessOrder: "unknown" }), true);
+  assert.equal(showsGeneralLine({ bookingSteps: ["a"] }), false);
+  assert.equal(showsGeneralLine({ accessOrder: "contact_first" }), false);
 });

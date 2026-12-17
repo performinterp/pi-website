@@ -1,9 +1,10 @@
 import data from "./venue-data.json";
-import type { AccessOrder } from "./venue-access";
+import { showsGeneralLine, type AccessOrder } from "./venue-access";
 
 export {
   bslProvidedFor,
   noRequestNeeded,
+  showsGeneralLine,
   skipsRequest,
   stepText,
   stepsToShow,
@@ -212,6 +213,9 @@ export function accessCopy(contact?: VenueContact): AccessCopy {
           "Each event's promoter sets how access works. Check your event's own page before you buy.",
       };
     default:
+      if (!showsGeneralLine(contact)) {
+        return { heading: "How to book here", intro: "" };
+      }
       return {
         heading: "Check how this venue works",
         intro:
