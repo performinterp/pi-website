@@ -219,6 +219,7 @@ export function accessCopy(contact?: VenueContact): AccessCopy {
           "Each event's promoter sets how access works. Check your event's own page before you buy.",
       };
     default:
+      if (contact?.bslScope && !showsGeneralLine(contact)) return scopedGuidance(contact.bslScope);
       if (!showsGeneralLine(contact)) {
         return { heading: "How to book here", intro: "" };
       }

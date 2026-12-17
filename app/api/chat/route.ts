@@ -13,7 +13,7 @@ import { z } from "zod";
 import { getKnowledgeBundle } from "@/lib/assistant-knowledge";
 import { fetchEvents } from "@/lib/events";
 import { eventSlug } from "@/lib/event-slug";
-import { getVenueContact, getVenueDetails, getVenueFeatures, getAccessFeatureDef } from "@/lib/venues";
+import { getVenueContact, skipsRequest, getVenueDetails, getVenueFeatures, getAccessFeatureDef } from "@/lib/venues";
 import {
   buildSignVideoUrl,
   describeCatalogue,
@@ -165,6 +165,9 @@ const tools = {
         totalMatched,
         truncated: totalMatched > top.length,
         events: top.map((e) => ({
+          categories: e.categories,
+          // false only where BSL covers the whole event (Wembley concerts).
+          requestNeeded: !skipsRequest(getVenueContact(e.venue), e),
           name: e.name,
           date: e.isoDate,
           venue: e.venue,

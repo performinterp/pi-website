@@ -104,7 +104,7 @@ export function venueEasyRead(v: {
   else if (v.email || v.phone) points.push({ icon: "✉️", text: "You can contact their access team." });
   points.push(
     v.scopedNoRequest
-      ? { icon: "📋", text: "At some events here you do not need to ask. Follow the steps on this page. For other events, you can ask us." }
+      ? { icon: "📋", text: "Some BSL is already provided here. Follow the steps on this page. Need more? You can ask us." }
       : v.noRequest
       ? { icon: "📋", text: "You do not need to ask for an interpreter. Follow the steps on this page." }
       : { icon: "❓", text: "You can ask us for an interpreter here." },

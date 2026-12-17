@@ -3497,7 +3497,8 @@
       "bookingSteps": [
         "Ask at North Stand reception on match day.",
         "To check ahead, email accessibility@avfc.co.uk."
-      ]
+      ],
+      "bslScope": "football"
     },
     "villa park, birmingham": {
       "email": "accessibility@avfc.co.uk",
@@ -3505,7 +3506,8 @@
       "bookingSteps": [
         "Ask at North Stand reception on match day.",
         "To check ahead, email accessibility@avfc.co.uk."
-      ]
+      ],
+      "bslScope": "football"
     },
     "aston villa": {
       "email": "accessibility@avfc.co.uk",
@@ -3513,7 +3515,8 @@
       "bookingSteps": [
         "Ask at North Stand reception on match day.",
         "To check ahead, email accessibility@avfc.co.uk."
-      ]
+      ],
+      "bslScope": "football"
     },
     "anfield": {
       "email": "disability@liverpoolfc.com",
@@ -3851,7 +3854,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "On match day, ask a steward for a BSL interpreter."
-      ]
+      ],
+      "bslScope": "football"
     },
     "molineux stadium, wolverhampton": {
       "email": "fanservices@wolves.co.uk",
@@ -3860,7 +3864,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "On match day, ask a steward for a BSL interpreter."
-      ]
+      ],
+      "bslScope": "football"
     },
     "molineux": {
       "email": "fanservices@wolves.co.uk",
@@ -3869,7 +3874,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "On match day, ask a steward for a BSL interpreter."
-      ]
+      ],
+      "bslScope": "football"
     },
     "wolves fc": {
       "email": "fanservices@wolves.co.uk",
@@ -3878,13 +3884,16 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "On match day, ask a steward for a BSL interpreter."
-      ]
+      ],
+      "bslScope": "football"
     },
     "swansea arena": {
-      "email": "SwanseaAccess@atgentertainment.com"
+      "email": "SwanseaAccess@atgentertainment.com",
+      "bslScope": "football"
     },
     "swansea arena, swansea": {
-      "email": "SwanseaAccess@atgentertainment.com"
+      "email": "SwanseaAccess@atgentertainment.com",
+      "bslScope": "football"
     },
     "swansea.com stadium": {
       "email": "accessibility@swanseacity.com",
@@ -3893,7 +3902,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "On match day, tell a steward you want the BSL interpreter."
-      ]
+      ],
+      "bslScope": "football"
     },
     "swansea.com stadium, swansea": {
       "email": "accessibility@swanseacity.com",
@@ -3902,7 +3912,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "On match day, tell a steward you want the BSL interpreter."
-      ]
+      ],
+      "bslScope": "football"
     },
     "swansea city fc": {
       "email": "accessibility@swanseacity.com",
@@ -3911,7 +3922,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "On match day, tell a steward you want the BSL interpreter."
-      ]
+      ],
+      "bslScope": "football"
     },
     "stadium of light": {
       "email": "dao@safc.com"

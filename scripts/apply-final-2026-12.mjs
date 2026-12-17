@@ -122,6 +122,11 @@ for (const [k, c] of Object.entries(contacts)) {
   }
 }
 
+// Match-day-only football grounds: guidance is scoped to football (Sports) events.
+for (const [k, c] of Object.entries(contacts)) {
+  if (/^(molineux|wolves|swansea|villa park|aston villa)/.test(norm(k))) c.bslScope = "football";
+}
+
 // BST Hyde Park: BSL covers the BST main stage only (events named BST). The sheet has no guarantee flag, so set the scope here.
 for (const [k, c] of Object.entries(contacts)) {
   if (norm(k) === "hyde park" || norm(k) === "hyde park london") {

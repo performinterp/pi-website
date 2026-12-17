@@ -455,7 +455,9 @@ export default async function EventDetailPage({ params }: Params) {
                       ? `${langLabel} interpretation is confirmed for this performance.`
                       : noRequest
                         ? `${langLabel} is provided at this venue. You do not need to ask for an interpreter. Follow the venue's steps.`
-                        : `${langLabel} interpretation is not yet confirmed. The venue accepts requests — use the form on this page and we'll contact them on your behalf.`}
+                        : venueContact?.accessOrder === "provided_no_request"
+                          ? `${langLabel} is provided at this venue. Follow the venue's steps. Need more than this? Use the form on this page.`
+                          : `${langLabel} interpretation is not yet confirmed. The venue accepts requests — use the form on this page and we'll contact them on your behalf.`}
                   </p>
                   {bslProvided && (
                     <p className="mt-3 rounded-lg bg-pi-success-strong/10 p-3 text-sm font-medium text-pi-success-strong">

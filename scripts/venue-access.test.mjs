@@ -22,13 +22,13 @@ test("steps show whenever present, with or without an access order", () => {
   assert.deepEqual(stepsToShow(undefined), []);
 });
 
-test("request is skipped only for no-request orders, and only in scope for events", () => {
+test("request is hidden only for Wembley concerts", () => {
   assert.equal(skipsRequest(wembley, { categories: ["Concert"] }), true);
   assert.equal(skipsRequest(wembley), false); // scoped, no event to check
   assert.equal(skipsRequest(wembley, { categories: ["Sport"] }), false);
   assert.equal(skipsRequest({ accessOrder: "ticket_first" }), false);
-  assert.equal(skipsRequest({ accessOrder: "provided_no_request" }, { categories: ["Sport"] }), true);
-  assert.equal(skipsRequest({ accessOrder: "provided_no_request" }), true); // unscoped
+  assert.equal(skipsRequest({ accessOrder: "provided_no_request" }, { categories: ["Sport"] }), false); // unscoped never hides
+  assert.equal(skipsRequest({ accessOrder: "provided_no_request" }), false);
 });
 
 test("general line only when there is no known order and no steps", () => {
@@ -76,9 +76,9 @@ test("The O2 ticket_first is intact", () => {
 
 const bst = { accessOrder: "provided_no_request", bslGuaranteed: true, bslScope: "BST main stage", bookingSteps: ["BSL covers the Main Stage."] };
 
-test("BST: whole event in scope, no request route, main-stage claim", () => {
+test("BST event: main-stage guidance, request route kept", () => {
   const a = eventAccess(bst, { categories: ["Festival"], name: "BST Hyde Park: Artist" });
-  assert.equal(a.showRequestRoute, false);
+  assert.equal(a.showRequestRoute, true);
   assert.deepEqual(a.steps, ["BSL covers the Main Stage."]);
   assert.equal(bslProvidedFor(bst, { categories: ["Festival"], name: "BST Hyde Park: Artist" }), true);
   assert.equal(bslClaim("BST main stage"), "BSL on the BST main stage");
@@ -98,9 +98,9 @@ const emirates = {
   bookingSteps: ["Buy your ticket as normal.", "Watch the big screens."],
 };
 
-test("football at Emirates: provided, no request", () => {
+test("football at Emirates: provided steps, request route kept", () => {
   const a = eventAccess(emirates, { categories: ["Sports"] });
-  assert.equal(a.showRequestRoute, false);
+  assert.equal(a.showRequestRoute, true);
   assert.equal(a.steps.length, 2);
 });
 
@@ -121,9 +121,23 @@ test("Hyde Park non-BST event: no guarantee, request route", () => {
 });
 
 test("venue page keeps a scoped request route for other events", () => {
-  assert.deepEqual(venueRequest(wembley), { show: true, label: "For other events here, ask for an interpreter", scoped: true });
+  assert.deepEqual(venueRequest(wembley), { show: true, label: "Need more than this? Ask for an interpreter", scoped: true });
   assert.equal(venueRequest(bst).show, true);
-  assert.equal(venueRequest({ accessOrder: "provided_no_request" }).show, false);
+  assert.equal(venueRequest({ accessOrder: "provided_no_request" }).show, true);
   assert.equal(venueRequest({ accessOrder: "contact_first" }).label, "Request an interpreter");
   assert.match(scopedGuidance("football").intro, /Home matches/);
+});
+
+const molineux = { accessOrder: "provided_no_request", bslScope: "football", bookingSteps: ["Ask a steward."] };
+
+test("Molineux/Swansea: match and concert both keep the request route", () => {
+  assert.equal(eventAccess(molineux, { categories: ["Sports"] }).showRequestRoute, true);
+  const concert = eventAccess(molineux, { categories: ["Concert"] });
+  assert.equal(concert.showRequestRoute, true);
+  assert.deepEqual(concert.steps, []);
+});
+
+test("Wembley concert hidden, Wembley football kept", () => {
+  assert.equal(eventAccess(wembleyData, { categories: ["Concert"] }).showRequestRoute, false);
+  assert.equal(eventAccess(wembleyData, { categories: ["Sports"] }).showRequestRoute, true);
 });

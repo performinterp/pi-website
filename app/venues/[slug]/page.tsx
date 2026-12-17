@@ -269,7 +269,7 @@ export default async function VenueDetailPage({ params }: Params) {
       </section>
 
       <EasyReadSummary
-        page={venueEasyRead({ name: venue.display, city: venue.city, email: contact?.email, phone: contact?.phone, vrs: contact?.vrs, noRequest: !request.show, scopedNoRequest: request.scoped })}
+        page={venueEasyRead({ name: venue.display, city: venue.city, email: contact?.email, phone: contact?.phone, vrs: contact?.vrs, scopedNoRequest: request.scoped })}
       />
 
       <article className="bg-pi-canvas">
@@ -481,7 +481,7 @@ export default async function VenueDetailPage({ params }: Params) {
               {request.show && (
               <div className="rounded-2xl border border-pi-warmth/30 bg-pi-warmth/5 p-5">
                 <p className="font-display text-lg leading-tight text-pi-ink">
-                  {request.scoped ? "Other events at this venue" : "Need an interpreter at this venue?"}
+                  {request.scoped ? "Need more than this?" : "Need an interpreter at this venue?"}
                 </p>
                 <p className="mt-2 text-base text-pi-ink/70">
                   If a specific event isn&apos;t already covered, PI can contact the venue on your behalf.

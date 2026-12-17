@@ -67,14 +67,17 @@ export function bslProvidedFor(
 }
 
 /**
- * Hide the "ask for an interpreter" route for one event, or (no event) for an
- * unscoped venue. A scoped policy (Wembley concerts, football, BST) never
- * applies without an event to check.
+ * ONE rule: the request route is hidden only where BSL covers the whole event,
+ * which today is Wembley Stadium concerts. Everywhere else it stays, even where
+ * the venue provides some BSL.
  */
 export function skipsRequest(contact: AccessFields | undefined, event?: EventLike): boolean {
-  if (!noRequestNeeded(contact?.accessOrder)) return false;
-  if (!contact?.bslScope) return true;
-  return !!event && inScope(contact.bslScope, event);
+  return (
+    noRequestNeeded(contact?.accessOrder) &&
+    contact?.bslScope === "concerts" &&
+    !!event &&
+    isConcert(event)
+  );
 }
 
 /** The general order line is only for venues with no order and no steps of their own. */
@@ -116,11 +119,14 @@ export function eventAccess<T extends AccessFields & { note?: string }>(
   };
 }
 
-/** Venue-page request route. Scoped venues keep it, for the events outside their scope. */
-export function venueRequest(contact?: AccessFields): { show: boolean; label: string; scoped: boolean } {
-  if (!noRequestNeeded(contact?.accessOrder)) return { show: true, label: "Request an interpreter", scoped: false };
-  if (contact?.bslScope) return { show: true, label: "For other events here, ask for an interpreter", scoped: true };
-  return { show: false, label: "", scoped: false };
+/** Venue-page request route: always shown. Labelled "more" where some BSL is already provided. */
+export function venueRequest(contact?: AccessFields): { show: true; label: string; scoped: boolean } {
+  const some = noRequestNeeded(contact?.accessOrder) || !!contact?.bslScope;
+  return {
+    show: true,
+    label: some ? "Need more than this? Ask for an interpreter" : "Request an interpreter",
+    scoped: some,
+  };
 }
 
 /** Heading and lead-in for a venue whose no-ask policy covers only some events. */
@@ -134,7 +140,10 @@ export function scopedGuidance(scope: string): { heading: string; intro: string 
           ? "BST main stage"
           : "Some events";
   return {
-    heading: `${what}: BSL is already provided`,
-    intro: `${what}: you do not need to ask for an interpreter. Follow the steps below. For other events here, use the request button.`,
+    heading: scope === "concerts" ? `${what}: BSL is already provided` : `${what}: how BSL works`,
+    intro:
+      scope === "concerts"
+        ? `${what}: you do not need to ask for an interpreter. Follow the steps below. For other events here, use the request button.`
+        : `${what}: follow the steps below. For other events here, or if you need more, use the request button.`,
   };
 }
