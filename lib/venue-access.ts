@@ -37,14 +37,26 @@ type EventLike = { category?: string; categories?: string[]; name?: string };
 const cats = (e: EventLike) => (e.categories?.length ? e.categories : [e.category ?? ""]);
 const isConcert = (e: EventLike) => cats(e).some((c) => /concert/i.test(c));
 // The feed files football under "Sports".
-const isFootball = (e: EventLike) => cats(e).some((c) => /sport|football/i.test(c));
+const isSport = (e: EventLike) => cats(e).some((c) => /sport|football/i.test(c));
+// A club's own home match: a Sports event whose name includes the club.
+const CLUBS: Record<string, RegExp> = {
+  arsenal: /arsenal/i,
+  chelsea: /chelsea/i,
+  "west-ham": /west ham/i,
+  fulham: /fulham/i,
+  wolves: /wolves|wolverhampton/i,
+  swansea: /swansea/i,
+  villa: /aston villa|\bvilla\b/i,
+};
+const isHomeMatch = (club: string, e: EventLike) =>
+  isSport(e) && (CLUBS[club]?.test(e.name ?? "") ?? false);
 const isBst = (e: EventLike) => /\bBST\b|british summer time/i.test(e.name ?? "");
 
 /** Does this event fall inside the venue's policy scope? Unscoped = always. */
 function inScope(scope: string | undefined, e: EventLike): boolean {
   if (!scope) return true;
   if (scope === "concerts") return isConcert(e);
-  if (scope === "football") return isFootball(e);
+  if (scope.startsWith("football:")) return isHomeMatch(scope.slice(9), e);
   if (scope === "BST main stage") return isBst(e);
   return false;
 }
@@ -53,7 +65,7 @@ function inScope(scope: string | undefined, e: EventLike): boolean {
 export function bslClaim(scope: string): string {
   if (scope === "concerts") return "BSL at every concert";
   if (scope === "BST main stage") return "BSL on the BST main stage";
-  if (scope === "football") return "BSL at every home match";
+  if (scope.startsWith("football:")) return "BSL at home matches";
   return `BSL: ${scope}`;
 }
 
@@ -134,7 +146,7 @@ export function scopedGuidance(scope: string): { heading: string; intro: string 
   const what =
     scope === "concerts"
       ? "Concerts"
-      : scope === "football"
+      : scope.startsWith("football:")
         ? "Home matches"
         : scope === "BST main stage"
           ? "BST main stage"

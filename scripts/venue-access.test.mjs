@@ -93,13 +93,13 @@ test("search naming a scoped venue (no event) keeps the request button", () => {
 
 const emirates = {
   accessOrder: "provided_no_request",
-  bslScope: "football",
+  bslScope: "football:arsenal",
   note: "BSL at every home match.",
   bookingSteps: ["Buy your ticket as normal.", "Watch the big screens."],
 };
 
 test("football at Emirates: provided steps, request route kept", () => {
-  const a = eventAccess(emirates, { categories: ["Sports"] });
+  const a = eventAccess(emirates, { categories: ["Sports"], name: "Arsenal v Brentford" });
   assert.equal(a.showRequestRoute, true);
   assert.equal(a.steps.length, 2);
 });
@@ -125,13 +125,13 @@ test("venue page keeps a scoped request route for other events", () => {
   assert.equal(venueRequest(bst).show, true);
   assert.equal(venueRequest({ accessOrder: "provided_no_request" }).show, true);
   assert.equal(venueRequest({ accessOrder: "contact_first" }).label, "Request an interpreter");
-  assert.match(scopedGuidance("football").intro, /Home matches/);
+  assert.match(scopedGuidance("football:arsenal").intro, /Home matches/);
 });
 
-const molineux = { accessOrder: "provided_no_request", bslScope: "football", bookingSteps: ["Ask a steward."] };
+const molineux = { accessOrder: "provided_no_request", bslScope: "football:wolves", bookingSteps: ["Ask a steward."] };
 
 test("Molineux/Swansea: match and concert both keep the request route", () => {
-  assert.equal(eventAccess(molineux, { categories: ["Sports"] }).showRequestRoute, true);
+  assert.equal(eventAccess(molineux, { categories: ["Sports"], name: "Wolves v Leeds" }).showRequestRoute, true);
   const concert = eventAccess(molineux, { categories: ["Concert"] });
   assert.equal(concert.showRequestRoute, true);
   assert.deepEqual(concert.steps, []);
@@ -140,4 +140,14 @@ test("Molineux/Swansea: match and concert both keep the request route", () => {
 test("Wembley concert hidden, Wembley football kept", () => {
   assert.equal(eventAccess(wembleyData, { categories: ["Concert"] }).showRequestRoute, false);
   assert.equal(eventAccess(wembleyData, { categories: ["Sports"] }).showRequestRoute, true);
+});
+
+test("football scope needs the club's own match, not any Sports event", () => {
+  const home = eventAccess(emirates, { categories: ["Sports"], name: "Arsenal v Brentford" });
+  assert.equal(home.steps.length, 2);
+  const other = eventAccess(emirates, { categories: ["Sports"], name: "Boxing Night" });
+  assert.deepEqual(other.steps, []);
+  assert.equal(other.contact.accessOrder, undefined);
+  const wrongClub = eventAccess(emirates, { categories: ["Sports"], name: "Chelsea v Spurs" });
+  assert.deepEqual(wrongClub.steps, []);
 });

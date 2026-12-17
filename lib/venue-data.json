@@ -2523,7 +2523,7 @@
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
       ],
-      "bslScope": "football"
+      "bslScope": "football:arsenal"
     },
     "emirates stadium, london": {
       "email": "arsenaldirect@arsenal.co.uk",
@@ -2536,7 +2536,7 @@
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
       ],
-      "bslScope": "football"
+      "bslScope": "football:arsenal"
     },
     "arsenal": {
       "email": "arsenaldirect@arsenal.co.uk",
@@ -2548,7 +2548,7 @@
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
       ],
-      "bslScope": "football"
+      "bslScope": "football:arsenal"
     },
     "alexandra palace": {
       "email": "access@alexandrapalace.com",
@@ -2705,7 +2705,7 @@
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
       ],
-      "bslScope": "football"
+      "bslScope": "football:west-ham"
     },
     "london stadium, london": {
       "email": "ticketing@london-stadium.com",
@@ -2716,7 +2716,7 @@
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
       ],
-      "bslScope": "football"
+      "bslScope": "football:west-ham"
     },
     "west ham stadium": {
       "email": "ticketing@london-stadium.com",
@@ -2726,7 +2726,7 @@
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
       ],
-      "bslScope": "football"
+      "bslScope": "football:west-ham"
     },
     "stamford bridge": {
       "email": "access@chelseafc.com",
@@ -2736,7 +2736,7 @@
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
       ],
-      "bslScope": "football"
+      "bslScope": "football:chelsea"
     },
     "stamford bridge, london": {
       "email": "access@chelseafc.com",
@@ -2746,7 +2746,7 @@
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
       ],
-      "bslScope": "football"
+      "bslScope": "football:chelsea"
     },
     "chelsea": {
       "email": "access@chelseafc.com",
@@ -2756,7 +2756,7 @@
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
       ],
-      "bslScope": "football"
+      "bslScope": "football:chelsea"
     },
     "circus starr": {
       "email": "community@circus-starr.org.uk",
@@ -3162,7 +3162,7 @@
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
       ],
-      "bslScope": "football"
+      "bslScope": "football:arsenal"
     },
     "london staduim": {
       "email": "ticketing@london-stadium.com",
@@ -3172,7 +3172,7 @@
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
       ],
-      "bslScope": "football"
+      "bslScope": "football:west-ham"
     },
     "london staduim, london": {
       "email": "ticketing@london-stadium.com",
@@ -3182,7 +3182,7 @@
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
       ],
-      "bslScope": "football"
+      "bslScope": "football:west-ham"
     },
     "copper cox arena": {
       "email": "copperboxarena@gll.org",
@@ -3403,7 +3403,7 @@
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
       ],
-      "bslScope": "football"
+      "bslScope": "football:fulham"
     },
     "craven cottage, london": {
       "email": "enquiries@fulhamfc.com",
@@ -3413,7 +3413,7 @@
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
       ],
-      "bslScope": "football"
+      "bslScope": "football:fulham"
     },
     "fulham fc": {
       "email": "enquiries@fulhamfc.com",
@@ -3423,7 +3423,7 @@
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
       ],
-      "bslScope": "football"
+      "bslScope": "football:fulham"
     },
     "gtech community stadium": {
       "email": "accessibility@brentfordfc.com"
@@ -3498,7 +3498,7 @@
         "Ask at North Stand reception on match day.",
         "To check ahead, email accessibility@avfc.co.uk."
       ],
-      "bslScope": "football"
+      "bslScope": "football:villa"
     },
     "villa park, birmingham": {
       "email": "accessibility@avfc.co.uk",
@@ -3507,7 +3507,7 @@
         "Ask at North Stand reception on match day.",
         "To check ahead, email accessibility@avfc.co.uk."
       ],
-      "bslScope": "football"
+      "bslScope": "football:villa"
     },
     "aston villa": {
       "email": "accessibility@avfc.co.uk",
@@ -3516,7 +3516,7 @@
         "Ask at North Stand reception on match day.",
         "To check ahead, email accessibility@avfc.co.uk."
       ],
-      "bslScope": "football"
+      "bslScope": "football:villa"
     },
     "anfield": {
       "email": "disability@liverpoolfc.com",
@@ -3855,7 +3855,7 @@
         "Buy your ticket as normal.",
         "On match day, ask a steward for a BSL interpreter."
       ],
-      "bslScope": "football"
+      "bslScope": "football:wolves"
     },
     "molineux stadium, wolverhampton": {
       "email": "fanservices@wolves.co.uk",
@@ -3865,7 +3865,7 @@
         "Buy your ticket as normal.",
         "On match day, ask a steward for a BSL interpreter."
       ],
-      "bslScope": "football"
+      "bslScope": "football:wolves"
     },
     "molineux": {
       "email": "fanservices@wolves.co.uk",
@@ -3875,7 +3875,7 @@
         "Buy your ticket as normal.",
         "On match day, ask a steward for a BSL interpreter."
       ],
-      "bslScope": "football"
+      "bslScope": "football:wolves"
     },
     "wolves fc": {
       "email": "fanservices@wolves.co.uk",
@@ -3885,15 +3885,15 @@
         "Buy your ticket as normal.",
         "On match day, ask a steward for a BSL interpreter."
       ],
-      "bslScope": "football"
+      "bslScope": "football:wolves"
     },
     "swansea arena": {
       "email": "SwanseaAccess@atgentertainment.com",
-      "bslScope": "football"
+      "bslScope": "football:swansea"
     },
     "swansea arena, swansea": {
       "email": "SwanseaAccess@atgentertainment.com",
-      "bslScope": "football"
+      "bslScope": "football:swansea"
     },
     "swansea.com stadium": {
       "email": "accessibility@swanseacity.com",
@@ -3903,7 +3903,7 @@
         "Buy your ticket as normal.",
         "On match day, tell a steward you want the BSL interpreter."
       ],
-      "bslScope": "football"
+      "bslScope": "football:swansea"
     },
     "swansea.com stadium, swansea": {
       "email": "accessibility@swanseacity.com",
@@ -3913,7 +3913,7 @@
         "Buy your ticket as normal.",
         "On match day, tell a steward you want the BSL interpreter."
       ],
-      "bslScope": "football"
+      "bslScope": "football:swansea"
     },
     "swansea city fc": {
       "email": "accessibility@swanseacity.com",
@@ -3923,7 +3923,7 @@
         "Buy your ticket as normal.",
         "On match day, tell a steward you want the BSL interpreter."
       ],
-      "bslScope": "football"
+      "bslScope": "football:swansea"
     },
     "stadium of light": {
       "email": "dao@safc.com"

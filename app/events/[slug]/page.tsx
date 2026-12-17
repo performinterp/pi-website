@@ -286,7 +286,7 @@ export default async function EventDetailPage({ params }: Params) {
           </div>
         </div>
 
-        <EasyReadSummary page={eventEasyRead(event, noRequest)} />
+        <EasyReadSummary page={eventEasyRead(event, noRequest, !noRequest && venueContact?.accessOrder === "provided_no_request")} />
 
         {/*
           Booking panel is rendered at TWO positions so the visual order is

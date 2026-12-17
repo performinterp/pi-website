@@ -106,25 +106,26 @@ for (const [slug, { rows }] of Object.entries(final)) {
 const LIVE = "BSL at every home match, before kick-off and at half-time. A live interpreter stands by the pitch and is also shown on the big screens. No need to ask.";
 const SCREENS = "BSL on the big screens at every home match, before kick-off and at half-time. No need to ask.";
 const CLUBS = [
-  [/^(emirates stadium|emirates staduim|arsenal)( london)?$/, LIVE, "pitch"],
-  [/^(stamford bridge|chelsea)( london)?$/, LIVE, "pitch"],
-  [/^(london stadium|london staduim|west ham stadium)( london)?$/, SCREENS, "screens"],
-  [/^(craven cottage|fulham fc)( london)?$/, SCREENS, "screens"],
+  [/^(emirates stadium|emirates staduim|arsenal)( london)?$/, LIVE, "pitch", "arsenal"],
+  [/^(stamford bridge|chelsea)( london)?$/, LIVE, "pitch", "chelsea"],
+  [/^(london stadium|london staduim|west ham stadium)( london)?$/, SCREENS, "screens", "west-ham"],
+  [/^(craven cottage|fulham fc)( london)?$/, SCREENS, "screens", "fulham"],
 ];
 for (const [k, c] of Object.entries(contacts)) {
-  for (const [re, note, kind] of CLUBS) {
+  for (const [re, note, kind, club] of CLUBS) {
     if (!re.test(norm(k))) continue;
     c.accessOrder = "provided_no_request";
     c.note = note;
     c.bookingSteps = ["Buy your ticket as normal.", kind === "pitch" ? "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens." : "Watch the big screens before kick-off and at half-time."];
-    c.bslScope = "football";
+    c.bslScope = `football:${club}`;
     delete c.bslGuaranteed;
   }
 }
 
 // Match-day-only football grounds: guidance is scoped to football (Sports) events.
 for (const [k, c] of Object.entries(contacts)) {
-  if (/^(molineux|wolves|swansea|villa park|aston villa)/.test(norm(k))) c.bslScope = "football";
+  const club = /^(molineux|wolves)/.test(norm(k)) ? "wolves" : /^swansea/.test(norm(k)) ? "swansea" : /^(villa park|aston villa)/.test(norm(k)) ? "villa" : "";
+  if (club) c.bslScope = `football:${club}`;
 }
 
 // BST Hyde Park: BSL covers the BST main stage only (events named BST). The sheet has no guarantee flag, so set the scope here.

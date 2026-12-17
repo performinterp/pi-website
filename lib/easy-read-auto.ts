@@ -42,6 +42,8 @@ export function eventEasyRead(
     "name" | "isoDate" | "time" | "venue" | "city" | "language" | "interpreterStatus" | "soldOut" | "eventUrl"
   >,
   noRequest = false,
+  /** Some BSL is provided at this event but the request route stays. */
+  provided = false,
 ): EasyReadPage {
   const where = ev.city && !ev.venue.includes(ev.city) ? `${ev.venue} in ${ev.city}` : ev.venue;
   const points: EasyReadPoint[] = [
@@ -56,7 +58,9 @@ export function eventEasyRead(
       ? interpreterPoint(ev.language)
       : noRequest
         ? { icon: "📋", text: "You do not need to ask for an interpreter. Follow the venue's steps." }
-        : { icon: "❓", text: "No interpreter is booked yet. You can ask for one." },
+        : provided
+          ? { icon: "📋", text: "BSL is provided at this venue. See the venue's steps." }
+          : { icon: "❓", text: "No interpreter is booked yet. You can ask for one." },
   );
   if (ev.soldOut) points.push({ icon: "⚠️", text: "Tickets are sold out." });
 
@@ -67,7 +71,7 @@ export function eventEasyRead(
       : []
     : noRequest
       ? []
-      : [{ label: "Ask for an interpreter", href: requestHref }];
+      : [{ label: provided ? "Need more than this? Ask for an interpreter" : "Ask for an interpreter", href: requestHref }];
   return { title: ev.name, points, actions };
 }
 
