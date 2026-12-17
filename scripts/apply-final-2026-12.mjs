@@ -117,15 +117,16 @@ for (const [k, c] of Object.entries(contacts)) {
     c.accessOrder = "provided_no_request";
     c.note = note;
     c.bookingSteps = ["Buy your ticket as normal.", kind === "pitch" ? "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens." : "Watch the big screens before kick-off and at half-time."];
+    c.bslScope = "football";
     delete c.bslGuaranteed;
   }
 }
 
-// BST Hyde Park: BSL covers the main stage only. The sheet has no guarantee flag, so set the scope here.
+// BST Hyde Park: BSL covers the BST main stage only (events named BST). The sheet has no guarantee flag, so set the scope here.
 for (const [k, c] of Object.entries(contacts)) {
   if (norm(k) === "hyde park" || norm(k) === "hyde park london") {
     c.bslGuaranteed = true;
-    c.bslScope = "main stage";
+    c.bslScope = "BST main stage";
   }
 }
 for (const [k, c] of Object.entries(contacts)) {

@@ -6,7 +6,7 @@ import {
   accessCopy,
   bslClaim,
   getVenueContact,
-  skipsRequest,
+  noRequestNeeded,
   stepsToShow,
   getVenueDetails,
   getVenueFeatures,
@@ -76,7 +76,8 @@ export default async function VenueDetailPage({ params }: Params) {
   const featureKeys = getVenueFeatures(venue.key);
   const copy = accessCopy(contact);
   const steps = stepsToShow(contact);
-  const noRequest = skipsRequest(contact);
+  // Venue-level view: steps are headed by the scope, so hide the request CTA when BSL is provided.
+  const noRequest = noRequestNeeded(contact?.accessOrder);
 
   const events = await fetchEvents();
   const today = new Date();

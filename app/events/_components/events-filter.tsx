@@ -564,9 +564,11 @@ export default function EventsFilter({ events, cities, categories, clubs }: Prop
                     <span className="text-base font-semibold leading-tight text-pi-ink">
                       {c.display}
                     </span>
-                    <span className="text-sm leading-snug text-pi-ink/70">
-                      {c.bslHeadline}
-                    </span>
+                    {c.bslHeadline && (
+                      <span className="text-sm leading-snug text-pi-ink/70">
+                        {c.bslHeadline}
+                      </span>
+                    )}
                   </button>
                 );
               })}
@@ -846,7 +848,9 @@ export default function EventsFilter({ events, cities, categories, clubs }: Prop
           />
           <div className="p-5 md:p-6">
             <h3 className="font-display text-2xl text-pi-ink">{selectedClub.display}</h3>
-            <p className="mt-1 font-semibold text-pi-accent">{selectedClub.bslHeadline}</p>
+            {selectedClub.bslHeadline && (
+              <p className="mt-1 font-semibold text-pi-accent">{selectedClub.bslHeadline}</p>
+            )}
             {selectedClub.bslDetail && (
               <p className="mt-2 text-base text-pi-ink/70">{selectedClub.bslDetail}</p>
             )}

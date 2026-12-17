@@ -2522,7 +2522,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
-      ]
+      ],
+      "bslScope": "football"
     },
     "emirates stadium, london": {
       "email": "arsenaldirect@arsenal.co.uk",
@@ -2534,7 +2535,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
-      ]
+      ],
+      "bslScope": "football"
     },
     "arsenal": {
       "email": "arsenaldirect@arsenal.co.uk",
@@ -2545,7 +2547,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
-      ]
+      ],
+      "bslScope": "football"
     },
     "alexandra palace": {
       "email": "access@alexandrapalace.com",
@@ -2701,7 +2704,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
-      ]
+      ],
+      "bslScope": "football"
     },
     "london stadium, london": {
       "email": "ticketing@london-stadium.com",
@@ -2711,7 +2715,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
-      ]
+      ],
+      "bslScope": "football"
     },
     "west ham stadium": {
       "email": "ticketing@london-stadium.com",
@@ -2720,7 +2725,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
-      ]
+      ],
+      "bslScope": "football"
     },
     "stamford bridge": {
       "email": "access@chelseafc.com",
@@ -2729,7 +2735,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
-      ]
+      ],
+      "bslScope": "football"
     },
     "stamford bridge, london": {
       "email": "access@chelseafc.com",
@@ -2738,7 +2745,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
-      ]
+      ],
+      "bslScope": "football"
     },
     "chelsea": {
       "email": "access@chelseafc.com",
@@ -2747,7 +2755,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
-      ]
+      ],
+      "bslScope": "football"
     },
     "circus starr": {
       "email": "community@circus-starr.org.uk",
@@ -3152,7 +3161,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
-      ]
+      ],
+      "bslScope": "football"
     },
     "london staduim": {
       "email": "ticketing@london-stadium.com",
@@ -3161,7 +3171,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
-      ]
+      ],
+      "bslScope": "football"
     },
     "london staduim, london": {
       "email": "ticketing@london-stadium.com",
@@ -3170,7 +3181,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
-      ]
+      ],
+      "bslScope": "football"
     },
     "copper cox arena": {
       "email": "copperboxarena@gll.org",
@@ -3390,7 +3402,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
-      ]
+      ],
+      "bslScope": "football"
     },
     "craven cottage, london": {
       "email": "enquiries@fulhamfc.com",
@@ -3399,7 +3412,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
-      ]
+      ],
+      "bslScope": "football"
     },
     "fulham fc": {
       "email": "enquiries@fulhamfc.com",
@@ -3408,7 +3422,8 @@
       "bookingSteps": [
         "Buy your ticket as normal.",
         "Watch the big screens before kick-off and at half-time."
-      ]
+      ],
+      "bslScope": "football"
     },
     "gtech community stadium": {
       "email": "accessibility@brentfordfc.com"
@@ -4262,7 +4277,7 @@
         "The page only mentions the Main Stage."
       ],
       "bslGuaranteed": true,
-      "bslScope": "main stage"
+      "bslScope": "BST main stage"
     },
     "hyde park, london": {
       "email": "access@bst-hydepark.com",
@@ -4275,7 +4290,7 @@
         "The page only mentions the Main Stage."
       ],
       "bslGuaranteed": true,
-      "bslScope": "main stage"
+      "bslScope": "BST main stage"
     },
     "marlay park": {
       "email": "accessireland@festivalrepublic.com",

@@ -32,42 +32,49 @@ export function noRequestNeeded(order?: AccessOrder): boolean {
   return order === "register_then_buy" || order === "provided_no_request";
 }
 
-const isConcert = (e: { category?: string; categories?: string[] }) =>
-  (e.categories?.length ? e.categories : [e.category ?? ""]).some((c) => /concert/i.test(c));
+type EventLike = { category?: string; categories?: string[]; name?: string };
 
-// "concerts" (Wembley) is limited by event type; "main stage" (BST) covers the whole event.
-const inScope = (scope: string | undefined, e: { category?: string; categories?: string[] }) =>
-  scope === "concerts" ? isConcert(e) : true;
+const cats = (e: EventLike) => (e.categories?.length ? e.categories : [e.category ?? ""]);
+const isConcert = (e: EventLike) => cats(e).some((c) => /concert/i.test(c));
+// The feed files football under "Sports".
+const isFootball = (e: EventLike) => cats(e).some((c) => /sport|football/i.test(c));
+const isBst = (e: EventLike) => /\bBST\b|british summer time/i.test(e.name ?? "");
+
+/** Does this event fall inside the venue's policy scope? Unscoped = always. */
+function inScope(scope: string | undefined, e: EventLike): boolean {
+  if (!scope) return true;
+  if (scope === "concerts") return isConcert(e);
+  if (scope === "football") return isFootball(e);
+  if (scope === "BST main stage") return isBst(e);
+  return false;
+}
 
 /** The only BSL claim a scoped venue may make. */
 export function bslClaim(scope: string): string {
   if (scope === "concerts") return "BSL at every concert";
-  if (scope === "main stage") return "BSL on the main stage";
+  if (scope === "BST main stage") return "BSL on the BST main stage";
+  if (scope === "football") return "BSL at every home match";
   return `BSL: ${scope}`;
 }
 
 /** True when BSL is promised for this event, not just somewhere at the venue. */
 export function bslProvidedFor(
   contact: AccessFields | undefined,
-  event: { category?: string; categories?: string[] }
+  event: EventLike
 ): boolean {
   if (!contact?.bslGuaranteed) return false;
-  if (!contact.bslScope) return true;
   return inScope(contact.bslScope, event);
 }
 
 /**
- * Hide the "ask for an interpreter" route. With no event (venue page) this
- * follows the venue's order; for an event, a scoped venue (Wembley: concerts)
- * only hides it for events inside that scope.
+ * Hide the "ask for an interpreter" route for one event, or (no event) for an
+ * unscoped venue. A scoped policy (Wembley concerts, football, BST) never
+ * applies without an event to check.
  */
-export function skipsRequest(
-  contact: AccessFields | undefined,
-  event?: { category?: string; categories?: string[] }
-): boolean {
+export function skipsRequest(contact: AccessFields | undefined, event?: EventLike): boolean {
   if (!noRequestNeeded(contact?.accessOrder)) return false;
-  if (!event || !contact?.bslScope) return true;
-  return inScope(contact.bslScope, event);
+  if (!contact?.bslScope) return true;
+  return !!event && inScope(contact.bslScope, event);
 }
 
 /** The general order line is only for venues with no order and no steps of their own. */
@@ -76,7 +83,6 @@ export function showsGeneralLine(contact?: AccessFields): boolean {
   return !known && stepsToShow(contact).length === 0;
 }
 
-type EventLike = { category?: string; categories?: string[] };
 
 /**
  * A venue's order, steps and note can be scoped (Wembley: concerts only). For an
@@ -106,6 +112,6 @@ export function eventAccess<T extends AccessFields & { note?: string }>(
   return {
     contact: scoped,
     steps: stepsToShow(scoped),
-    showRequestRoute: !skipsRequest(scoped),
+    showRequestRoute: !skipsRequest(scoped, event),
   };
 }
