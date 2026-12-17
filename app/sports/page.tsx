@@ -89,7 +89,7 @@ const SPORT_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "Can I get a BSL interpreter at a football match?",
     answer:
-      "Yes. Performance Interpreting provides British Sign Language (BSL) interpreters at Premier League fixtures and major sporting events across the UK. We are the appointed Deaf Access provider for Wembley Stadium and work directly with clubs including Arsenal, Chelsea, Fulham and West Ham. Deaf fans can find out which matches have BSL coverage through the free PI Events App.",
+      "Yes. Performance Interpreting provides British Sign Language (BSL) interpreters at Premier League fixtures and major sporting events across the UK. We are the appointed Deaf Access provider for Wembley Stadium and work directly with clubs including Arsenal, Chelsea, Fulham and West Ham. At Arsenal and Chelsea home matches there is BSL before kick-off and at half-time, with a live interpreter by the pitch also shown on the big screens. At West Ham and Fulham it is on the big screens, before kick-off and at half-time. Deaf fans can find out which matches have BSL coverage through the free PI Events App.",
   },
   {
     question: "Which Premier League clubs work with Performance Interpreting?",

@@ -2516,24 +2516,36 @@
       "email": "arsenaldirect@arsenal.co.uk",
       "vrs": "https://arsenalfc.signvideo.net/",
       "vrsLabel": "SignVideo",
-      "note": "BSL interpretation provided at all Arsenal home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.arsenal.com/disabilityaccess"
+      "note": "BSL at every home match, before kick-off and at half-time. A live interpreter stands by the pitch and is also shown on the big screens. No need to ask.",
+      "url": "https://www.arsenal.com/disabilityaccess",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
+      ]
     },
     "emirates stadium, london": {
       "email": "arsenaldirect@arsenal.co.uk",
       "vrs": "https://arsenalfc.signvideo.net/",
       "vrsLabel": "SignVideo",
-      "note": "BSL interpretation provided at all Arsenal home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.arsenal.com/disabilityaccess"
+      "note": "BSL at every home match, before kick-off and at half-time. A live interpreter stands by the pitch and is also shown on the big screens. No need to ask.",
+      "url": "https://www.arsenal.com/disabilityaccess",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
+      ]
     },
     "arsenal": {
       "email": "arsenaldirect@arsenal.co.uk",
       "vrs": "https://arsenalfc.signvideo.net/",
       "vrsLabel": "SignVideo",
-      "note": "BSL interpretation provided at all Arsenal home matches",
-      "bslGuaranteed": true
+      "note": "BSL at every home match, before kick-off and at half-time. A live interpreter stands by the pitch and is also shown on the big screens. No need to ask.",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
+      ]
     },
     "alexandra palace": {
       "email": "access@alexandrapalace.com",
@@ -2683,35 +2695,59 @@
     },
     "london stadium": {
       "email": "ticketing@london-stadium.com",
-      "note": "BSL interpretation provided at all West Ham home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.london-stadium.com/accessibility.html"
+      "note": "BSL on the big screens at every home match, before kick-off and at half-time. No need to ask.",
+      "url": "https://www.london-stadium.com/accessibility.html",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Watch the big screens before kick-off and at half-time."
+      ]
     },
     "london stadium, london": {
       "email": "ticketing@london-stadium.com",
-      "note": "BSL interpretation provided at all West Ham home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.london-stadium.com/accessibility.html"
+      "note": "BSL on the big screens at every home match, before kick-off and at half-time. No need to ask.",
+      "url": "https://www.london-stadium.com/accessibility.html",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Watch the big screens before kick-off and at half-time."
+      ]
     },
     "west ham stadium": {
       "email": "ticketing@london-stadium.com",
-      "note": "BSL interpretation provided at all West Ham home matches",
-      "bslGuaranteed": true
+      "note": "BSL on the big screens at every home match, before kick-off and at half-time. No need to ask.",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Watch the big screens before kick-off and at half-time."
+      ]
     },
     "stamford bridge": {
       "email": "access@chelseafc.com",
-      "note": "BSL interpretation provided at all Chelsea home matches",
-      "bslGuaranteed": true
+      "note": "BSL at every home match, before kick-off and at half-time. A live interpreter stands by the pitch and is also shown on the big screens. No need to ask.",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
+      ]
     },
     "stamford bridge, london": {
       "email": "access@chelseafc.com",
-      "note": "BSL interpretation provided at all Chelsea home matches",
-      "bslGuaranteed": true
+      "note": "BSL at every home match, before kick-off and at half-time. A live interpreter stands by the pitch and is also shown on the big screens. No need to ask.",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
+      ]
     },
     "chelsea": {
       "email": "access@chelseafc.com",
-      "note": "BSL interpretation provided at all Chelsea home matches",
-      "bslGuaranteed": true
+      "note": "BSL at every home match, before kick-off and at half-time. A live interpreter stands by the pitch and is also shown on the big screens. No need to ask.",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
+      ]
     },
     "circus starr": {
       "email": "community@circus-starr.org.uk",
@@ -3110,19 +3146,31 @@
       "email": "arsenaldirect@arsenal.co.uk",
       "vrs": "https://arsenalfc.signvideo.net/",
       "vrsLabel": "SignVideo",
-      "note": "BSL interpretation provided at all Arsenal home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.arsenal.com/disabilityaccess"
+      "note": "BSL at every home match, before kick-off and at half-time. A live interpreter stands by the pitch and is also shown on the big screens. No need to ask.",
+      "url": "https://www.arsenal.com/disabilityaccess",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens."
+      ]
     },
     "london staduim": {
       "email": "ticketing@london-stadium.com",
-      "note": "BSL interpretation provided at all West Ham home matches",
-      "bslGuaranteed": true
+      "note": "BSL on the big screens at every home match, before kick-off and at half-time. No need to ask.",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Watch the big screens before kick-off and at half-time."
+      ]
     },
     "london staduim, london": {
       "email": "ticketing@london-stadium.com",
-      "note": "BSL interpretation provided at all West Ham home matches",
-      "bslGuaranteed": true
+      "note": "BSL on the big screens at every home match, before kick-off and at half-time. No need to ask.",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Watch the big screens before kick-off and at half-time."
+      ]
     },
     "copper cox arena": {
       "email": "copperboxarena@gll.org",
@@ -3337,18 +3385,30 @@
     },
     "craven cottage": {
       "email": "enquiries@fulhamfc.com",
-      "note": "BSL interpretation provided at all Fulham home matches",
-      "bslGuaranteed": true
+      "note": "BSL on the big screens at every home match, before kick-off and at half-time. No need to ask.",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Watch the big screens before kick-off and at half-time."
+      ]
     },
     "craven cottage, london": {
       "email": "enquiries@fulhamfc.com",
-      "note": "BSL interpretation provided at all Fulham home matches",
-      "bslGuaranteed": true
+      "note": "BSL on the big screens at every home match, before kick-off and at half-time. No need to ask.",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Watch the big screens before kick-off and at half-time."
+      ]
     },
     "fulham fc": {
       "email": "enquiries@fulhamfc.com",
-      "note": "BSL interpretation provided at all Fulham home matches",
-      "bslGuaranteed": true
+      "note": "BSL on the big screens at every home match, before kick-off and at half-time. No need to ask.",
+      "accessOrder": "provided_no_request",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "Watch the big screens before kick-off and at half-time."
+      ]
     },
     "gtech community stadium": {
       "email": "accessibility@brentfordfc.com"

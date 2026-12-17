@@ -102,6 +102,25 @@ for (const [slug, { rows }] of Object.entries(final)) {
 
 // OVO Arena Wembley has no row in FINAL.json. Replace its dangling note ("see
 // booking steps below") with the official wording.
+// Football clubs (Chris confirmed 17 Dec): BSL at every home match, no request needed.
+const LIVE = "BSL at every home match, before kick-off and at half-time. A live interpreter stands by the pitch and is also shown on the big screens. No need to ask.";
+const SCREENS = "BSL on the big screens at every home match, before kick-off and at half-time. No need to ask.";
+const CLUBS = [
+  [/^(emirates stadium|emirates staduim|arsenal)( london)?$/, LIVE, "pitch"],
+  [/^(stamford bridge|chelsea)( london)?$/, LIVE, "pitch"],
+  [/^(london stadium|london staduim|west ham stadium)( london)?$/, SCREENS, "screens"],
+  [/^(craven cottage|fulham fc)( london)?$/, SCREENS, "screens"],
+];
+for (const [k, c] of Object.entries(contacts)) {
+  for (const [re, note, kind] of CLUBS) {
+    if (!re.test(norm(k))) continue;
+    c.accessOrder = "provided_no_request";
+    c.note = note;
+    c.bookingSteps = ["Buy your ticket as normal.", kind === "pitch" ? "Before kick-off and at half-time, watch the interpreter by the pitch or on the big screens." : "Watch the big screens before kick-off and at half-time."];
+    delete c.bslGuaranteed;
+  }
+}
+
 // BST Hyde Park: BSL covers the main stage only. The sheet has no guarantee flag, so set the scope here.
 for (const [k, c] of Object.entries(contacts)) {
   if (norm(k) === "hyde park" || norm(k) === "hyde park london") {
