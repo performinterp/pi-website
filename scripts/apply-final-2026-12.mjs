@@ -102,6 +102,13 @@ for (const [slug, { rows }] of Object.entries(final)) {
 
 // OVO Arena Wembley has no row in FINAL.json. Replace its dangling note ("see
 // booking steps below") with the official wording.
+// BST Hyde Park: BSL covers the main stage only. The sheet has no guarantee flag, so set the scope here.
+for (const [k, c] of Object.entries(contacts)) {
+  if (norm(k) === "hyde park" || norm(k) === "hyde park london") {
+    c.bslGuaranteed = true;
+    c.bslScope = "main stage";
+  }
+}
 for (const [k, c] of Object.entries(contacts)) {
   if (!/ovo (wembley )?arena|ovo arena/.test(norm(k)) || !/wembley/.test(norm(k))) continue;
   c.note = "Email access@ovoarena.co.uk at least 28 days before the event. Subject to availability.";

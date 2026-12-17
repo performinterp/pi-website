@@ -2,7 +2,10 @@ import data from "./venue-data.json";
 import { showsGeneralLine, type AccessOrder } from "./venue-access";
 
 export {
+  bslClaim,
   bslProvidedFor,
+  eventAccess,
+  scopeToEvent,
   noRequestNeeded,
   showsGeneralLine,
   skipsRequest,
@@ -224,3 +227,17 @@ export function accessCopy(contact?: VenueContact): AccessCopy {
   }
 }
 
+
+/** The contact for a venue named inside free text (a search box), or none. */
+export function venueNamedIn(text: string): VenueContact | undefined {
+  const n = norm(text);
+  let best: VenueContact | undefined;
+  let bestLen = 0;
+  for (const [key, value] of Object.entries(VENUE_CONTACTS)) {
+    if (key.length >= 4 && key.length > bestLen && n.includes(key.replace(/,/g, ""))) {
+      best = value;
+      bestLen = key.length;
+    }
+  }
+  return best;
+}

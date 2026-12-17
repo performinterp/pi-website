@@ -6,9 +6,9 @@ import { fetchEvents } from "@/lib/events";
 import { eventSlug, findEventBySlug } from "@/lib/event-slug";
 import {
   accessCopy,
+  bslClaim,
   bslProvidedFor,
-  skipsRequest,
-  stepsToShow,
+  eventAccess,
   getVenueContact,
   getVenueDetails,
   getVenueFeatures,
@@ -85,22 +85,21 @@ export default async function EventDetailPage({ params }: Params) {
 
   const isBooked = event.interpreterStatus === "booked";
   const statusBadgeClass = isBooked ? "bg-pi-success-strong" : "bg-pi-warmth-strong";
-  const statusBadgeLabel = isBooked
-    ? `${langLabel} Interpreter Booked`
-    : `${langLabel} Available on Request`;
-
-  const venueContact = getVenueContact(event.venue);
+  // Scoped to this event: Wembley's concert steps do not apply to a football match.
+  const access = eventAccess(getVenueContact(event.venue), event);
+  const venueContact = access.contact;
   const bslProvided = bslProvidedFor(venueContact, event);
   const venueCopy = accessCopy(venueContact);
-  const noRequest = skipsRequest(venueContact, event);
-  const venueSteps = stepsToShow(venueContact);
-  // Booked events still need the steps that get a seat in the BSL area.
-  const showSteps =
-    venueSteps.length > 0 &&
-    (!isBooked ||
-      ["register_then_buy", "provided_no_request", "ticket_first"].includes(
-        venueContact?.accessOrder ?? ""
-      ));
+  const noRequest = !access.showRequestRoute;
+  const venueSteps = access.steps;
+  const showSteps = venueSteps.length > 0;
+  const statusBadgeLabel = isBooked
+    ? `${langLabel} Interpreter Booked`
+    : noRequest
+      ? venueContact?.bslScope
+        ? bslClaim(venueContact.bslScope)
+        : `${langLabel} provided at this venue`
+      : `${langLabel} Available on Request`;
   const venueDetails = getVenueDetails(event.venue);
   const features = getVenueFeatures(event.venue, event.name);
   // 3-tier resolution: row's MAPS URL → hardcoded VENUE_DETAILS → auto-built
@@ -461,10 +460,9 @@ export default async function EventDetailPage({ params }: Params) {
                   {bslProvided && (
                     <p className="mt-3 rounded-lg bg-pi-success-strong/10 p-3 text-sm font-medium text-pi-success-strong">
                       ✓{" "}
-                      {venueContact?.note ??
-                        (venueContact?.bslScope
-                          ? `${langLabel} at every ${venueContact.bslScope.replace(/s$/, "")} at this venue.`
-                          : `${langLabel} is provided at some events at this venue. Check the venue's steps.`)}
+                      {venueContact?.bslScope
+                        ? (venueContact.note ?? `${bslClaim(venueContact.bslScope)} at this venue.`)
+                        : `${langLabel} is provided at some events at this venue. Check the venue's steps.`}
                     </p>
                   )}
                 </div>

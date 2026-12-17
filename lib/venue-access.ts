@@ -35,6 +35,17 @@ export function noRequestNeeded(order?: AccessOrder): boolean {
 const isConcert = (e: { category?: string; categories?: string[] }) =>
   (e.categories?.length ? e.categories : [e.category ?? ""]).some((c) => /concert/i.test(c));
 
+// "concerts" (Wembley) is limited by event type; "main stage" (BST) covers the whole event.
+const inScope = (scope: string | undefined, e: { category?: string; categories?: string[] }) =>
+  scope === "concerts" ? isConcert(e) : true;
+
+/** The only BSL claim a scoped venue may make. */
+export function bslClaim(scope: string): string {
+  if (scope === "concerts") return "BSL at every concert";
+  if (scope === "main stage") return "BSL on the main stage";
+  return `BSL: ${scope}`;
+}
+
 /** True when BSL is promised for this event, not just somewhere at the venue. */
 export function bslProvidedFor(
   contact: AccessFields | undefined,
@@ -42,7 +53,7 @@ export function bslProvidedFor(
 ): boolean {
   if (!contact?.bslGuaranteed) return false;
   if (!contact.bslScope) return true;
-  return isConcert(event);
+  return inScope(contact.bslScope, event);
 }
 
 /**
@@ -56,11 +67,45 @@ export function skipsRequest(
 ): boolean {
   if (!noRequestNeeded(contact?.accessOrder)) return false;
   if (!event || !contact?.bslScope) return true;
-  return isConcert(event);
+  return inScope(contact.bslScope, event);
 }
 
 /** The general order line is only for venues with no order and no steps of their own. */
 export function showsGeneralLine(contact?: AccessFields): boolean {
   const known = !!contact?.accessOrder && contact.accessOrder !== "unknown";
   return !known && stepsToShow(contact).length === 0;
+}
+
+type EventLike = { category?: string; categories?: string[] };
+
+/**
+ * A venue's order, steps and note can be scoped (Wembley: concerts only). For an
+ * event outside that scope, drop them so the page gives general guidance.
+ */
+export function scopeToEvent<T extends AccessFields & { note?: string }>(
+  contact: T | undefined,
+  event: EventLike
+): T | undefined {
+  if (!contact?.bslScope || inScope(contact.bslScope, event)) return contact;
+  return {
+    ...contact,
+    accessOrder: undefined,
+    bookingSteps: undefined,
+    note: undefined,
+    bslGuaranteed: false,
+    bslScope: undefined,
+  };
+}
+
+/** What an event page shows: the venue's steps always, the request route unless BSL is provided. */
+export function eventAccess<T extends AccessFields & { note?: string }>(
+  contact: T | undefined,
+  event: EventLike
+) {
+  const scoped = scopeToEvent(contact, event);
+  return {
+    contact: scoped,
+    steps: stepsToShow(scoped),
+    showRequestRoute: !skipsRequest(scoped),
+  };
 }

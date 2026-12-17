@@ -4200,7 +4200,9 @@
         "BSL covers all acts on the Great Oak (Main) Stage.",
         "Email access@bst-hydepark.com for a wristband, or ask at the Access Hub on arrival.",
         "The page only mentions the Main Stage."
-      ]
+      ],
+      "bslGuaranteed": true,
+      "bslScope": "main stage"
     },
     "hyde park, london": {
       "email": "access@bst-hydepark.com",
@@ -4211,7 +4213,9 @@
         "BSL covers all acts on the Great Oak (Main) Stage.",
         "Email access@bst-hydepark.com for a wristband, or ask at the Access Hub on arrival.",
         "The page only mentions the Main Stage."
-      ]
+      ],
+      "bslGuaranteed": true,
+      "bslScope": "main stage"
     },
     "marlay park": {
       "email": "accessireland@festivalrepublic.com",

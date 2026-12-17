@@ -6,6 +6,7 @@ import Link from "next/link";
 import type { Event } from "@/lib/types";
 import type { ClubView } from "@/lib/clubs";
 import { eventSlug } from "@/lib/event-slug";
+import { skipsRequest, venueNamedIn } from "@/lib/venues";
 import {
   fuzzyMatch,
   findSimilarTerms,
@@ -74,6 +75,8 @@ function formatDateLabel(isoDate: string): string {
 export default function EventsFilter({ events, cities, categories, clubs }: Props) {
   const { on: easyRead } = useEasyRead();
   const [search, setSearch] = useState("");
+  // A search that names a venue where BSL is already provided gets no request button.
+  const searchNoRequest = skipsRequest(search.trim() ? venueNamedIn(search) : undefined);
   const [city, setCity] = useState("all");
   const [category, setCategory] = useState("all");
   const [club, setClub] = useState("all");
@@ -1001,15 +1004,19 @@ export default function EventsFilter({ events, cities, categories, clubs }: Prop
                 </>
               ) : (
                 <p className="mx-auto mt-3 max-w-md text-base text-pi-ink/70">
-                  We can ask the venue to book BSL or ISL for you.
+                  {searchNoRequest
+                    ? "This venue already provides BSL. You do not need to ask for an interpreter. See the venue's page for the steps."
+                    : "We can ask the venue to book BSL or ISL for you."}
                 </p>
               )}
-              <Link
-                href={`/events/request?event=${encodeURIComponent(search.trim())}`}
-                className="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-pi-warmth-strong px-6 py-3 text-base font-bold text-white shadow-lg shadow-pi-warmth/30 transition hover:brightness-110 hover:shadow-pi-warmth/50"
-              >
-                Request &ldquo;{search.trim()}&rdquo; →
-              </Link>
+              {!searchNoRequest && (
+                <Link
+                  href={`/events/request?event=${encodeURIComponent(search.trim())}`}
+                  className="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-pi-warmth-strong px-6 py-3 text-base font-bold text-white shadow-lg shadow-pi-warmth/30 transition hover:brightness-110 hover:shadow-pi-warmth/50"
+                >
+                  Request &ldquo;{search.trim()}&rdquo; →
+                </Link>
+              )}
             </>
           ) : (
             <>

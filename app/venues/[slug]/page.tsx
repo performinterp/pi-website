@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Mail, Link2, MapPin, ClipboardList } from "lucide-react";
 import {
   accessCopy,
+  bslClaim,
   getVenueContact,
   skipsRequest,
   stepsToShow,
@@ -260,7 +261,7 @@ export default async function VenueDetailPage({ params }: Params) {
           {contact?.bslGuaranteed && (
             <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-pi-success-strong/20 px-3 py-1.5 text-sm font-semibold text-white">
               {contact.bslScope
-                ? `✓ BSL at every ${contact.bslScope.replace(/s$/, "")} here`
+                ? `✓ ${bslClaim(contact.bslScope)} here`
                 : "✓ BSL provided at some events here. See the steps below."}
             </p>
           )}
