@@ -89,7 +89,7 @@ test("venue with SignVideo leads with calling in BSL", () => {
 test("event with BSL provided but request kept: scoped line, not 'No interpreter is booked'", () => {
   const ev = { name: "Arsenal v Brentford", isoDate: "2027-01-10", time: "15:00", venue: "Emirates Stadium", city: "London", language: "BSL", interpreterStatus: "request", soldOut: false, eventUrl: "" };
   const page = eventEasyRead(ev, false, true);
-  assert.ok(page.points.some((p) => /BSL is provided at this venue/.test(p.text)));
+  assert.ok(page.points.some((p) => /Some BSL is provided at this event/.test(p.text)));
   assert.ok(!page.points.some((p) => /No interpreter is booked/.test(p.text)));
   assert.equal(page.actions[0].label, "Need more than this? Ask for an interpreter");
   const booked = eventEasyRead({ ...ev, interpreterStatus: "booked" }, false, true);

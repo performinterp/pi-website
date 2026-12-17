@@ -59,7 +59,7 @@ export function eventEasyRead(
       : noRequest
         ? { icon: "📋", text: "You do not need to ask for an interpreter. Follow the venue's steps." }
         : provided
-          ? { icon: "📋", text: "BSL is provided at this venue. See the venue's steps." }
+          ? { icon: "📋", text: "Some BSL is provided at this event. See the venue's steps." }
           : { icon: "❓", text: "No interpreter is booked yet. You can ask for one." },
   );
   if (ev.soldOut) points.push({ icon: "⚠️", text: "Tickets are sold out." });
