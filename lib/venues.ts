@@ -27,7 +27,24 @@ export interface VenueContact {
   // requests from ticket holders. Mirrors the app's ticket_ref_policy.
   ticketRefPolicy?: string;
   ticketRefNote?: string;
+  // How a fan gets BSL here. Unset = we have not confirmed it.
+  accessOrder?: AccessOrder;
+  // This venue's own steps, in order. Older entries (OVO Arena Wembley, Circus
+  // Starr) use {step, text}; the venue page only shows steps once accessOrder is set.
+  bookingSteps?: (string | { step: number; text: string })[];
+  // e.g. "28 days"
+  noticePeriod?: string;
+  // Set when BSL is only promised for one kind of event (Wembley: "concerts").
+  bslScope?: string;
 }
+
+export type AccessOrder =
+  | "contact_first"
+  | "ticket_first"
+  | "register_then_buy"
+  | "provided_no_request"
+  | "promoter_per_event"
+  | "unknown";
 
 const ACCESS_FEATURE_DEFS = data.ACCESS_FEATURE_DEFS as Record<string, AccessFeatureDef>;
 const VENUE_ACCESS_FEATURES = data.VENUE_ACCESS_FEATURES as Record<string, string[]>;
@@ -150,4 +167,65 @@ export function findMatchingVenues(query: string): VenueMatch[] {
 
   matches.sort((a, b) => a.venueName.length - b.venueName.length);
   return matches;
+}
+
+// Venue-page wording for each access order. Venues with no confirmed order
+// get the general line.
+export interface AccessCopy {
+  heading: string;
+  intro: string;
+}
+
+export function accessCopy(contact?: VenueContact): AccessCopy {
+  switch (contact?.accessOrder) {
+    case "contact_first":
+      return {
+        heading: "Ask the access team first",
+        intro:
+          "Ask this venue's access team before you buy tickets. Ask about BSL or ISL, and for seats with a clear view of the interpreter.",
+      };
+    case "ticket_first":
+      return {
+        heading: "Buy your ticket first",
+        intro:
+          "This venue needs your ticket first. Buy a ticket, then send your request with your booking reference.",
+      };
+    case "register_then_buy":
+      return {
+        heading: "Register first, then book",
+        intro: "Follow these steps in this order.",
+      };
+    case "provided_no_request":
+      return {
+        heading: "BSL is already provided",
+        intro:
+          "You do not need to ask for an interpreter. Follow the steps below.",
+      };
+    case "promoter_per_event":
+      return {
+        heading: "Check each event's own page",
+        intro:
+          "Each event's promoter sets how access works. Check your event's own page before you buy.",
+      };
+    default:
+      return {
+        heading: "Check how this venue works",
+        intro:
+          "Check how this venue works before you buy. Most venues: ask the access team first. Some need your ticket first. Some already have BSL: buy in the BSL area.",
+      };
+  }
+}
+
+/** True when BSL is promised for this event, not just somewhere at the venue. */
+export function bslProvidedFor(
+  contact: VenueContact | undefined,
+  event: { category?: string; name?: string }
+): boolean {
+  if (!contact?.bslGuaranteed) return false;
+  if (!contact.bslScope) return true;
+  return /concert/i.test(`${event.category ?? ""} ${event.name ?? ""}`);
+}
+
+export function stepText(step: string | { text: string }): string {
+  return typeof step === "string" ? step : step.text;
 }

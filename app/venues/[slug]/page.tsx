@@ -3,7 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Mail, Link2, MapPin, ClipboardList } from "lucide-react";
 import {
+  accessCopy,
   getVenueContact,
+  stepText,
   getVenueDetails,
   getVenueFeatures,
   getAccessFeatureDef,
@@ -70,6 +72,7 @@ export default async function VenueDetailPage({ params }: Params) {
   const contact = getVenueContact(venue.key);
   const details = getVenueDetails(venue.key);
   const featureKeys = getVenueFeatures(venue.key);
+  const copy = accessCopy(contact);
 
   const events = await fetchEvents();
   const today = new Date();
@@ -253,7 +256,9 @@ export default async function VenueDetailPage({ params }: Params) {
           </p>
           {contact?.bslGuaranteed && (
             <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-pi-success-strong/20 px-3 py-1.5 text-sm font-semibold text-white">
-              ✓ BSL provided at all events here as standard
+              {contact.bslScope
+                ? `✓ BSL at every ${contact.bslScope.replace(/s$/, "")} here`
+                : "✓ BSL provided at some events here. See the steps below."}
             </p>
           )}
         </div>
@@ -272,12 +277,27 @@ export default async function VenueDetailPage({ params }: Params) {
             <div className="min-w-0 space-y-8">
               <section>
                 <h2 className="font-display text-2xl text-pi-ink md:text-3xl">
-                  Contact the venue's access team
+                  {copy.heading}
                 </h2>
-                <p className="mt-2 text-base text-pi-ink/65">
-                  Before you buy tickets, get in touch about BSL or ISL interpretation and ask
-                  for seats with a clear sightline to the interpreter.
-                </p>
+                <p className="mt-2 text-base text-pi-ink/65">{copy.intro}</p>
+
+                {contact?.accessOrder && contact.bookingSteps && contact.bookingSteps.length > 0 && (
+                  <ol className="mt-5 space-y-3">
+                    {contact.bookingSteps.map((step, i) => (
+                      <li key={stepText(step)} className="flex items-start gap-3">
+                        <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-pi-accent text-sm font-extrabold text-white">
+                          {i + 1}
+                        </span>
+                        <p className="text-base leading-relaxed text-pi-ink">{stepText(step)}</p>
+                      </li>
+                    ))}
+                  </ol>
+                )}
+                {contact?.noticePeriod && (
+                  <p className="mt-4 text-base font-semibold text-pi-ink">
+                    Notice needed: {contact.noticePeriod}
+                  </p>
+                )}
 
                 {(contact?.email || contact?.vrs || contact?.phone || contact?.form || contact?.url) ? (
                   <ul className="mt-5 space-y-3">
@@ -295,10 +315,10 @@ export default async function VenueDetailPage({ params }: Params) {
                             </span>
                             <div className="min-w-0">
                               <p className="text-xs font-bold uppercase tracking-wider text-pi-warmth-strong">
-                                Current BSL access route
+                                Venue contact form
                               </p>
                               <p className="mt-0.5 text-base font-semibold text-pi-ink">
-                                Request BSL via the venue&apos;s contact form
+                                Contact the venue using their form
                               </p>
                             </div>
                           </div>

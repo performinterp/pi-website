@@ -108,6 +108,11 @@ export default function RequestDraftBuilder({
     return /^required$/i.test(contact?.ticketRefPolicy ?? "");
   }, [venueName]);
 
+  const ticketNotice = useMemo(() => {
+    const trimmed = venueName.trim();
+    return trimmed.length < 3 ? undefined : getVenueContact(trimmed)?.noticePeriod;
+  }, [venueName]);
+
   const draft = useMemo(
     () =>
       buildDraft({
@@ -268,14 +273,14 @@ export default function RequestDraftBuilder({
               </p>
               <ol className="mt-3 space-y-3">
                 {[
-                  ["Buy any ticket.", "The cheapest ticket is fine."],
+                  ["Buy any ticket.", "The seat does not matter."],
                   [
                     "Find your booking reference.",
                     "It is in your confirmation email.",
                   ],
                   [
                     "Type your reference in the box below.",
-                    "The venue will move you to the BSL area.",
+                    "The venue will contact you about your seat.",
                   ],
                 ].map(([lead, rest], i) => (
                   <li key={lead} className="flex items-start gap-3">
@@ -288,6 +293,11 @@ export default function RequestDraftBuilder({
                   </li>
                 ))}
               </ol>
+              {ticketNotice && (
+                <p className="mt-3 text-base font-semibold text-pi-ink">
+                  Ask at least {ticketNotice} before the event.
+                </p>
+              )}
             </div>
           )}
         </div>

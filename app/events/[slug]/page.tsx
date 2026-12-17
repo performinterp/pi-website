@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { fetchEvents } from "@/lib/events";
 import { eventSlug, findEventBySlug } from "@/lib/event-slug";
 import {
+  bslProvidedFor,
   getVenueContact,
   getVenueDetails,
   getVenueFeatures,
@@ -86,6 +87,7 @@ export default async function EventDetailPage({ params }: Params) {
     : `${langLabel} Available on Request`;
 
   const venueContact = getVenueContact(event.venue);
+  const bslProvided = bslProvidedFor(venueContact, event);
   const venueDetails = getVenueDetails(event.venue);
   const features = getVenueFeatures(event.venue, event.name);
   // 3-tier resolution: row's MAPS URL → hardcoded VENUE_DETAILS → auto-built
@@ -391,7 +393,7 @@ export default async function EventDetailPage({ params }: Params) {
                   </li>
                 )}
               </ul>
-              {venueContact?.note && !venueContact.bslGuaranteed && (
+              {venueContact?.note && !bslProvided && (
                 <p className="mt-4 text-sm leading-relaxed text-pi-ink/70">
                   {venueContact.note}
                 </p>
@@ -434,10 +436,13 @@ export default async function EventDetailPage({ params }: Params) {
                       ? `${langLabel} interpretation is confirmed for this performance.`
                       : `${langLabel} interpretation is not yet confirmed. The venue accepts requests — use the form on this page and we'll contact them on your behalf.`}
                   </p>
-                  {venueContact?.bslGuaranteed && (
+                  {bslProvided && (
                     <p className="mt-3 rounded-lg bg-pi-success-strong/10 p-3 text-sm font-medium text-pi-success-strong">
-                      ✓ {venueContact.note ??
-                        `${langLabel} provided at all events at this venue as standard.`}
+                      ✓{" "}
+                      {venueContact?.note ??
+                        (venueContact?.bslScope
+                          ? `${langLabel} at every ${venueContact.bslScope.replace(/s$/, "")} at this venue.`
+                          : `${langLabel} is provided at some events at this venue. Check the venue's steps.`)}
                     </p>
                   )}
                 </div>
