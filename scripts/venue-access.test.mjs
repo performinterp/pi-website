@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { bslClaim, bslProvidedFor, eventAccess, showsGeneralLine, skipsRequest, stepsToShow } from "../lib/venue-access.ts";
+import { scopedGuidance, venueRequest, bslClaim, bslProvidedFor, eventAccess, showsGeneralLine, skipsRequest, stepsToShow } from "../lib/venue-access.ts";
 
 const wembley = { bslGuaranteed: true, bslScope: "concerts", accessOrder: "register_then_buy" };
 
@@ -118,4 +118,12 @@ test("Hyde Park non-BST event: no guarantee, request route", () => {
   const a = eventAccess(bst, ev);
   assert.equal(a.showRequestRoute, true);
   assert.deepEqual(a.steps, []);
+});
+
+test("venue page keeps a scoped request route for other events", () => {
+  assert.deepEqual(venueRequest(wembley), { show: true, label: "For other events here, ask for an interpreter", scoped: true });
+  assert.equal(venueRequest(bst).show, true);
+  assert.equal(venueRequest({ accessOrder: "provided_no_request" }).show, false);
+  assert.equal(venueRequest({ accessOrder: "contact_first" }).label, "Request an interpreter");
+  assert.match(scopedGuidance("football").intro, /Home matches/);
 });

@@ -115,3 +115,26 @@ export function eventAccess<T extends AccessFields & { note?: string }>(
     showRequestRoute: !skipsRequest(scoped, event),
   };
 }
+
+/** Venue-page request route. Scoped venues keep it, for the events outside their scope. */
+export function venueRequest(contact?: AccessFields): { show: boolean; label: string; scoped: boolean } {
+  if (!noRequestNeeded(contact?.accessOrder)) return { show: true, label: "Request an interpreter", scoped: false };
+  if (contact?.bslScope) return { show: true, label: "For other events here, ask for an interpreter", scoped: true };
+  return { show: false, label: "", scoped: false };
+}
+
+/** Heading and lead-in for a venue whose no-ask policy covers only some events. */
+export function scopedGuidance(scope: string): { heading: string; intro: string } {
+  const what =
+    scope === "concerts"
+      ? "Concerts"
+      : scope === "football"
+        ? "Home matches"
+        : scope === "BST main stage"
+          ? "BST main stage"
+          : "Some events";
+  return {
+    heading: `${what}: BSL is already provided`,
+    intro: `${what}: you do not need to ask for an interpreter. Follow the steps below. For other events here, use the request button.`,
+  };
+}

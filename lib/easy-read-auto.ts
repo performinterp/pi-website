@@ -94,6 +94,8 @@ export function venueEasyRead(v: {
   vrs?: string;
   /** Venue provides BSL without a request: point to its steps instead. */
   noRequest?: boolean;
+  /** BSL is provided at some events only; keep the request route for the rest. */
+  scopedNoRequest?: boolean;
 }): EasyReadPage {
   const points: EasyReadPoint[] = [
     { icon: "📍", text: `${v.name} is in ${v.city}.` },
@@ -101,7 +103,9 @@ export function venueEasyRead(v: {
   if (v.vrs) points.push({ icon: "📹", text: "You can call their access team in BSL. Use SignVideo." });
   else if (v.email || v.phone) points.push({ icon: "✉️", text: "You can contact their access team." });
   points.push(
-    v.noRequest
+    v.scopedNoRequest
+      ? { icon: "📋", text: "At some events here you do not need to ask. Follow the steps on this page. For other events, you can ask us." }
+      : v.noRequest
       ? { icon: "📋", text: "You do not need to ask for an interpreter. Follow the steps on this page." }
       : { icon: "❓", text: "You can ask us for an interpreter here." },
   );

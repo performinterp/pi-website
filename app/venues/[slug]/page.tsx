@@ -6,7 +6,7 @@ import {
   accessCopy,
   bslClaim,
   getVenueContact,
-  noRequestNeeded,
+  venueRequest,
   stepsToShow,
   getVenueDetails,
   getVenueFeatures,
@@ -76,8 +76,7 @@ export default async function VenueDetailPage({ params }: Params) {
   const featureKeys = getVenueFeatures(venue.key);
   const copy = accessCopy(contact);
   const steps = stepsToShow(contact);
-  // Venue-level view: steps are headed by the scope, so hide the request CTA when BSL is provided.
-  const noRequest = noRequestNeeded(contact?.accessOrder);
+  const request = venueRequest(contact);
 
   const events = await fetchEvents();
   const today = new Date();
@@ -270,7 +269,7 @@ export default async function VenueDetailPage({ params }: Params) {
       </section>
 
       <EasyReadSummary
-        page={venueEasyRead({ name: venue.display, city: venue.city, email: contact?.email, phone: contact?.phone, vrs: contact?.vrs, noRequest })}
+        page={venueEasyRead({ name: venue.display, city: venue.city, email: contact?.email, phone: contact?.phone, vrs: contact?.vrs, noRequest: !request.show, scopedNoRequest: request.scoped })}
       />
 
       <article className="bg-pi-canvas">
@@ -479,10 +478,10 @@ export default async function VenueDetailPage({ params }: Params) {
                 </div>
               )}
 
-              {!noRequest && (
+              {request.show && (
               <div className="rounded-2xl border border-pi-warmth/30 bg-pi-warmth/5 p-5">
                 <p className="font-display text-lg leading-tight text-pi-ink">
-                  Need an interpreter at this venue?
+                  {request.scoped ? "Other events at this venue" : "Need an interpreter at this venue?"}
                 </p>
                 <p className="mt-2 text-base text-pi-ink/70">
                   If a specific event isn&apos;t already covered, PI can contact the venue on your behalf.
@@ -491,7 +490,7 @@ export default async function VenueDetailPage({ params }: Params) {
                   href={`/events/request?venue=${encodeURIComponent(venue.display)}`}
                   className="mt-4 inline-flex items-center gap-2 rounded-full bg-pi-warmth-strong px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-pi-warmth/30 transition hover:brightness-110"
                 >
-                  Request an interpreter →
+                  {request.label} →
                 </Link>
               </div>
               )}

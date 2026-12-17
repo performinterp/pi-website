@@ -1,5 +1,5 @@
 import data from "./venue-data.json";
-import { showsGeneralLine, type AccessOrder } from "./venue-access";
+import { scopedGuidance, showsGeneralLine, type AccessOrder } from "./venue-access";
 
 export {
   bslClaim,
@@ -8,7 +8,9 @@ export {
   scopeToEvent,
   noRequestNeeded,
   showsGeneralLine,
+  scopedGuidance,
   skipsRequest,
+  venueRequest,
   stepText,
   stepsToShow,
   type AccessOrder,
@@ -204,6 +206,7 @@ export function accessCopy(contact?: VenueContact): AccessCopy {
         intro: "Follow these steps in this order.",
       };
     case "provided_no_request":
+      if (contact.bslScope) return scopedGuidance(contact.bslScope);
       return {
         heading: "BSL is already provided",
         intro:
