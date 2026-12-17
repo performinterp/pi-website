@@ -100,6 +100,15 @@ for (const [slug, { rows }] of Object.entries(final)) {
   if (CONCERT_SCOPE.has(slug)) for (const k of keys) contacts[k].bslScope = "concerts";
 }
 
+// OVO Arena Wembley has no row in FINAL.json. Replace its dangling note ("see
+// booking steps below") with the official wording.
+for (const [k, c] of Object.entries(contacts)) {
+  if (!/ovo (wembley )?arena|ovo arena/.test(norm(k)) || !/wembley/.test(norm(k))) continue;
+  c.note = "Email access@ovoarena.co.uk at least 28 days before the event. Subject to availability.";
+  c.noticePeriod = "28 days";
+  delete c.bookingSteps;
+}
+
 writeFileSync(DATA, JSON.stringify(data, null, 2) + "\n");
 writeFileSync(TREE, JSON.stringify(tree, null, 2) + "\n");
 

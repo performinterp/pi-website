@@ -2093,7 +2093,7 @@
       "noticePeriod": "28 days",
       "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
       "bookingSteps": [
-        "Buy a ticket (best price available).",
+        "Buy any ticket. The seat does not matter.",
         "Email access@theo2.co.uk with your booking number in the subject and body.",
         "Ask at least 28 days before the event.",
         "The O2 passes your request to PI, who try to arrange an interpreter."
@@ -2108,7 +2108,7 @@
       "noticePeriod": "28 days",
       "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
       "bookingSteps": [
-        "Buy a ticket (best price available).",
+        "Buy any ticket. The seat does not matter.",
         "Email access@theo2.co.uk with your booking number in the subject and body.",
         "Ask at least 28 days before the event.",
         "The O2 passes your request to PI, who try to arrange an interpreter."
@@ -2124,7 +2124,7 @@
       "noticePeriod": "28 days",
       "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
       "bookingSteps": [
-        "Buy a ticket (best price available).",
+        "Buy any ticket. The seat does not matter.",
         "Email access@theo2.co.uk with your booking number in the subject and body.",
         "Ask at least 28 days before the event.",
         "The O2 passes your request to PI, who try to arrange an interpreter."
@@ -2140,7 +2140,7 @@
       "noticePeriod": "28 days",
       "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
       "bookingSteps": [
-        "Buy a ticket (best price available).",
+        "Buy any ticket. The seat does not matter.",
         "Email access@theo2.co.uk with your booking number in the subject and body.",
         "Ask at least 28 days before the event.",
         "The O2 passes your request to PI, who try to arrange an interpreter."
@@ -2156,7 +2156,7 @@
       "noticePeriod": "28 days",
       "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
       "bookingSteps": [
-        "Buy a ticket (best price available).",
+        "Buy any ticket. The seat does not matter.",
         "Email access@theo2.co.uk with your booking number in the subject and body.",
         "Ask at least 28 days before the event.",
         "The O2 passes your request to PI, who try to arrange an interpreter."
@@ -2172,7 +2172,7 @@
       "noticePeriod": "28 days",
       "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
       "bookingSteps": [
-        "Buy a ticket (best price available).",
+        "Buy any ticket. The seat does not matter.",
         "Email access@theo2.co.uk with your booking number in the subject and body.",
         "Ask at least 28 days before the event.",
         "The O2 passes your request to PI, who try to arrange an interpreter."
@@ -2618,78 +2618,26 @@
     "ovo arena wembley": {
       "email": "access@ovoarena.co.uk",
       "paRefundEmail": "boxoffice@ovoarena.co.uk",
-      "bookingSteps": [
-        {
-          "step": 1,
-          "text": "Purchase your tickets (including your PA ticket) from the event page or AXS box office."
-        },
-        {
-          "step": 2,
-          "text": "To get your PA ticket refunded, scan your proof of eligibility to boxoffice@ovoarena.co.uk with your order number and show name."
-        },
-        {
-          "step": 3,
-          "text": "Email customerservices@ovoarena.co.uk to let the Access Team know you need a BSL interpreter. Include your booking details and CC admin@performanceinterpreting.co.uk so we can follow up."
-        }
-      ],
-      "note": "OVO Arena requires you to buy your PA ticket and then apply for a refund separately. See booking steps below."
+      "note": "Email access@ovoarena.co.uk at least 28 days before the event. Subject to availability.",
+      "noticePeriod": "28 days"
     },
     "ovo arena, wembley": {
       "email": "access@ovoarena.co.uk",
       "paRefundEmail": "boxoffice@ovoarena.co.uk",
-      "bookingSteps": [
-        {
-          "step": 1,
-          "text": "Purchase your tickets (including your PA ticket) from the event page or AXS box office."
-        },
-        {
-          "step": 2,
-          "text": "To get your PA ticket refunded, scan your proof of eligibility to boxoffice@ovoarena.co.uk with your order number and show name."
-        },
-        {
-          "step": 3,
-          "text": "Email customerservices@ovoarena.co.uk to let the Access Team know you need a BSL interpreter. Include your booking details and CC admin@performanceinterpreting.co.uk so we can follow up."
-        }
-      ],
-      "note": "OVO Arena requires you to buy your PA ticket and then apply for a refund separately. See booking steps below."
+      "note": "Email access@ovoarena.co.uk at least 28 days before the event. Subject to availability.",
+      "noticePeriod": "28 days"
     },
     "ovo arena, wembley, london": {
       "email": "access@ovoarena.co.uk",
       "paRefundEmail": "boxoffice@ovoarena.co.uk",
-      "bookingSteps": [
-        {
-          "step": 1,
-          "text": "Purchase your tickets (including your PA ticket) from the event page or AXS box office."
-        },
-        {
-          "step": 2,
-          "text": "To get your PA ticket refunded, scan your proof of eligibility to boxoffice@ovoarena.co.uk with your order number and show name."
-        },
-        {
-          "step": 3,
-          "text": "Email customerservices@ovoarena.co.uk to let the Access Team know you need a BSL interpreter. Include your booking details and CC admin@performanceinterpreting.co.uk so we can follow up."
-        }
-      ],
-      "note": "OVO Arena requires you to buy your PA ticket and then apply for a refund separately. See booking steps below."
+      "note": "Email access@ovoarena.co.uk at least 28 days before the event. Subject to availability.",
+      "noticePeriod": "28 days"
     },
     "ovo wembley arena": {
       "email": "access@ovoarena.co.uk",
       "paRefundEmail": "boxoffice@ovoarena.co.uk",
-      "bookingSteps": [
-        {
-          "step": 1,
-          "text": "Purchase your tickets (including your PA ticket) from the event page or AXS box office."
-        },
-        {
-          "step": 2,
-          "text": "To get your PA ticket refunded, scan your proof of eligibility to boxoffice@ovoarena.co.uk with your order number and show name."
-        },
-        {
-          "step": 3,
-          "text": "Email customerservices@ovoarena.co.uk to let the Access Team know you need a BSL interpreter. Include your booking details and CC admin@performanceinterpreting.co.uk so we can follow up."
-        }
-      ],
-      "note": "OVO Arena requires you to buy your PA ticket and then apply for a refund separately. See booking steps below."
+      "note": "Email access@ovoarena.co.uk at least 28 days before the event. Subject to availability.",
+      "noticePeriod": "28 days"
     },
     "sse arena wembley": {
       "email": "access@ovoarena.co.uk"
@@ -3199,7 +3147,7 @@
       "noticePeriod": "28 days",
       "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
       "bookingSteps": [
-        "Buy a ticket (best price available).",
+        "Buy any ticket. The seat does not matter.",
         "Email access@theo2.co.uk with your booking number in the subject and body.",
         "Ask at least 28 days before the event.",
         "The O2 passes your request to PI, who try to arrange an interpreter."

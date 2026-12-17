@@ -5,7 +5,9 @@ import { notFound } from "next/navigation";
 import { fetchEvents } from "@/lib/events";
 import { eventSlug, findEventBySlug } from "@/lib/event-slug";
 import {
+  accessCopy,
   bslProvidedFor,
+  stepText,
   getVenueContact,
   getVenueDetails,
   getVenueFeatures,
@@ -88,6 +90,7 @@ export default async function EventDetailPage({ params }: Params) {
 
   const venueContact = getVenueContact(event.venue);
   const bslProvided = bslProvidedFor(venueContact, event);
+  const venueCopy = accessCopy(venueContact);
   const venueDetails = getVenueDetails(event.venue);
   const features = getVenueFeatures(event.venue, event.name);
   // 3-tier resolution: row's MAPS URL → hardcoded VENUE_DETAILS → auto-built
@@ -288,13 +291,23 @@ export default async function EventDetailPage({ params }: Params) {
           const bookingPanel = venueContact || event.eventUrl ? (
             <div className="rounded-2xl border border-pi-ink/10 bg-white p-6 shadow-sm md:p-7">
               <h2 className="font-display text-xl text-pi-ink">
-                {isBooked ? "Book access tickets" : "Contact the venue"}
+                {isBooked ? "Book access tickets" : venueCopy.heading}
               </h2>
               <p className="mt-2 text-base text-pi-ink/65">
                 {isBooked
                   ? "Quickest route to your access ticket:"
-                  : "Use these to ask the venue for an interpreter:"}
+                  : venueCopy.intro}
               </p>
+              {!isBooked &&
+                venueContact?.accessOrder &&
+                venueContact.bookingSteps &&
+                venueContact.bookingSteps.length > 0 && (
+                  <ol className="mt-4 list-decimal space-y-2 pl-5 text-base text-pi-ink">
+                    {venueContact.bookingSteps.map((step) => (
+                      <li key={stepText(step)}>{stepText(step)}</li>
+                    ))}
+                  </ol>
+                )}
               <ul className="mt-4 space-y-3">
                 {venueContact?.vrs && (
                   <li>
