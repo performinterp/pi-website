@@ -41,6 +41,7 @@ export function eventEasyRead(
     Event,
     "name" | "isoDate" | "time" | "venue" | "city" | "language" | "interpreterStatus" | "soldOut" | "eventUrl"
   >,
+  noRequest = false,
 ): EasyReadPage {
   const where = ev.city && !ev.venue.includes(ev.city) ? `${ev.venue} in ${ev.city}` : ev.venue;
   const points: EasyReadPoint[] = [
@@ -53,7 +54,9 @@ export function eventEasyRead(
   points.push(
     booked
       ? interpreterPoint(ev.language)
-      : { icon: "❓", text: "No interpreter is booked yet. You can ask for one." },
+      : noRequest
+        ? { icon: "📋", text: "You do not need to ask for an interpreter. Follow the venue's steps." }
+        : { icon: "❓", text: "No interpreter is booked yet. You can ask for one." },
   );
   if (ev.soldOut) points.push({ icon: "⚠️", text: "Tickets are sold out." });
 
@@ -62,7 +65,9 @@ export function eventEasyRead(
     ? ev.eventUrl.startsWith("https://")
       ? [{ label: "Book tickets", href: ev.eventUrl }]
       : []
-    : [{ label: "Ask for an interpreter", href: requestHref }];
+    : noRequest
+      ? []
+      : [{ label: "Ask for an interpreter", href: requestHref }];
   return { title: ev.name, points, actions };
 }
 
@@ -87,21 +92,29 @@ export function venueEasyRead(v: {
   phone?: string;
   /** SignVideo (BSL video relay) link — the most direct route for a BSL user. */
   vrs?: string;
+  /** Venue provides BSL without a request: point to its steps instead. */
+  noRequest?: boolean;
 }): EasyReadPage {
   const points: EasyReadPoint[] = [
     { icon: "📍", text: `${v.name} is in ${v.city}.` },
   ];
   if (v.vrs) points.push({ icon: "📹", text: "You can call their access team in BSL. Use SignVideo." });
   else if (v.email || v.phone) points.push({ icon: "✉️", text: "You can contact their access team." });
-  points.push({ icon: "❓", text: "You can ask us for an interpreter here." });
+  points.push(
+    v.noRequest
+      ? { icon: "📋", text: "You do not need to ask for an interpreter. Follow the steps on this page." }
+      : { icon: "❓", text: "You can ask us for an interpreter here." },
+  );
 
   const actions = [];
   if (v.vrs) actions.push({ label: "Call in BSL", href: v.vrs });
   else if (v.email) actions.push({ label: "Email their access team", href: `mailto:${v.email}` });
   else if (v.phone) actions.push({ label: "Call their access team", href: `tel:${v.phone}` });
-  actions.push({
-    label: "Ask for an interpreter",
-    href: `/events/request?venue=${encodeURIComponent(v.name)}`,
-  });
+  if (!v.noRequest) {
+    actions.push({
+      label: "Ask for an interpreter",
+      href: `/events/request?venue=${encodeURIComponent(v.name)}`,
+    });
+  }
   return { title: v.name, points, actions };
 }

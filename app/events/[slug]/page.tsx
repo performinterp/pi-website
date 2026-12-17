@@ -7,7 +7,8 @@ import { eventSlug, findEventBySlug } from "@/lib/event-slug";
 import {
   accessCopy,
   bslProvidedFor,
-  stepText,
+  skipsRequest,
+  stepsToShow,
   getVenueContact,
   getVenueDetails,
   getVenueFeatures,
@@ -91,6 +92,15 @@ export default async function EventDetailPage({ params }: Params) {
   const venueContact = getVenueContact(event.venue);
   const bslProvided = bslProvidedFor(venueContact, event);
   const venueCopy = accessCopy(venueContact);
+  const noRequest = skipsRequest(venueContact, event);
+  const venueSteps = stepsToShow(venueContact);
+  // Booked events still need the steps that get a seat in the BSL area.
+  const showSteps =
+    venueSteps.length > 0 &&
+    (!isBooked ||
+      ["register_then_buy", "provided_no_request", "ticket_first"].includes(
+        venueContact?.accessOrder ?? ""
+      ));
   const venueDetails = getVenueDetails(event.venue);
   const features = getVenueFeatures(event.venue, event.name);
   // 3-tier resolution: row's MAPS URL → hardcoded VENUE_DETAILS → auto-built
@@ -277,7 +287,7 @@ export default async function EventDetailPage({ params }: Params) {
           </div>
         </div>
 
-        <EasyReadSummary page={eventEasyRead(event)} />
+        <EasyReadSummary page={eventEasyRead(event, noRequest)} />
 
         {/*
           Booking panel is rendered at TWO positions so the visual order is
@@ -298,16 +308,13 @@ export default async function EventDetailPage({ params }: Params) {
                   ? "Quickest route to your access ticket:"
                   : venueCopy.intro}
               </p>
-              {!isBooked &&
-                venueContact?.accessOrder &&
-                venueContact.bookingSteps &&
-                venueContact.bookingSteps.length > 0 && (
-                  <ol className="mt-4 list-decimal space-y-2 pl-5 text-base text-pi-ink">
-                    {venueContact.bookingSteps.map((step) => (
-                      <li key={stepText(step)}>{stepText(step)}</li>
-                    ))}
-                  </ol>
-                )}
+              {showSteps && (
+                <ol className="mt-4 list-decimal space-y-2 pl-5 text-base text-pi-ink">
+                  {venueSteps.map((step) => (
+                    <li key={step}>{step}</li>
+                  ))}
+                </ol>
+              )}
               <ul className="mt-4 space-y-3">
                 {venueContact?.vrs && (
                   <li>
@@ -339,7 +346,7 @@ export default async function EventDetailPage({ params }: Params) {
                     </a>
                   </li>
                 )}
-                {venueContact?.email && (
+                {venueContact?.email && !noRequest && (
                   <li>
                     <Link
                       href={`/events/request?event=${encodeURIComponent(event.name)}&venue=${encodeURIComponent(event.venue)}&date=${encodeURIComponent(event.isoDate)}`}
@@ -447,7 +454,9 @@ export default async function EventDetailPage({ params }: Params) {
                   <p className="mt-2 text-base leading-relaxed text-pi-ink/75">
                     {isBooked
                       ? `${langLabel} interpretation is confirmed for this performance.`
-                      : `${langLabel} interpretation is not yet confirmed. The venue accepts requests — use the form on this page and we'll contact them on your behalf.`}
+                      : noRequest
+                        ? `${langLabel} is provided at this venue. You do not need to ask for an interpreter. Follow the venue's steps.`
+                        : `${langLabel} interpretation is not yet confirmed. The venue accepts requests — use the form on this page and we'll contact them on your behalf.`}
                   </p>
                   {bslProvided && (
                     <p className="mt-3 rounded-lg bg-pi-success-strong/10 p-3 text-sm font-medium text-pi-success-strong">

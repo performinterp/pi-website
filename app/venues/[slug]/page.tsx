@@ -5,7 +5,8 @@ import { Mail, Link2, MapPin, ClipboardList } from "lucide-react";
 import {
   accessCopy,
   getVenueContact,
-  stepText,
+  skipsRequest,
+  stepsToShow,
   getVenueDetails,
   getVenueFeatures,
   getAccessFeatureDef,
@@ -73,6 +74,8 @@ export default async function VenueDetailPage({ params }: Params) {
   const details = getVenueDetails(venue.key);
   const featureKeys = getVenueFeatures(venue.key);
   const copy = accessCopy(contact);
+  const steps = stepsToShow(contact);
+  const noRequest = skipsRequest(contact);
 
   const events = await fetchEvents();
   const today = new Date();
@@ -265,7 +268,7 @@ export default async function VenueDetailPage({ params }: Params) {
       </section>
 
       <EasyReadSummary
-        page={venueEasyRead({ name: venue.display, city: venue.city, email: contact?.email, phone: contact?.phone, vrs: contact?.vrs })}
+        page={venueEasyRead({ name: venue.display, city: venue.city, email: contact?.email, phone: contact?.phone, vrs: contact?.vrs, noRequest })}
       />
 
       <article className="bg-pi-canvas">
@@ -281,14 +284,14 @@ export default async function VenueDetailPage({ params }: Params) {
                 </h2>
                 <p className="mt-2 text-base text-pi-ink/65">{copy.intro}</p>
 
-                {contact?.accessOrder && contact.bookingSteps && contact.bookingSteps.length > 0 && (
+                {steps.length > 0 && (
                   <ol className="mt-5 space-y-3">
-                    {contact.bookingSteps.map((step, i) => (
-                      <li key={stepText(step)} className="flex items-start gap-3">
+                    {steps.map((step, i) => (
+                      <li key={step} className="flex items-start gap-3">
                         <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-pi-accent text-sm font-extrabold text-white">
                           {i + 1}
                         </span>
-                        <p className="text-base leading-relaxed text-pi-ink">{stepText(step)}</p>
+                        <p className="text-base leading-relaxed text-pi-ink">{step}</p>
                       </li>
                     ))}
                   </ol>
@@ -472,6 +475,7 @@ export default async function VenueDetailPage({ params }: Params) {
                 </div>
               )}
 
+              {!noRequest && (
               <div className="rounded-2xl border border-pi-warmth/30 bg-pi-warmth/5 p-5">
                 <p className="font-display text-lg leading-tight text-pi-ink">
                   Need an interpreter at this venue?
@@ -486,6 +490,7 @@ export default async function VenueDetailPage({ params }: Params) {
                   Request an interpreter →
                 </Link>
               </div>
+              )}
             </aside>
           </div>
 

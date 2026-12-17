@@ -1,4 +1,14 @@
 import data from "./venue-data.json";
+import type { AccessOrder } from "./venue-access";
+
+export {
+  bslProvidedFor,
+  noRequestNeeded,
+  skipsRequest,
+  stepText,
+  stepsToShow,
+  type AccessOrder,
+} from "./venue-access";
 
 export interface AccessFeatureDef {
   icon: string;
@@ -38,13 +48,7 @@ export interface VenueContact {
   bslScope?: string;
 }
 
-export type AccessOrder =
-  | "contact_first"
-  | "ticket_first"
-  | "register_then_buy"
-  | "provided_no_request"
-  | "promoter_per_event"
-  | "unknown";
+
 
 const ACCESS_FEATURE_DEFS = data.ACCESS_FEATURE_DEFS as Record<string, AccessFeatureDef>;
 const VENUE_ACCESS_FEATURES = data.VENUE_ACCESS_FEATURES as Record<string, string[]>;
@@ -216,16 +220,3 @@ export function accessCopy(contact?: VenueContact): AccessCopy {
   }
 }
 
-/** True when BSL is promised for this event, not just somewhere at the venue. */
-export function bslProvidedFor(
-  contact: VenueContact | undefined,
-  event: { category?: string; name?: string }
-): boolean {
-  if (!contact?.bslGuaranteed) return false;
-  if (!contact.bslScope) return true;
-  return /concert/i.test(`${event.category ?? ""} ${event.name ?? ""}`);
-}
-
-export function stepText(step: string | { text: string }): string {
-  return typeof step === "string" ? step : step.text;
-}
