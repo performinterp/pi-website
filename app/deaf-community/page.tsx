@@ -49,7 +49,7 @@ const DEAF_COMMUNITY_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "What is 'proactive access' and which events have it?",
     answer:
-      "Proactive access means BSL interpreting is provided as standard at every event — without anyone needing to request it. Wembley Stadium is the leading example, where PI provides BSL interpreting at every event as default. We're working to extend this model across more venues.",
+      "Proactive access means BSL interpreting is provided as standard — without anyone needing to request it. Wembley Stadium is the leading example, where PI provides BSL interpreting at every concert as default. We're working to extend this model across more venues.",
   },
   {
     question: "What if I have feedback about an interpreted event I attended?",

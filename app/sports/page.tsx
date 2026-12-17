@@ -114,7 +114,7 @@ const SPORT_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "How early should sports clubs and rights holders book interpreters?",
     answer:
-      "As soon as the fixture date is confirmed. For regular Premier League and league fixtures we typically run a rolling booking with the club so a team is assigned for every relevant match. For one-off cup finals, international fixtures and tournaments, four to eight weeks ahead is typical. Tight requests are sometimes possible - we'll be honest about whether we can deliver the standard we'd want to.",
+      "As soon as the fixture date is confirmed. For regular Premier League and league fixtures we typically run a rolling booking with the club for the matches it covers. For one-off cup finals, international fixtures and tournaments, four to eight weeks ahead is typical. Tight requests are sometimes possible - we'll be honest about whether we can deliver the standard we'd want to.",
   },
   {
     question: "Do you cover women's sport and netball?",
@@ -482,7 +482,7 @@ export default function SportsPage() {
                 Find every BSL-interpreted fixture in one place
               </h2>
               <p className="mt-5 text-lg leading-relaxed text-pi-ink/80">
-                The free PI Events App lists every interpreted match and sporting event - by club, by competition, by interpreter on duty. Plan your match-day, request access for fixtures that don&rsquo;t yet have it, and give feedback after the whistle.
+                The free PI Events App lists the matches and sporting events PI knows have BSL or ISL - by club, by competition, by interpreter on duty. Plan your match-day, request access for fixtures that don&rsquo;t yet have it, and give feedback after the whistle.
               </p>
 
               <div className="mt-6 space-y-3">

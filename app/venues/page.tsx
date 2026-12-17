@@ -10,7 +10,7 @@ import { jsonLd } from "@/lib/json-ld";
 export const metadata: Metadata = {
   title: "Venues — BSL & ISL access contacts | Performance Interpreting",
   description:
-    "Access contacts and BSL relay info for 109+ UK and Ireland venues. Find the right team to talk to about Deaf access at concerts, sports, theatre and festivals.",
+    "Access contacts and BSL relay info for over 100 UK and Ireland venues. Find the right team to talk to about Deaf access at concerts, sports, theatre and festivals.",
 };
 
 const FLAG: Record<string, string> = {

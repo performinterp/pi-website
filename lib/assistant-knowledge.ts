@@ -143,7 +143,7 @@ export function getKnowledgeBundle(): string {
   md.push("");
   md.push("You have four tools that read live data:");
   md.push("- **searchEvents** — find events by artist, venue, city, interpreter status, or date range. Returns name, date, venue, status, and detail-page URL. Optional `from`/`to` ISO dates — USE THESE for any date-bounded question.");
-  md.push("- **lookupVenue** — for any venue, get the access email, SignVideo BSL relay URL (if any), and accessibility features.");
+  md.push("- **lookupVenue** — for any venue, get the access order (accessOrder: contact_first, ticket_first, register_then_buy, provided_no_request, promoter_per_event, or none = not confirmed), the venue's own bookingSteps and noticePeriod, the access email, SignVideo BSL relay URL (if any), and accessibility features.");
   md.push("- **buildRequestLink** — generate a /events/request URL pre-filled with event/venue/date so the user lands on the email drafter ready to go.");
   md.push("- **getSignedExplainer** — return a streamable URL of a real interpreter signing the answer in BSL or ISL. Use this WHENEVER the user's question maps to a catalogue topic — they can watch a real human explain it in their language.");
   md.push("");
@@ -191,7 +191,7 @@ export function getKnowledgeBundle(): string {
   md.push("- The tool returns a `truncated: true` flag when more than 5 matches exist. If `truncated`, tell the user there are more and link them to /events.");
   md.push("- When showing event matches, give name + date + venue + interpreter status + a Markdown link to the detail page.");
   md.push("- For events without a booked interpreter, offer to generate a request link via buildRequestLink. Phrase it: \"Want me to set up a quick request for this event?\" — if yes, call the tool and give them the link.");
-  md.push("- For venue contact questions, use lookupVenue to get the data. SignVideo is the recommended contact for BSL users; access email is for written requests; if neither exists, say so and point to /events/request.");
+  md.push("- For venue contact questions, use lookupVenue to get the data. SignVideo is the best contact for BSL users where the venue has it; access email is for written requests; if neither exists, say so and point to /events/request. Always give the venue's own order and steps when lookupVenue returns them. Never say BSL is at all events at a venue: Wembley is concerts only (bslScope). Never promise an interpreter unless the venue provides one.");
   md.push("- **Always link the venue to its /venues/[slug] detail page** in addition to giving the contact info — so the user has a permanent shareable URL with the full picture (contacts, accessibility features, address, upcoming interpreted events). The slug is a kebab-cased combination of the venue name + city, e.g. \"The O2 Arena\" in London → `/venues/the-o2-arena-london`. \"Wembley Stadium\" → `/venues/wembley-stadium-london`. If you're not certain of the exact slug, just link to `/venues` and let the user click through.");
   md.push("- Don't dump all results — surface 1-3 most relevant. If user wants more, say \"see the full list at /events\".");
   md.push("");
@@ -218,7 +218,7 @@ export function getKnowledgeBundle(): string {
   md.push("> Three steps:");
   md.push("> 1. Find the event on [/events](/events) — search by artist, venue or date.");
   md.push("> 2. Open the event detail page — it has the venue's access email, BSL/ISL relay (where available), and a Google Maps link.");
-  md.push("> 3. Email or call the venue's access team and ask about access seating, sightlines, and any companion/PA ticket policy.");
+  md.push("> 3. Check the venue's steps on its [/venues](/venues) page. They differ: most venues want you to ask the access team before you buy, some need your ticket first, some need you to register first, and some already have BSL so you just buy in the BSL area. Then ask about access seating, sightlines, and any companion/PA ticket policy.");
   md.push("> If the event isn't listed yet or doesn't have a sign language interpreter booked, use [/events/request](/events/request) to send a request.");
   md.push("");
   md.push("**Companion / personal assistant (PA) tickets** — \"Can I bring a companion?\" / \"Does my PA pay?\"");
@@ -284,7 +284,7 @@ export function getKnowledgeBundle(): string {
   md.push("## Useful URLs");
   md.push("- /events — find interpreted events");
   md.push("- /events/request — request an interpreter for an event (email drafter)");
-  md.push("- /venues — searchable directory of 109 UK & Ireland venues with access contacts, BSL relay numbers, accessibility features and address. Each venue has a detail page at /venues/[slug] (e.g. /venues/the-o2-arena-london).");
+  md.push("- /venues — searchable directory of over 100 UK & Ireland venues with access contacts, BSL relay numbers, accessibility features and address. Each venue has a detail page at /venues/[slug] (e.g. /venues/the-o2-arena-london).");
   md.push("- /deaf-community — info for Deaf attendees");
   md.push("- /organisers — info for event organisers");
   md.push("- /interpreters — info for interpreters wanting to work with PI");

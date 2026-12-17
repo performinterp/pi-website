@@ -205,6 +205,10 @@ const tools = {
         signVideoUrl: contact?.vrs || null,
         signVideoLabel: contact?.vrsLabel || null,
         bslGuaranteed: contact?.bslGuaranteed || false,
+        bslScope: contact?.bslScope || null,
+        accessOrder: contact?.accessOrder || null,
+        bookingSteps: contact?.bookingSteps || null,
+        noticePeriod: contact?.noticePeriod || null,
         note: contact?.note || null,
         address:
           details &&
