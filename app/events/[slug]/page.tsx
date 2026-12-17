@@ -309,8 +309,8 @@ export default async function EventDetailPage({ params }: Params) {
               )}
               {showSteps && (
                 <ol className="mt-4 list-decimal space-y-2 pl-5 text-base text-pi-ink">
-                  {venueSteps.map((step) => (
-                    <li key={step}>{step}</li>
+                  {venueSteps.map((step, i) => (
+                    <li key={i}>{step}</li>
                   ))}
                 </ol>
               )}

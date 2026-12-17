@@ -290,7 +290,7 @@ export default async function VenueDetailPage({ params }: Params) {
                 {steps.length > 0 && (
                   <ol className="mt-5 space-y-3">
                     {steps.map((step, i) => (
-                      <li key={step} className="flex items-start gap-3">
+                      <li key={i} className="flex items-start gap-3">
                         <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-pi-accent text-sm font-extrabold text-white">
                           {i + 1}
                         </span>
@@ -478,7 +478,6 @@ export default async function VenueDetailPage({ params }: Params) {
                 </div>
               )}
 
-              {request.show && (
               <div className="rounded-2xl border border-pi-warmth/30 bg-pi-warmth/5 p-5">
                 <p className="font-display text-lg leading-tight text-pi-ink">
                   {request.scoped ? "Need more than this?" : "Need an interpreter at this venue?"}
@@ -493,7 +492,6 @@ export default async function VenueDetailPage({ params }: Params) {
                   {request.label} →
                 </Link>
               </div>
-              )}
             </aside>
           </div>
 

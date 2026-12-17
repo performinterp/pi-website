@@ -121,9 +121,8 @@ test("Hyde Park non-BST event: no guarantee, request route", () => {
 });
 
 test("venue page keeps a scoped request route for other events", () => {
-  assert.deepEqual(venueRequest(wembley), { show: true, label: "Need more than this? Ask for an interpreter", scoped: true });
-  assert.equal(venueRequest(bst).show, true);
-  assert.equal(venueRequest({ accessOrder: "provided_no_request" }).show, true);
+  assert.deepEqual(venueRequest(wembley), { label: "Need more than this? Ask for an interpreter", scoped: true });
+  assert.equal(venueRequest({ accessOrder: "provided_no_request" }).scoped, true);
   assert.equal(venueRequest({ accessOrder: "contact_first" }).label, "Request an interpreter");
   assert.match(scopedGuidance("football:arsenal").intro, /Home matches/);
 });

@@ -132,10 +132,9 @@ export function eventAccess<T extends AccessFields & { note?: string }>(
 }
 
 /** Venue-page request route: always shown. Labelled "more" where some BSL is already provided. */
-export function venueRequest(contact?: AccessFields): { show: true; label: string; scoped: boolean } {
+export function venueRequest(contact?: AccessFields): { label: string; scoped: boolean } {
   const some = noRequestNeeded(contact?.accessOrder) || !!contact?.bslScope;
   return {
-    show: true,
     label: some ? "Need more than this? Ask for an interpreter" : "Request an interpreter",
     scoped: some,
   };
