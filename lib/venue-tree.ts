@@ -36,7 +36,7 @@ const RAW = treeData as Array<{
   cities: Array<{ name: string; venues: Array<{ key: string; display: string }> }>;
 }>;
 
-type RawVenue = { key: string; display: string; imageUrl?: string };
+type RawVenue = { key: string; display: string; imageUrl?: string; slug?: string };
 
 export const VENUE_TREE: VenueCountry[] = RAW.map((c) => ({
   country: c.country,
@@ -45,7 +45,8 @@ export const VENUE_TREE: VenueCountry[] = RAW.map((c) => ({
     venues: (city.venues as RawVenue[]).map((v) => ({
       key: v.key,
       display: v.display,
-      slug: slugify(`${v.display}-${city.name}`),
+      // An explicit slug keeps the URL stable when a venue is renamed.
+      slug: v.slug ?? slugify(`${v.display}-${city.name}`),
       imageUrl: v.imageUrl,
     })),
   })),

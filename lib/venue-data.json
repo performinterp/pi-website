@@ -2088,146 +2088,368 @@
       "email": "access@theo2.co.uk",
       "vrs": "https://service.signvideo.uk/webrtc//#/oneclickcall?dD1vMmFyZW5hQHNpZ252aWRlby51ayZ1PWFub255bW91cyZwPWFub255bW91cw==",
       "vrsLabel": "SignVideo",
-      "ticketRefPolicy": "required"
+      "ticketRefPolicy": "required",
+      "accessOrder": "ticket_first",
+      "noticePeriod": "28 days",
+      "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
+      "bookingSteps": [
+        "Buy a ticket (best price available).",
+        "Email access@theo2.co.uk with your booking number in the subject and body.",
+        "Ask at least 28 days before the event.",
+        "The O2 passes your request to PI, who try to arrange an interpreter."
+      ]
     },
     "o2 arena": {
       "email": "access@theo2.co.uk",
       "vrs": "https://service.signvideo.uk/webrtc//#/oneclickcall?dD1vMmFyZW5hQHNpZ252aWRlby51ayZ1PWFub255bW91cyZwPWFub255bW91cw==",
       "vrsLabel": "SignVideo",
-      "ticketRefPolicy": "required"
+      "ticketRefPolicy": "required",
+      "accessOrder": "ticket_first",
+      "noticePeriod": "28 days",
+      "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
+      "bookingSteps": [
+        "Buy a ticket (best price available).",
+        "Email access@theo2.co.uk with your booking number in the subject and body.",
+        "Ask at least 28 days before the event.",
+        "The O2 passes your request to PI, who try to arrange an interpreter."
+      ]
     },
     "the o2 arena": {
       "email": "access@theo2.co.uk",
       "vrs": "https://service.signvideo.uk/webrtc//#/oneclickcall?dD1vMmFyZW5hQHNpZ252aWRlby51ayZ1PWFub255bW91cyZwPWFub255bW91cw==",
       "vrsLabel": "SignVideo",
       "url": "https://www.theo2.co.uk/accessibility/bsl-interpreter-services",
-      "ticketRefPolicy": "required"
+      "ticketRefPolicy": "required",
+      "accessOrder": "ticket_first",
+      "noticePeriod": "28 days",
+      "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
+      "bookingSteps": [
+        "Buy a ticket (best price available).",
+        "Email access@theo2.co.uk with your booking number in the subject and body.",
+        "Ask at least 28 days before the event.",
+        "The O2 passes your request to PI, who try to arrange an interpreter."
+      ]
     },
     "the o2 arena, london": {
       "email": "access@theo2.co.uk",
       "vrs": "https://service.signvideo.uk/webrtc//#/oneclickcall?dD1vMmFyZW5hQHNpZ252aWRlby51ayZ1PWFub255bW91cyZwPWFub255bW91cw==",
       "vrsLabel": "SignVideo",
       "url": "https://www.theo2.co.uk/accessibility/bsl-interpreter-services",
-      "ticketRefPolicy": "required"
+      "ticketRefPolicy": "required",
+      "accessOrder": "ticket_first",
+      "noticePeriod": "28 days",
+      "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
+      "bookingSteps": [
+        "Buy a ticket (best price available).",
+        "Email access@theo2.co.uk with your booking number in the subject and body.",
+        "Ask at least 28 days before the event.",
+        "The O2 passes your request to PI, who try to arrange an interpreter."
+      ]
     },
     "indigo at the o2": {
       "email": "access@theo2.co.uk",
       "vrs": "https://service.signvideo.uk/webrtc//#/oneclickcall?dD1vMmFyZW5hQHNpZ252aWRlby51ayZ1PWFub255bW91cyZwPWFub255bW91cw==",
       "vrsLabel": "SignVideo",
       "url": "https://www.theo2.co.uk/accessibility/indigo-at-the-o2-2",
-      "ticketRefPolicy": "required"
+      "ticketRefPolicy": "required",
+      "accessOrder": "ticket_first",
+      "noticePeriod": "28 days",
+      "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
+      "bookingSteps": [
+        "Buy a ticket (best price available).",
+        "Email access@theo2.co.uk with your booking number in the subject and body.",
+        "Ask at least 28 days before the event.",
+        "The O2 passes your request to PI, who try to arrange an interpreter."
+      ]
     },
     "indigo at the o2, london": {
       "email": "access@theo2.co.uk",
       "vrs": "https://service.signvideo.uk/webrtc//#/oneclickcall?dD1vMmFyZW5hQHNpZ252aWRlby51ayZ1PWFub255bW91cyZwPWFub255bW91cw==",
       "vrsLabel": "SignVideo",
       "url": "https://www.theo2.co.uk/accessibility/indigo-at-the-o2-2",
-      "ticketRefPolicy": "required"
+      "ticketRefPolicy": "required",
+      "accessOrder": "ticket_first",
+      "noticePeriod": "28 days",
+      "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
+      "bookingSteps": [
+        "Buy a ticket (best price available).",
+        "Email access@theo2.co.uk with your booking number in the subject and body.",
+        "Ask at least 28 days before the event.",
+        "The O2 passes your request to PI, who try to arrange an interpreter."
+      ]
     },
     "wembley stadium": {
       "form": "https://help.wembleystadium.com/support/tickets/new",
       "vrs": "https://thefa.signvideo.net",
       "vrsLabel": "SignVideo",
-      "note": "BSL is provided at all Wembley events as standard. BSL access requests currently go through the venue's contact form above — a dedicated BSL access email is being arranged, and we'll add it here once it's live.",
-      "bslGuaranteed": true
+      "note": "BSL at every Wembley concert, so no need to ask for an interpreter. First register for a free Wembley Digital Access Pass or Nimbus Access Card (allow 48 hours). Then book the BSL area.",
+      "bslGuaranteed": true,
+      "accessOrder": "register_then_buy",
+      "bookingSteps": [
+        "Register for a free Wembley Digital Access Pass or Nimbus Access Card. Allow 48 hours.",
+        "Book a seat in the BSL area, in front of Block 123: call 0800 093 0824 (Mon–Fri 10–4) or use SignVideo.",
+        "No need to ask for an interpreter: BSL is at every concert."
+      ],
+      "bslScope": "concerts"
     },
     "wembley": {
       "form": "https://help.wembleystadium.com/support/tickets/new",
       "vrs": "https://thefa.signvideo.net",
       "vrsLabel": "SignVideo",
-      "note": "BSL is provided at all Wembley events as standard. BSL access requests currently go through the venue's contact form above — a dedicated BSL access email is being arranged, and we'll add it here once it's live.",
-      "bslGuaranteed": true
+      "note": "BSL at every Wembley concert, so no need to ask for an interpreter. First register for a free Wembley Digital Access Pass or Nimbus Access Card (allow 48 hours). Then book the BSL area.",
+      "bslGuaranteed": true,
+      "accessOrder": "register_then_buy",
+      "bookingSteps": [
+        "Register for a free Wembley Digital Access Pass or Nimbus Access Card. Allow 48 hours.",
+        "Book a seat in the BSL area, in front of Block 123: call 0800 093 0824 (Mon–Fri 10–4) or use SignVideo.",
+        "No need to ask for an interpreter: BSL is at every concert."
+      ],
+      "bslScope": "concerts"
     },
     "wembley stadium, london": {
       "form": "https://help.wembleystadium.com/support/tickets/new",
       "vrs": "https://thefa.signvideo.net",
       "vrsLabel": "SignVideo",
-      "note": "BSL is provided at all Wembley events as standard. BSL access requests currently go through the venue's contact form above — a dedicated BSL access email is being arranged, and we'll add it here once it's live.",
-      "bslGuaranteed": true
+      "note": "BSL at every Wembley concert, so no need to ask for an interpreter. First register for a free Wembley Digital Access Pass or Nimbus Access Card (allow 48 hours). Then book the BSL area.",
+      "bslGuaranteed": true,
+      "accessOrder": "register_then_buy",
+      "bookingSteps": [
+        "Register for a free Wembley Digital Access Pass or Nimbus Access Card. Allow 48 hours.",
+        "Book a seat in the BSL area, in front of Block 123: call 0800 093 0824 (Mon–Fri 10–4) or use SignVideo.",
+        "No need to ask for an interpreter: BSL is at every concert."
+      ],
+      "bslScope": "concerts"
     },
     "southbank centre": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "southbank centre, london": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "the southbank": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "the southbank centre": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "royal festival hall": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "rfh": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "rfh, the southbank": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "royal festival hall, southbank centre": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "queen elizabeth hall": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "qeh": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "qeh, the southbank": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "qeh, the southbank centre": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "purcell room": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "purcell room, the southbank": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "clore ballroom": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "clore ballroom, the southbank": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "hayward gallery": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "weston roof pavilion": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "st paul's roof pavilion": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "queen elizabeth hall foyer": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "level 5 fr, the southbank": {
       "email": "accesslist@southbankcentre.co.uk",
-      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/"
+      "url": "https://www.southbankcentre.co.uk/visit-us/access/access-scheme/",
+      "accessOrder": "contact_first",
+      "note": "Some Southbank Centre events have BSL. For ticketed shows, email the access team to book BSL seats, which are held for BSL users. Check each event page.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Email accesslist@southbankcentre.co.uk with the event and date.",
+        "For shows with held BSL seats, book through them, not the general sale."
+      ]
     },
     "utilita arena birmingham": {
       "form": "https://contactarenas.thenec.co.uk/",
@@ -2245,13 +2467,13 @@
       "url": "https://www.firstdirectbankarena.com/accessibility"
     },
     "ao arena": {
-      "email": "accessibility@ao-arena.com"
+      "email": "contactus@ao-arena.com"
     },
     "ao arena manchester": {
-      "email": "accessibility@ao-arena.com"
+      "email": "contactus@ao-arena.com"
     },
     "utilita arena sheffield": {
-      "email": "boxoffice@sheffieldarena.co.uk"
+      "email": "accessteam@utilitaarenasheffield.co.uk"
     },
     "m&s bank arena": {
       "email": "guestexperience@lexliverpool.com",
@@ -2271,10 +2493,24 @@
       "email": "booking.enquiries@sec.co.uk"
     },
     "motorpoint arena": {
-      "email": "accessibility@motorpointarenanottingham.com"
+      "email": "accessibility@motorpointarenanottingham.com",
+      "noticePeriod": "4 weeks",
+      "note": "Most shows offer BSL on request when you book accessible tickets. Allow four weeks' notice and check the show page.",
+      "bookingSteps": [
+        "Check the show page for BSL.",
+        "Ask for the interpreter when you book your tickets.",
+        "Allow at least four weeks."
+      ]
     },
     "motorpoint arena nottingham": {
-      "email": "accessibility@motorpointarenanottingham.com"
+      "email": "accessibility@motorpointarenanottingham.com",
+      "noticePeriod": "4 weeks",
+      "note": "Most shows offer BSL on request when you book accessible tickets. Allow four weeks' notice and check the show page.",
+      "bookingSteps": [
+        "Check the show page for BSL.",
+        "Ask for the interpreter when you book your tickets.",
+        "Allow at least four weeks."
+      ]
     },
     "emirates stadium": {
       "email": "arsenaldirect@arsenal.co.uk",
@@ -2300,28 +2536,84 @@
       "bslGuaranteed": true
     },
     "alexandra palace": {
-      "email": "access@alexandrapalace.com"
+      "email": "access@alexandrapalace.com",
+      "accessOrder": "contact_first",
+      "note": "Contact the Visitor Services team to ask for BSL interpretation. They need requests at least 6 weeks before the show. The venue does not say whether to buy first.",
+      "bookingSteps": [
+        "Contact Visitor Services (phone 0208 365 2121, Mon-Fri 9am-5pm) to ask for BSL.",
+        "Send your request at least 6 weeks before the show.",
+        "Ask whether to buy your ticket first."
+      ]
     },
     "alexandra palace, london": {
-      "email": "access@alexandrapalace.com"
+      "email": "access@alexandrapalace.com",
+      "accessOrder": "contact_first",
+      "note": "Contact the Visitor Services team to ask for BSL interpretation. They need requests at least 6 weeks before the show. The venue does not say whether to buy first.",
+      "bookingSteps": [
+        "Contact Visitor Services (phone 0208 365 2121, Mon-Fri 9am-5pm) to ask for BSL.",
+        "Send your request at least 6 weeks before the show.",
+        "Ask whether to buy your ticket first."
+      ]
     },
     "ally pally": {
-      "email": "access@alexandrapalace.com"
+      "email": "access@alexandrapalace.com",
+      "accessOrder": "contact_first",
+      "note": "Contact the Visitor Services team to ask for BSL interpretation. They need requests at least 6 weeks before the show. The venue does not say whether to buy first.",
+      "bookingSteps": [
+        "Contact Visitor Services (phone 0208 365 2121, Mon-Fri 9am-5pm) to ask for BSL.",
+        "Send your request at least 6 weeks before the show.",
+        "Ask whether to buy your ticket first."
+      ]
     },
     "abba arena": {
-      "email": "access@abbavoyage.com"
+      "email": "access@abbavoyage.com",
+      "accessOrder": "contact_first",
+      "note": "BSL-interpreted shows are on the dates listed on the accessibility page. Buy tickets by emailing the venue. Seats are held in Booth A, moving to Booth C from 2027.",
+      "bookingSteps": [
+        "Pick a BSL-interpreted date from the accessibility page.",
+        "Email the address on that page to buy tickets.",
+        "Seats are held in Booth A (Booth C from 2027), with the best view of the interpreter."
+      ]
     },
     "abba arena, london": {
-      "email": "access@abbavoyage.com"
+      "email": "access@abbavoyage.com",
+      "accessOrder": "contact_first",
+      "note": "BSL-interpreted shows are on the dates listed on the accessibility page. Buy tickets by emailing the venue. Seats are held in Booth A, moving to Booth C from 2027.",
+      "bookingSteps": [
+        "Pick a BSL-interpreted date from the accessibility page.",
+        "Email the address on that page to buy tickets.",
+        "Seats are held in Booth A (Booth C from 2027), with the best view of the interpreter."
+      ]
     },
     "abba voyage": {
-      "email": "access@abbavoyage.com"
+      "email": "access@abbavoyage.com",
+      "accessOrder": "contact_first",
+      "note": "BSL-interpreted shows are on the dates listed on the accessibility page. Buy tickets by emailing the venue. Seats are held in Booth A, moving to Booth C from 2027.",
+      "bookingSteps": [
+        "Pick a BSL-interpreted date from the accessibility page.",
+        "Email the address on that page to buy tickets.",
+        "Seats are held in Booth A (Booth C from 2027), with the best view of the interpreter."
+      ]
     },
     "pudding mill lane": {
-      "email": "access@abbavoyage.com"
+      "email": "access@abbavoyage.com",
+      "accessOrder": "contact_first",
+      "note": "BSL-interpreted shows are on the dates listed on the accessibility page. Buy tickets by emailing the venue. Seats are held in Booth A, moving to Booth C from 2027.",
+      "bookingSteps": [
+        "Pick a BSL-interpreted date from the accessibility page.",
+        "Email the address on that page to buy tickets.",
+        "Seats are held in Booth A (Booth C from 2027), with the best view of the interpreter."
+      ]
     },
     "pudding mill lane, london": {
-      "email": "access@abbavoyage.com"
+      "email": "access@abbavoyage.com",
+      "accessOrder": "contact_first",
+      "note": "BSL-interpreted shows are on the dates listed on the accessibility page. Buy tickets by emailing the venue. Seats are held in Booth A, moving to Booth C from 2027.",
+      "bookingSteps": [
+        "Pick a BSL-interpreted date from the accessibility page.",
+        "Email the address on that page to buy tickets.",
+        "Seats are held in Booth A (Booth C from 2027), with the best view of the interpreter."
+      ]
     },
     "ovo arena wembley": {
       "email": "access@ovoarena.co.uk",
@@ -2423,11 +2715,23 @@
     },
     "royal albert hall": {
       "email": "access@royalalberthall.com",
-      "url": "https://www.royalalberthall.com/visit/accessibility-at-the-hall/access-booking-form/"
+      "url": "https://www.royalalberthall.com/visit/accessibility-at-the-hall/access-booking-form/",
+      "note": "Only some events have BSL. Check the event page for BSL seats, then book those seats. For help, use the Hall's access booking team.",
+      "bookingSteps": [
+        "Check the event page says BSL interpreted.",
+        "Choose the BSL seats it names.",
+        "Use the access booking team if you need help."
+      ]
     },
     "royal albert hall, london": {
       "email": "access@royalalberthall.com",
-      "url": "https://www.royalalberthall.com/visit/accessibility-at-the-hall/access-booking-form/"
+      "url": "https://www.royalalberthall.com/visit/accessibility-at-the-hall/access-booking-form/",
+      "note": "Only some events have BSL. Check the event page for BSL seats, then book those seats. For help, use the Hall's access booking team.",
+      "bookingSteps": [
+        "Check the event page says BSL interpreted.",
+        "Choose the BSL seats it names.",
+        "Use the access booking team if you need help."
+      ]
     },
     "london stadium": {
       "email": "ticketing@london-stadium.com",
@@ -2480,34 +2784,82 @@
       ]
     },
     "shepherd's bush empire": {
-      "email": "access@o2shepherdsbushempire.co.uk"
+      "email": "access@o2shepherdsbushempire.co.uk",
+      "accessOrder": "contact_first",
+      "note": "Contact the venue before you buy to say you need a BSL interpreter. The venue needs 31 days' notice. Interpreters are arranged on request, not guaranteed.",
+      "bookingSteps": [
+        "Email access@o2shepherdsbushempire.co.uk or phone before buying.",
+        "Ask at least 31 days before the show.",
+        "Buy through an authorised outlet.",
+        "Contact the venue again to finish your reservation."
+      ]
     },
     "shepherds bush empire": {
-      "email": "access@o2shepherdsbushempire.co.uk"
+      "email": "access@o2shepherdsbushempire.co.uk",
+      "accessOrder": "contact_first",
+      "note": "Contact the venue before you buy to say you need a BSL interpreter. The venue needs 31 days' notice. Interpreters are arranged on request, not guaranteed.",
+      "bookingSteps": [
+        "Email access@o2shepherdsbushempire.co.uk or phone before buying.",
+        "Ask at least 31 days before the show.",
+        "Buy through an authorised outlet.",
+        "Contact the venue again to finish your reservation."
+      ]
     },
     "o2 shepherds bush empire": {
-      "email": "access@o2shepherdsbushempire.co.uk"
+      "email": "access@o2shepherdsbushempire.co.uk",
+      "accessOrder": "contact_first",
+      "note": "Contact the venue before you buy to say you need a BSL interpreter. The venue needs 31 days' notice. Interpreters are arranged on request, not guaranteed.",
+      "bookingSteps": [
+        "Email access@o2shepherdsbushempire.co.uk or phone before buying.",
+        "Ask at least 31 days before the show.",
+        "Buy through an authorised outlet.",
+        "Contact the venue again to finish your reservation."
+      ]
     },
     "o2 shepherd's bush empire": {
-      "email": "access@o2shepherdsbushempire.co.uk"
+      "email": "access@o2shepherdsbushempire.co.uk",
+      "accessOrder": "contact_first",
+      "note": "Contact the venue before you buy to say you need a BSL interpreter. The venue needs 31 days' notice. Interpreters are arranged on request, not guaranteed.",
+      "bookingSteps": [
+        "Email access@o2shepherdsbushempire.co.uk or phone before buying.",
+        "Ask at least 31 days before the show.",
+        "Buy through an authorised outlet.",
+        "Contact the venue again to finish your reservation."
+      ]
     },
     "shepherd's bush empire, london": {
-      "email": "access@o2shepherdsbushempire.co.uk"
+      "email": "access@o2shepherdsbushempire.co.uk",
+      "accessOrder": "contact_first",
+      "note": "Contact the venue before you buy to say you need a BSL interpreter. The venue needs 31 days' notice. Interpreters are arranged on request, not guaranteed.",
+      "bookingSteps": [
+        "Email access@o2shepherdsbushempire.co.uk or phone before buying.",
+        "Ask at least 31 days before the show.",
+        "Buy through an authorised outlet.",
+        "Contact the venue again to finish your reservation."
+      ]
     },
     "shepherds bush empire, london": {
-      "email": "access@o2shepherdsbushempire.co.uk"
+      "email": "access@o2shepherdsbushempire.co.uk",
+      "accessOrder": "contact_first",
+      "note": "Contact the venue before you buy to say you need a BSL interpreter. The venue needs 31 days' notice. Interpreters are arranged on request, not guaranteed.",
+      "bookingSteps": [
+        "Email access@o2shepherdsbushempire.co.uk or phone before buying.",
+        "Ask at least 31 days before the show.",
+        "Buy through an authorised outlet.",
+        "Contact the venue again to finish your reservation."
+      ]
     },
     "roundhouse": {
-      "email": "access@roundhouse.org.uk"
+      "email": "accessbookings@roundhouse.org.uk"
     },
     "roundhouse, london": {
-      "email": "access@roundhouse.org.uk"
+      "email": "accessbookings@roundhouse.org.uk"
     },
     "the roundhouse": {
-      "email": "access@roundhouse.org.uk"
+      "email": "accessbookings@roundhouse.org.uk"
     },
     "the roundhouse, london": {
-      "email": "access@roundhouse.org.uk"
+      "email": "accessbookings@roundhouse.org.uk"
     },
     "o2 academy brixton": {
       "email": "access@o2academybrixton.co.uk"
@@ -2531,19 +2883,53 @@
       "email": "access@o2forumkentishtown.co.uk"
     },
     "o2 forum, kentish town": {
-      "email": "access@o2forumkentishtown.co.uk"
+      "email": "access@o2forumkentishtown.co.uk",
+      "accessOrder": "contact_first",
+      "note": "Ask the venue's access team for a BSL interpreter before you buy. They need 31 days' notice.",
+      "bookingSteps": [
+        "Email or call the access team before you buy.",
+        "Say the event and date, and that you need BSL.",
+        "Ask at least 31 days before the show.",
+        "Buy your ticket, then finish the booking with them."
+      ]
     },
     "o2 kentish forum": {
-      "email": "access@o2forumkentishtown.co.uk"
+      "email": "access@o2forumkentishtown.co.uk",
+      "accessOrder": "contact_first",
+      "note": "Ask the venue's access team for a BSL interpreter before you buy. They need 31 days' notice.",
+      "bookingSteps": [
+        "Email or call the access team before you buy.",
+        "Say the event and date, and that you need BSL.",
+        "Ask at least 31 days before the show.",
+        "Buy your ticket, then finish the booking with them."
+      ]
     },
     "o2 kentish forum, london": {
-      "email": "access@o2forumkentishtown.co.uk"
+      "email": "access@o2forumkentishtown.co.uk",
+      "accessOrder": "contact_first",
+      "note": "Ask the venue's access team for a BSL interpreter before you buy. They need 31 days' notice.",
+      "bookingSteps": [
+        "Email or call the access team before you buy.",
+        "Say the event and date, and that you need BSL.",
+        "Ask at least 31 days before the show.",
+        "Buy your ticket, then finish the booking with them."
+      ]
     },
     "shoreditch town hall": {
-      "email": "info@shoreditchtownhall.com"
+      "email": "info@shoreditchtownhall.com",
+      "note": "BSL depends on the show. Check the event page for BSL performances, or ask the venue.",
+      "bookingSteps": [
+        "Check the event page for a BSL performance.",
+        "Ask the venue about access before you rely on it."
+      ]
     },
     "shoreditch town hall, london": {
-      "email": "info@shoreditchtownhall.com"
+      "email": "info@shoreditchtownhall.com",
+      "note": "BSL depends on the show. Check the event page for BSL performances, or ask the venue.",
+      "bookingSteps": [
+        "Check the event page for a BSL performance.",
+        "Ask the venue about access before you rely on it."
+      ]
     },
     "allianz stadium": {
       "vrs": "https://signvideo.co.uk/",
@@ -2570,16 +2956,36 @@
       "form": "https://help.englandrugby.com/support/tickets/new"
     },
     "3arena": {
-      "email": "enquiry@3arena.ie"
+      "email": "enquiry@3arena.ie",
+      "note": "3Arena's ticket page does not cover sign language. To ask about ISL, email the venue at enquiry@3arena.ie.",
+      "bookingSteps": [
+        "Email enquiry@3arena.ie and ask about ISL before you book.",
+        "Buy through Ticketmaster."
+      ]
     },
     "3arena, dublin": {
-      "email": "enquiry@3arena.ie"
+      "email": "enquiry@3arena.ie",
+      "note": "3Arena's ticket page does not cover sign language. To ask about ISL, email the venue at enquiry@3arena.ie.",
+      "bookingSteps": [
+        "Email enquiry@3arena.ie and ask about ISL before you book.",
+        "Buy through Ticketmaster."
+      ]
     },
     "3 arena": {
-      "email": "enquiry@3arena.ie"
+      "email": "enquiry@3arena.ie",
+      "note": "3Arena's ticket page does not cover sign language. To ask about ISL, email the venue at enquiry@3arena.ie.",
+      "bookingSteps": [
+        "Email enquiry@3arena.ie and ask about ISL before you book.",
+        "Buy through Ticketmaster."
+      ]
     },
     "3 arena, dublin": {
-      "email": "enquiry@3arena.ie"
+      "email": "enquiry@3arena.ie",
+      "note": "3Arena's ticket page does not cover sign language. To ask about ISL, email the venue at enquiry@3arena.ie.",
+      "bookingSteps": [
+        "Email enquiry@3arena.ie and ask about ISL before you book.",
+        "Buy through Ticketmaster."
+      ]
     },
     "old trafford": {
       "email": "accessibility@manutd.co.uk",
@@ -2605,31 +3011,82 @@
       "email": "access@o2apollomanchester.co.uk"
     },
     "o2 apollo, manchester": {
-      "email": "access@o2apollomanchester.co.uk"
+      "email": "access@o2apollomanchester.co.uk",
+      "accessOrder": "contact_first",
+      "noticePeriod": "31 days",
+      "note": "Ask the venue's access team for a BSL interpreter before you buy. They need 31 days' notice.",
+      "bookingSteps": [
+        "Email or call the access team before you buy.",
+        "Say the event and date, and that you need BSL.",
+        "Ask at least 31 days before the show.",
+        "Then buy your ticket."
+      ]
     },
     "apollo manchester": {
-      "email": "access@o2apollomanchester.co.uk"
+      "email": "access@o2apollomanchester.co.uk",
+      "accessOrder": "contact_first",
+      "noticePeriod": "31 days",
+      "note": "Ask the venue's access team for a BSL interpreter before you buy. They need 31 days' notice.",
+      "bookingSteps": [
+        "Email or call the access team before you buy.",
+        "Say the event and date, and that you need BSL.",
+        "Ask at least 31 days before the show.",
+        "Then buy your ticket."
+      ]
     },
     "o2 victoria warehouse": {
-      "email": "access@o2victoriawarehouse.co.uk"
+      "email": "access@o2victoriawarehouse.co.uk",
+      "noticePeriod": "31 days",
+      "note": "Ask the venue's access team for a BSL interpreter. They need 31 days' notice.",
+      "bookingSteps": [
+        "Email the access team with the event and date, and say you need BSL.",
+        "Ask at least 31 days before the show."
+      ]
     },
     "o2 victoria warehouse manchester": {
       "email": "access@o2victoriawarehouse.co.uk"
     },
     "o2 victoria warehouse, manchester": {
-      "email": "access@o2victoriawarehouse.co.uk"
+      "email": "access@o2victoriawarehouse.co.uk",
+      "noticePeriod": "31 days",
+      "note": "Ask the venue's access team for a BSL interpreter. They need 31 days' notice.",
+      "bookingSteps": [
+        "Email the access team with the event and date, and say you need BSL.",
+        "Ask at least 31 days before the show."
+      ]
     },
     "o2 victoria manchester": {
-      "email": "access@o2victoriawarehouse.co.uk"
+      "email": "access@o2victoriawarehouse.co.uk",
+      "noticePeriod": "31 days",
+      "note": "Ask the venue's access team for a BSL interpreter. They need 31 days' notice.",
+      "bookingSteps": [
+        "Email the access team with the event and date, and say you need BSL.",
+        "Ask at least 31 days before the show."
+      ]
     },
     "victoria warehouse": {
-      "email": "access@o2victoriawarehouse.co.uk"
+      "email": "access@o2victoriawarehouse.co.uk",
+      "noticePeriod": "31 days",
+      "note": "Ask the venue's access team for a BSL interpreter. They need 31 days' notice.",
+      "bookingSteps": [
+        "Email the access team with the event and date, and say you need BSL.",
+        "Ask at least 31 days before the show."
+      ]
     },
     "o2 academy glasgow": {
       "email": "access@o2academyglasgow.co.uk"
     },
     "o2 academy, glasgow": {
-      "email": "access@o2academyglasgow.co.uk"
+      "email": "access@o2academyglasgow.co.uk",
+      "accessOrder": "ticket_first",
+      "noticePeriod": "31 days",
+      "note": "Buy your ticket first, then contact the venue to ask for a BSL interpreter. The venue needs 31 days' notice. Interpreters are arranged on request, not guaranteed.",
+      "bookingSteps": [
+        "Buy your ticket from an official outlet.",
+        "Email access@o2academyglasgow.co.uk or phone 0141 418 3000 (11am-4pm, Mon-Fri).",
+        "Ask for a BSL interpreter at least 31 days before the show.",
+        "Bring your booking confirmation."
+      ]
     },
     "bournemouth international centre": {
       "email": "access@bhlive.org.uk"
@@ -2681,10 +3138,22 @@
       "vrsLabel": "SignVideo"
     },
     "watford colosseum": {
-      "email": "general@watfordcolosseum.co.uk"
+      "email": "general@watfordcolosseum.co.uk",
+      "accessOrder": "contact_first",
+      "note": "BSL is offered wherever possible, not at every event. Email the venue as soon as a show goes on sale, before it sells out.",
+      "bookingSteps": [
+        "Email general@watfordcolosseum.co.uk soon after the show goes on sale.",
+        "Say you need BSL and which show."
+      ]
     },
     "watford colosseum, watford": {
-      "email": "general@watfordcolosseum.co.uk"
+      "email": "general@watfordcolosseum.co.uk",
+      "accessOrder": "contact_first",
+      "note": "BSL is offered wherever possible, not at every event. Email the venue as soon as a show goes on sale, before it sells out.",
+      "bookingSteps": [
+        "Email general@watfordcolosseum.co.uk soon after the show goes on sale.",
+        "Say you need BSL and which show."
+      ]
     },
     "epsom playhouse": {
       "email": "tplayhouse@epsom-ewell.gov.uk"
@@ -2725,7 +3194,16 @@
       "email": "access@theo2.co.uk",
       "vrs": "https://service.signvideo.uk/webrtc//#/oneclickcall?dD1vMmFyZW5hQHNpZ252aWRlby51ayZ1PWFub255bW91cyZwPWFub255bW91cw==",
       "vrsLabel": "SignVideo",
-      "ticketRefPolicy": "required"
+      "ticketRefPolicy": "required",
+      "accessOrder": "ticket_first",
+      "noticePeriod": "28 days",
+      "note": "Buy a ticket first, then email the access team quoting your booking number, at least 28 days before. If no interpreter can be arranged, The O2 refunds your ticket. No booking if sold out.",
+      "bookingSteps": [
+        "Buy a ticket (best price available).",
+        "Email access@theo2.co.uk with your booking number in the subject and body.",
+        "Ask at least 28 days before the event.",
+        "The O2 passes your request to PI, who try to arrange an interpreter."
+      ]
     },
     "edinburgh caste": {
       "email": "info@castle-concerts.co.uk"
@@ -2734,20 +3212,45 @@
       "email": "info@castle-concerts.co.uk"
     },
     "knebworth park": {
-      "email": ""
+      "email": "",
+      "accessOrder": "promoter_per_event",
+      "note": "Knebworth access is set by each event's promoter. Check your event's own page. For Iron Maiden 2026, BSL requests went to customerservices@gigantic.com.",
+      "bookingSteps": [
+        "Check your event's own website for its access page.",
+        "Follow that page's BSL request step."
+      ]
     },
     "knebworth park, hertfordshire": {
-      "email": ""
+      "email": "",
+      "accessOrder": "promoter_per_event",
+      "note": "Knebworth access is set by each event's promoter. Check your event's own page. For Iron Maiden 2026, BSL requests went to customerservices@gigantic.com.",
+      "bookingSteps": [
+        "Check your event's own website for its access page.",
+        "Follow that page's BSL request step."
+      ]
     },
     "bournemouth pavilion": {
       "email": "access@bhlive.org.uk"
     },
     "victorious festival": {
-      "email": "access@victoriousfestival.co.uk"
+      "email": "access@victoriousfestival.co.uk",
+      "accessOrder": "promoter_per_event",
+      "note": "Victorious Festival 2027 has BSL interpreters at both stages. Email the BSL address on the festival access page to say you are coming. Festival only, not other Portsmouth events.",
+      "bookingSteps": [
+        "Email the BSL address on the festival access page to say you are coming and want to use the BSL Access service.",
+        "Buy your ticket from the official Victorious site.",
+        "Use the festival access form for other needs."
+      ]
     },
     "portsmouth": {
       "email": "access@victoriousfestival.co.uk",
-      "note": "Victorious Festival — contact their access team"
+      "note": "Victorious Festival 2027 has BSL interpreters at both stages. Email the BSL address on the festival access page to say you are coming. Festival only, not other Portsmouth events.",
+      "accessOrder": "promoter_per_event",
+      "bookingSteps": [
+        "Email the BSL address on the festival access page to say you are coming and want to use the BSL Access service.",
+        "Buy your ticket from the official Victorious site.",
+        "Use the festival access form for other needs."
+      ]
     },
     "leeds festival": {
       "email": "",
@@ -2774,44 +3277,100 @@
       "note": "GWR Park — contact the event organiser directly"
     },
     "barbican centre": {
-      "email": "access@barbican.org.uk"
+      "email": "access@barbican.org.uk",
+      "accessOrder": "register_then_buy",
+      "note": "Only some events have BSL. Log in with your access needs to see BSL seats near the signer, and book early.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Register or log in with your access requirements.",
+        "Book early and ask for the seats near the signer."
+      ]
     },
     "barbican centre, london": {
-      "email": "access@barbican.org.uk"
+      "email": "access@barbican.org.uk",
+      "accessOrder": "register_then_buy",
+      "note": "Only some events have BSL. Log in with your access needs to see BSL seats near the signer, and book early.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Register or log in with your access requirements.",
+        "Book early and ask for the seats near the signer."
+      ]
     },
     "the barbican": {
-      "email": "access@barbican.org.uk"
+      "email": "access@barbican.org.uk",
+      "accessOrder": "register_then_buy",
+      "note": "Only some events have BSL. Log in with your access needs to see BSL seats near the signer, and book early.",
+      "bookingSteps": [
+        "Check the event is BSL interpreted.",
+        "Register or log in with your access requirements.",
+        "Book early and ask for the seats near the signer."
+      ]
     },
     "london palladium": {
-      "email": "access@lwtheatres.co.uk"
+      "email": "access@lwtheatres.co.uk",
+      "note": "BSL is only at selected performances. Check the show's access dates on the LW Theatres access page before booking.",
+      "bookingSteps": [
+        "Look for the show's BSL dates on the LW Theatres access page.",
+        "Book those dates the way the page says."
+      ]
     },
     "london palladium, london": {
-      "email": "access@lwtheatres.co.uk"
+      "email": "access@lwtheatres.co.uk",
+      "note": "BSL is only at selected performances. Check the show's access dates on the LW Theatres access page before booking.",
+      "bookingSteps": [
+        "Look for the show's BSL dates on the LW Theatres access page.",
+        "Book those dates the way the page says."
+      ]
     },
     "the palladium": {
-      "email": "access@lwtheatres.co.uk"
+      "email": "access@lwtheatres.co.uk",
+      "note": "BSL is only at selected performances. Check the show's access dates on the LW Theatres access page before booking.",
+      "bookingSteps": [
+        "Look for the show's BSL dates on the LW Theatres access page.",
+        "Book those dates the way the page says."
+      ]
     },
     "tottenham hotspur stadium": {
       "email": "access@tottenhamhotspur.com",
-      "note": "BSL interpretation provided at all Spurs home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.tottenhamhotspurstadium.com/plan-your-visit/accessibility"
+      "note": "For concerts and non-football events, finish Nimbus registration first, then buy seats in front of the interpreter. BSL at football matches isn't confirmed.",
+      "url": "https://www.tottenhamhotspurstadium.com/plan-your-visit/accessibility",
+      "accessOrder": "register_then_buy",
+      "bookingSteps": [
+        "Complete Nimbus registration and link your account (non-football events).",
+        "Check your Access Card or Spurs digital pass shows the symbol the Spurs page names for interpreters.",
+        "Buy a seat in front of the interpreter; first come, first served."
+      ]
     },
     "tottenham hotspur stadium, london": {
       "email": "access@tottenhamhotspur.com",
-      "note": "BSL interpretation provided at all Spurs home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.tottenhamhotspurstadium.com/plan-your-visit/accessibility"
+      "note": "For concerts and non-football events, finish Nimbus registration first, then buy seats in front of the interpreter. BSL at football matches isn't confirmed.",
+      "url": "https://www.tottenhamhotspurstadium.com/plan-your-visit/accessibility",
+      "accessOrder": "register_then_buy",
+      "bookingSteps": [
+        "Complete Nimbus registration and link your account (non-football events).",
+        "Check your Access Card or Spurs digital pass shows the symbol the Spurs page names for interpreters.",
+        "Buy a seat in front of the interpreter; first come, first served."
+      ]
     },
     "spurs stadium": {
       "email": "access@tottenhamhotspur.com",
-      "note": "BSL interpretation provided at all Spurs home matches",
-      "bslGuaranteed": true
+      "note": "For concerts and non-football events, finish Nimbus registration first, then buy seats in front of the interpreter. BSL at football matches isn't confirmed.",
+      "accessOrder": "register_then_buy",
+      "bookingSteps": [
+        "Complete Nimbus registration and link your account (non-football events).",
+        "Check your Access Card or Spurs digital pass shows the symbol the Spurs page names for interpreters.",
+        "Buy a seat in front of the interpreter; first come, first served."
+      ]
     },
     "tottenham stadium": {
       "email": "access@tottenhamhotspur.com",
-      "note": "BSL interpretation provided at all Spurs home matches",
-      "bslGuaranteed": true
+      "note": "For concerts and non-football events, finish Nimbus registration first, then buy seats in front of the interpreter. BSL at football matches isn't confirmed.",
+      "accessOrder": "register_then_buy",
+      "bookingSteps": [
+        "Complete Nimbus registration and link your account (non-football events).",
+        "Check your Access Card or Spurs digital pass shows the symbol the Spurs page names for interpreters.",
+        "Buy a seat in front of the interpreter; first come, first served."
+      ]
     },
     "crystal palace national sports centre": {
       "email": "crystal.palace@gll.org"
@@ -2910,37 +3469,64 @@
       "email": "boxoffice@bmusic.co.uk"
     },
     "villa park": {
-      "email": "accessibility@avfc.co.uk"
+      "email": "accessibility@avfc.co.uk",
+      "note": "Aston Villa says a level 2 BSL interpreter is available at Villa Park on match days. Ask at North Stand reception.",
+      "bookingSteps": [
+        "Ask at North Stand reception on match day.",
+        "To check ahead, email accessibility@avfc.co.uk."
+      ]
     },
     "villa park, birmingham": {
-      "email": "accessibility@avfc.co.uk"
+      "email": "accessibility@avfc.co.uk",
+      "note": "Aston Villa says a level 2 BSL interpreter is available at Villa Park on match days. Ask at North Stand reception.",
+      "bookingSteps": [
+        "Ask at North Stand reception on match day.",
+        "To check ahead, email accessibility@avfc.co.uk."
+      ]
     },
     "aston villa": {
-      "email": "accessibility@avfc.co.uk"
+      "email": "accessibility@avfc.co.uk",
+      "note": "Aston Villa says a level 2 BSL interpreter is available at Villa Park on match days. Ask at North Stand reception.",
+      "bookingSteps": [
+        "Ask at North Stand reception on match day.",
+        "To check ahead, email accessibility@avfc.co.uk."
+      ]
     },
     "anfield": {
       "email": "disability@liverpoolfc.com",
-      "note": "BSL interpretation provided at all Liverpool home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.liverpoolfc.com/info/contact-email-form"
+      "note": "Liverpool says BSL fan interpreters will be at every men's and women's home fixture, for pre-match announcements and the anthem. The club does not say they cover the whole match.",
+      "url": "https://www.liverpoolfc.com/info/contact-email-form",
+      "bookingSteps": [
+        "BSL interpreters cover pre-match announcements and the anthem.",
+        "Ask the club's access team if you need anything else for the match."
+      ]
     },
     "anfield stadium": {
       "email": "disability@liverpoolfc.com",
-      "note": "BSL interpretation provided at all Liverpool home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.liverpoolfc.com/info/contact-email-form"
+      "note": "Liverpool says BSL fan interpreters will be at every men's and women's home fixture, for pre-match announcements and the anthem. The club does not say they cover the whole match.",
+      "url": "https://www.liverpoolfc.com/info/contact-email-form",
+      "bookingSteps": [
+        "BSL interpreters cover pre-match announcements and the anthem.",
+        "Ask the club's access team if you need anything else for the match."
+      ]
     },
     "anfield, liverpool": {
       "email": "disability@liverpoolfc.com",
-      "note": "BSL interpretation provided at all Liverpool home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.liverpoolfc.com/info/contact-email-form"
+      "note": "Liverpool says BSL fan interpreters will be at every men's and women's home fixture, for pre-match announcements and the anthem. The club does not say they cover the whole match.",
+      "url": "https://www.liverpoolfc.com/info/contact-email-form",
+      "bookingSteps": [
+        "BSL interpreters cover pre-match announcements and the anthem.",
+        "Ask the club's access team if you need anything else for the match."
+      ]
     },
     "liverpool fc": {
       "email": "disability@liverpoolfc.com",
-      "note": "BSL interpretation provided at all Liverpool home matches",
-      "bslGuaranteed": true,
-      "url": "https://www.liverpoolfc.com/info/contact-email-form"
+      "note": "Liverpool says BSL fan interpreters will be at every men's and women's home fixture, for pre-match announcements and the anthem. The club does not say they cover the whole match.",
+      "url": "https://www.liverpoolfc.com/info/contact-email-form",
+      "bookingSteps": [
+        "BSL interpreters cover pre-match announcements and the anthem.",
+        "Ask the club's access team if you need anything else for the match."
+      ]
     },
     "liverpool philharmonic hall": {
       "email": "access@liverpoolphil.com"
@@ -2966,10 +3552,10 @@
       "url": "https://www.firstdirectbankarena.com/accessibility"
     },
     "leeds grand theatre": {
-      "email": "info@leedsheritagetheatres.com"
+      "email": "boxoffice@leedsheritagetheatres.com"
     },
     "leeds grand theatre, leeds": {
-      "email": "info@leedsheritagetheatres.com"
+      "email": "boxoffice@leedsheritagetheatres.com"
     },
     "elland road": {
       "email": "accessibility@leedsunited.com"
@@ -2982,11 +3568,25 @@
     },
     "hampden park": {
       "email": "booking.enquiries@sec.co.uk",
-      "url": "https://gigsinscotlandsupport.zendesk.com/hc/en-gb/requests/new?ticket_form_id=34970789309335"
+      "url": "https://gigsinscotlandsupport.zendesk.com/hc/en-gb/requests/new?ticket_form_id=34970789309335",
+      "accessOrder": "promoter_per_event",
+      "note": "Hampden's concert access page gives a BSL request step for each show, an email or an online form. Follow the one for your show. For football, contact the Scottish FA.",
+      "bookingSteps": [
+        "Open Hampden's accessibility page for concerts.",
+        "Find your show and follow its BSL request step.",
+        "Football: contact the Scottish FA."
+      ]
     },
     "hampden park, glasgow": {
       "email": "booking.enquiries@sec.co.uk",
-      "url": "https://gigsinscotlandsupport.zendesk.com/hc/en-gb/requests/new?ticket_form_id=34970789309335"
+      "url": "https://gigsinscotlandsupport.zendesk.com/hc/en-gb/requests/new?ticket_form_id=34970789309335",
+      "accessOrder": "promoter_per_event",
+      "note": "Hampden's concert access page gives a BSL request step for each show, an email or an online form. Follow the one for your show. For football, contact the Scottish FA.",
+      "bookingSteps": [
+        "Open Hampden's accessibility page for concerts.",
+        "Find your show and follow its BSL request step.",
+        "Football: contact the Scottish FA."
+      ]
     },
     "glasgow royal concert hall": {
       "email": "GRCHVM@glasgowlife.org.uk"
@@ -3043,7 +3643,16 @@
       "email": "access@o2cityhallnewcastle.co.uk"
     },
     "o2 city hall, newcastle": {
-      "email": "access@o2cityhallnewcastle.co.uk"
+      "email": "access@o2cityhallnewcastle.co.uk",
+      "accessOrder": "contact_first",
+      "noticePeriod": "31 days",
+      "note": "Ask the venue's access team for a BSL interpreter before you buy. They need 31 days' notice.",
+      "bookingSteps": [
+        "Email or call the access team before you buy.",
+        "Say the event and date, and that you need BSL.",
+        "Ask at least 31 days before the show.",
+        "Then buy your ticket."
+      ]
     },
     "sheffield city hall": {
       "email": "accessteam@sheffieldcityhall.co.uk"
@@ -3096,10 +3705,22 @@
       "email": "customer.enquiries@usherhall.co.uk"
     },
     "edinburgh playhouse": {
-      "email": "edinburghaccess@atgentertainment.com"
+      "email": "edinburghaccess@atgentertainment.com",
+      "note": "BSL-interpreted performances are listed on ATG's access pages. The interpreter stands stage left or right depending on the show. ATG suggests seats from Row J forward.",
+      "bookingSteps": [
+        "Find a BSL-interpreted date on ATG's access performances list.",
+        "ATG suggests seats from Row J forward.",
+        "Free Access Membership lets you book accessible seats online."
+      ]
     },
     "edinburgh playhouse, edinburgh": {
-      "email": "edinburghaccess@atgentertainment.com"
+      "email": "edinburghaccess@atgentertainment.com",
+      "note": "BSL-interpreted performances are listed on ATG's access pages. The interpreter stands stage left or right depending on the show. ATG suggests seats from Row J forward.",
+      "bookingSteps": [
+        "Find a BSL-interpreted date on ATG's access performances list.",
+        "ATG suggests seats from Row J forward.",
+        "Free Access Membership lets you book accessible seats online."
+      ]
     },
     "scottish gas murrayfield": {
       "email": "ticket.centre@sru.org.uk",
@@ -3136,7 +3757,13 @@
       "email": "customerservices@theo2belfast.com"
     },
     "sse arena, belfast": {
-      "email": "customerservices@theo2belfast.com"
+      "email": "customerservices@theo2belfast.com",
+      "noticePeriod": "28 days",
+      "note": "Now The O2 Belfast. BSL and ISL interpretation is available on request. Ask at the time of booking using Contact Us on the venue website. Requests within 28 days may not be granted.",
+      "bookingSteps": [
+        "Ask for BSL or ISL at the time of booking using Contact Us on theo2belfast.com.",
+        "Ask early: requests within 28 days of the event may not be granted."
+      ]
     },
     "windsor park": {
       "email": "dao@irishfa.com"
@@ -3148,13 +3775,30 @@
       "email": "access-o2guildhallsouthampton@livenation.co.uk"
     },
     "o2 guildhall, southampton": {
-      "email": "access-o2guildhallsouthampton@livenation.co.uk"
+      "email": "access-o2guildhallsouthampton@livenation.co.uk",
+      "note": "Contact the venue for a BSL interpreter at least 31 days before the show.",
+      "bookingSteps": [
+        "Contact the venue with the event and date, and say you need BSL.",
+        "Ask at least 31 days before the show."
+      ]
     },
     "bristol hippodrome": {
-      "email": "bristoladmin@atgentertainment.com"
+      "email": "bristoladmin@atgentertainment.com",
+      "note": "BSL-interpreted shows are on set dates listed on ATG's access pages. ATG's free Access Membership Scheme lets you book accessible seats online. Check the dates before you book.",
+      "bookingSteps": [
+        "Find a BSL-interpreted date on ATG's access pages.",
+        "Check that page for how to book.",
+        "Free Access Membership lets you book accessible seats online."
+      ]
     },
     "bristol hippodrome, bristol": {
-      "email": "bristoladmin@atgentertainment.com"
+      "email": "bristoladmin@atgentertainment.com",
+      "note": "BSL-interpreted shows are on set dates listed on ATG's access pages. ATG's free Access Membership Scheme lets you book accessible seats online. Check the dates before you book.",
+      "bookingSteps": [
+        "Find a BSL-interpreted date on ATG's access pages.",
+        "Check that page for how to book.",
+        "Free Access Membership lets you book accessible seats online."
+      ]
     },
     "king power stadium": {
       "email": "disability@lcfc.co.uk"
@@ -3178,16 +3822,40 @@
       "email": "access@thehallswolverhampton.co.uk"
     },
     "molineux stadium": {
-      "email": "fanservices@wolves.co.uk"
+      "email": "fanservices@wolves.co.uk",
+      "accessOrder": "provided_no_request",
+      "note": "Wolves say BSL interpreters are on site on matchdays. Ask a steward to bring one to you. Interpreter locations were last published in 2023.",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "On match day, ask a steward for a BSL interpreter."
+      ]
     },
     "molineux stadium, wolverhampton": {
-      "email": "fanservices@wolves.co.uk"
+      "email": "fanservices@wolves.co.uk",
+      "accessOrder": "provided_no_request",
+      "note": "Wolves say BSL interpreters are on site on matchdays. Ask a steward to bring one to you. Interpreter locations were last published in 2023.",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "On match day, ask a steward for a BSL interpreter."
+      ]
     },
     "molineux": {
-      "email": "fanservices@wolves.co.uk"
+      "email": "fanservices@wolves.co.uk",
+      "accessOrder": "provided_no_request",
+      "note": "Wolves say BSL interpreters are on site on matchdays. Ask a steward to bring one to you. Interpreter locations were last published in 2023.",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "On match day, ask a steward for a BSL interpreter."
+      ]
     },
     "wolves fc": {
-      "email": "fanservices@wolves.co.uk"
+      "email": "fanservices@wolves.co.uk",
+      "accessOrder": "provided_no_request",
+      "note": "Wolves say BSL interpreters are on site on matchdays. Ask a steward to bring one to you. Interpreter locations were last published in 2023.",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "On match day, ask a steward for a BSL interpreter."
+      ]
     },
     "swansea arena": {
       "email": "SwanseaAccess@atgentertainment.com"
@@ -3196,13 +3864,31 @@
       "email": "SwanseaAccess@atgentertainment.com"
     },
     "swansea.com stadium": {
-      "email": "accessibility@swanseacity.com"
+      "email": "accessibility@swanseacity.com",
+      "accessOrder": "provided_no_request",
+      "note": "A BSL interpreter joins the pitch-side announcements on matchdays. Tell a steward if you want them. The page doesn't say which matches.",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "On match day, tell a steward you want the BSL interpreter."
+      ]
     },
     "swansea.com stadium, swansea": {
-      "email": "accessibility@swanseacity.com"
+      "email": "accessibility@swanseacity.com",
+      "accessOrder": "provided_no_request",
+      "note": "A BSL interpreter joins the pitch-side announcements on matchdays. Tell a steward if you want them. The page doesn't say which matches.",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "On match day, tell a steward you want the BSL interpreter."
+      ]
     },
     "swansea city fc": {
-      "email": "accessibility@swanseacity.com"
+      "email": "accessibility@swanseacity.com",
+      "accessOrder": "provided_no_request",
+      "note": "A BSL interpreter joins the pitch-side announcements on matchdays. Tell a steward if you want them. The page doesn't say which matches.",
+      "bookingSteps": [
+        "Buy your ticket as normal.",
+        "On match day, tell a steward you want the BSL interpreter."
+      ]
     },
     "stadium of light": {
       "email": "dao@safc.com"
@@ -3253,10 +3939,10 @@
       "email": "ticketoffice@CBSarena.co.uk"
     },
     "p&j live": {
-      "email": "info@pandjlive.com"
+      "email": "info@teca.co.uk"
     },
     "p&j live, aberdeen": {
-      "email": "info@pandjlive.com"
+      "email": "info@teca.co.uk"
     },
     "turf moor": {
       "email": "ticketoffice@burnleyfc.com"
@@ -3268,10 +3954,10 @@
       "email": "ticketoffice@burnleyfc.com"
     },
     "derby arena": {
-      "email": "boxoffice@derby.gov.uk"
+      "email": "derbyarena@derby.gov.uk"
     },
     "derby arena, derby": {
-      "email": "boxoffice@derby.gov.uk"
+      "email": "derbyarena@derby.gov.uk"
     },
     "caird hall": {
       "email": "cairdhall@leisureandculturedundee.com"
@@ -3319,13 +4005,34 @@
       "email": "boxoffice@eden-court.co.uk"
     },
     "ipswich regent theatre": {
-      "email": "tickets@ipswich.gov.uk"
+      "email": "tickets@ipswich.gov.uk",
+      "accessOrder": "contact_first",
+      "note": "BSL-interpreted shows are listed on the theatre's access page. To book one, or to ask for an interpreter at another show, email the box office.",
+      "bookingSteps": [
+        "Check the access page for BSL-interpreted dates.",
+        "Email tickets@ipswich.gov.uk to book, or to ask for an interpreter at another show.",
+        "Sit on the right side to see the interpreter."
+      ]
     },
     "ipswich regent theatre, ipswich": {
-      "email": "tickets@ipswich.gov.uk"
+      "email": "tickets@ipswich.gov.uk",
+      "accessOrder": "contact_first",
+      "note": "BSL-interpreted shows are listed on the theatre's access page. To book one, or to ask for an interpreter at another show, email the box office.",
+      "bookingSteps": [
+        "Check the access page for BSL-interpreted dates.",
+        "Email tickets@ipswich.gov.uk to book, or to ask for an interpreter at another show.",
+        "Sit on the right side to see the interpreter."
+      ]
     },
     "regent theatre, ipswich": {
-      "email": "tickets@ipswich.gov.uk"
+      "email": "tickets@ipswich.gov.uk",
+      "accessOrder": "contact_first",
+      "note": "BSL-interpreted shows are listed on the theatre's access page. To book one, or to ask for an interpreter at another show, email the box office.",
+      "bookingSteps": [
+        "Check the access page for BSL-interpreted dates.",
+        "Email tickets@ipswich.gov.uk to book, or to ask for an interpreter at another show.",
+        "Sit on the right side to see the interpreter."
+      ]
     },
     "lincoln engine shed": {
       "email": "enquiries@engineshed.co.uk"
@@ -3343,22 +4050,52 @@
       "email": "supporters@mfc.co.uk"
     },
     "milton keynes theatre": {
-      "email": "emkboxoffice@theambassadors.com"
+      "email": "emkboxoffice@theambassadors.com",
+      "note": "BSL is at scheduled BSL-interpreted performances. Check the theatre's Assisted Performances page on ATG Tickets for dates.",
+      "bookingSteps": [
+        "Find BSL dates on the theatre's Assisted Performances page.",
+        "Follow the access booking steps shown there."
+      ]
     },
     "milton keynes theatre, milton keynes": {
-      "email": "emkboxoffice@theambassadors.com"
+      "email": "emkboxoffice@theambassadors.com",
+      "note": "BSL is at scheduled BSL-interpreted performances. Check the theatre's Assisted Performances page on ATG Tickets for dates.",
+      "bookingSteps": [
+        "Find BSL dates on the theatre's Assisted Performances page.",
+        "Follow the access booking steps shown there."
+      ]
     },
     "mk theatre": {
-      "email": "emkboxoffice@theambassadors.com"
+      "email": "emkboxoffice@theambassadors.com",
+      "note": "BSL is at scheduled BSL-interpreted performances. Check the theatre's Assisted Performances page on ATG Tickets for dates.",
+      "bookingSteps": [
+        "Find BSL dates on the theatre's Assisted Performances page.",
+        "Follow the access booking steps shown there."
+      ]
     },
     "norwich theatre royal": {
-      "email": "access@norwichtheatre.org"
+      "email": "visitorservices@norwichtheatre.org",
+      "note": "Some performances have BSL. Check the access performances page for dates, then book online or by phone. The free access scheme is available.",
+      "bookingSteps": [
+        "Check the access performances page for BSL dates.",
+        "Book those dates online or by phone."
+      ]
     },
     "norwich theatre royal, norwich": {
-      "email": "access@norwichtheatre.org"
+      "email": "visitorservices@norwichtheatre.org",
+      "note": "Some performances have BSL. Check the access performances page for dates, then book online or by phone. The free access scheme is available.",
+      "bookingSteps": [
+        "Check the access performances page for BSL dates.",
+        "Book those dates online or by phone."
+      ]
     },
     "theatre royal, norwich": {
-      "email": "access@norwichtheatre.org"
+      "email": "visitorservices@norwichtheatre.org",
+      "note": "Some performances have BSL. Check the access performances page for dates, then book online or by phone. The free access scheme is available.",
+      "bookingSteps": [
+        "Check the access performances page for BSL dates.",
+        "Book those dates online or by phone."
+      ]
     },
     "new theatre oxford": {
       "email": "oxfordadmin@atgentertainment.com"
@@ -3403,13 +4140,13 @@
       "email": "customerservice@blenheimpalace.com"
     },
     "cambridge corn exchange": {
-      "email": "access@cambridgelivetrust.co.uk"
+      "email": "tickets@cambridge.gov.uk"
     },
     "cambridge corn exchange, cambridge": {
-      "email": "access@cambridgelivetrust.co.uk"
+      "email": "tickets@cambridge.gov.uk"
     },
     "corn exchange, cambridge": {
-      "email": "access@cambridgelivetrust.co.uk"
+      "email": "tickets@cambridge.gov.uk"
     },
     "bath forum": {
       "email": "hello@bathforum.co.uk"
@@ -3421,10 +4158,22 @@
       "email": "hello@bathforum.co.uk"
     },
     "york barbican": {
-      "email": "ticketing@yorkbarbican.co.uk"
+      "email": "ticketing@yorkbarbican.co.uk",
+      "note": "York Barbican's online sales need an Access Card or free AXS Digital Access Pass. Its access page doesn't mention BSL, so ask the venue about interpreters.",
+      "bookingSteps": [
+        "Get the free AXS Digital Access Pass or an Access Card.",
+        "Check the show page for a BSL performance.",
+        "Ask the venue if you need an interpreter."
+      ]
     },
     "york barbican, york": {
-      "email": "ticketing@yorkbarbican.co.uk"
+      "email": "ticketing@yorkbarbican.co.uk",
+      "note": "York Barbican's online sales need an Access Card or free AXS Digital Access Pass. Its access page doesn't mention BSL, so ask the venue about interpreters.",
+      "bookingSteps": [
+        "Get the free AXS Digital Access Pass or an Access Card.",
+        "Check the show page for a BSL performance.",
+        "Ask the venue if you need an interpreter."
+      ]
     },
     "blackpool opera house": {
       "email": "info@wgbpl.co.uk"
@@ -3474,35 +4223,87 @@
     },
     "aviva stadium": {
       "email": "info@avivastadium.ie",
-      "url": "https://www.avivastadium.ie/accessibility"
+      "url": "https://www.avivastadium.ie/accessibility",
+      "accessOrder": "promoter_per_event",
+      "note": "Access at Aviva Stadium is handled by each event's organiser: IRFU, FAI or the concert promoter. Ask them about ISL before you book.",
+      "bookingSteps": [
+        "Find who runs your event: IRFU, FAI or the concert promoter.",
+        "Ask that organiser about ISL before you book.",
+        "Other questions: info@avivastadium.ie."
+      ]
     },
     "aviva stadium, dublin": {
       "email": "info@avivastadium.ie",
-      "url": "https://www.avivastadium.ie/accessibility"
+      "url": "https://www.avivastadium.ie/accessibility",
+      "accessOrder": "promoter_per_event",
+      "note": "Access at Aviva Stadium is handled by each event's organiser: IRFU, FAI or the concert promoter. Ask them about ISL before you book.",
+      "bookingSteps": [
+        "Find who runs your event: IRFU, FAI or the concert promoter.",
+        "Ask that organiser about ISL before you book.",
+        "Other questions: info@avivastadium.ie."
+      ]
     },
     "hyde park": {
       "email": "access@bst-hydepark.com",
-      "url": "https://www.bst-hydepark.com/info-details/accessibility/"
+      "url": "https://www.bst-hydepark.com/info-details/accessibility/",
+      "accessOrder": "provided_no_request",
+      "note": "BSL interpreters cover all acts on the Great Oak (Main) Stage, with a BSL screen beside them. Email for a wristband for the interpreter viewing area, or ask at the Access Hub.",
+      "bookingSteps": [
+        "BSL covers all acts on the Great Oak (Main) Stage.",
+        "Email access@bst-hydepark.com for a wristband, or ask at the Access Hub on arrival.",
+        "The page only mentions the Main Stage."
+      ]
     },
     "hyde park, london": {
       "email": "access@bst-hydepark.com",
-      "url": "https://www.bst-hydepark.com/info-details/accessibility/"
+      "url": "https://www.bst-hydepark.com/info-details/accessibility/",
+      "accessOrder": "provided_no_request",
+      "note": "BSL interpreters cover all acts on the Great Oak (Main) Stage, with a BSL screen beside them. Email for a wristband for the interpreter viewing area, or ask at the Access Hub.",
+      "bookingSteps": [
+        "BSL covers all acts on the Great Oak (Main) Stage.",
+        "Email access@bst-hydepark.com for a wristband, or ask at the Access Hub on arrival.",
+        "The page only mentions the Main Stage."
+      ]
     },
     "marlay park": {
       "email": "accessireland@festivalrepublic.com",
-      "url": "mailto:accessireland@festivalrepublic.com"
+      "url": "mailto:accessireland@festivalrepublic.com",
+      "note": "Marlay Park concerts are run by each show's promoter. Check your show's own access page and ask the promoter about ISL.",
+      "bookingSteps": [
+        "Check your show's promoter and its access page.",
+        "Ask the promoter about ISL before you book."
+      ]
     },
     "marlay park, dublin": {
       "email": "accessireland@festivalrepublic.com",
-      "url": "mailto:accessireland@festivalrepublic.com"
+      "url": "mailto:accessireland@festivalrepublic.com",
+      "note": "Marlay Park concerts are run by each show's promoter. Check your show's own access page and ask the promoter about ISL.",
+      "bookingSteps": [
+        "Check your show's promoter and its access page.",
+        "Ask the promoter about ISL before you book."
+      ]
     },
     "malahide castle": {
       "email": "accessireland@festivalrepublic.com",
-      "url": "mailto:accessireland@festivalrepublic.com"
+      "url": "mailto:accessireland@festivalrepublic.com",
+      "accessOrder": "promoter_per_event",
+      "note": "Malahide Castle says it does not run concerts. Ask the concert organiser about ISL, not the castle. The organiser can differ from show to show.",
+      "bookingSteps": [
+        "Check who is promoting your show (see mcd.ie or your ticket page).",
+        "Use the access contact for that show to ask about ISL.",
+        "Buy tickets through the ticket agent."
+      ]
     },
     "malahide castle, dublin": {
       "email": "accessireland@festivalrepublic.com",
-      "url": "mailto:accessireland@festivalrepublic.com"
+      "url": "mailto:accessireland@festivalrepublic.com",
+      "accessOrder": "promoter_per_event",
+      "note": "Malahide Castle says it does not run concerts. Ask the concert organiser about ISL, not the castle. The organiser can differ from show to show.",
+      "bookingSteps": [
+        "Check who is promoting your show (see mcd.ie or your ticket page).",
+        "Use the access contact for that show to ask about ISL.",
+        "Buy tickets through the ticket agent."
+      ]
     },
     "crystal palace park": {
       "url": "https://festival-republic.zendesk.com/hc/en-gb/requests/new?ticket_form_id=39614240055949"

@@ -594,7 +594,8 @@
         "venues": [
           {
             "key": "P&J Live, Aberdeen",
-            "display": "P&J Live"
+            "display": "TECA (P&J Live)",
+            "slug": "pandj-live-aberdeen"
           }
         ]
       },
