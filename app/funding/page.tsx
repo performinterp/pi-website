@@ -217,7 +217,7 @@ export default function FundingPage() {
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
               <Image
                 src="/images/pi-stand.jpg"
-                alt="Performance Interpreting's British Sign Language interpreters stand at a festival, with an interpreter signing"
+                alt="A Performance Interpreting team member at the British Sign Language interpreters stand at a festival"
                 fill
                 sizes="(min-width: 768px) 50vw, 100vw"
                 className="object-cover"
@@ -271,19 +271,7 @@ export default function FundingPage() {
       {/* ─── Tenders ──────────────────────────────────────── */}
       <section className="section-padding section-gap">
         <div className="grid items-center gap-10 md:grid-cols-2 md:gap-16">
-          <AnimateIn className="order-last md:order-first">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-              <Image
-                src="/images/interpreter-festival.jpg"
-                alt="BSL interpreter signing on site at a live event"
-                fill
-                sizes="(min-width: 768px) 50vw, 100vw"
-                className="object-cover"
-              />
-            </div>
-          </AnimateIn>
-
-          <AnimateIn delay={150}>
+          <AnimateIn>
             <div>
               <p className="text-xs font-semibold uppercase tracking-widest text-pi-gold-dark">
                 Tenders and procurement
@@ -301,6 +289,18 @@ export default function FundingPage() {
                 </Link>
                 .
               </p>
+            </div>
+          </AnimateIn>
+
+          <AnimateIn delay={150} className="md:order-first">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+              <Image
+                src="/images/interpreter-festival.jpg"
+                alt="BSL interpreter signing on site at a live event"
+                fill
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className="object-cover"
+              />
             </div>
           </AnimateIn>
         </div>
