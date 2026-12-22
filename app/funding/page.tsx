@@ -14,7 +14,7 @@ const QUOTE_HREF = "/contact/?enquiry_type=organiser";
 export const metadata: Metadata = {
   title: "BSL Interpreters for Funded Projects and Tenders - Performance Interpreting",
   description:
-    "Name Performance Interpreting as the BSL or ISL provider in your funding bid or tender. Interpreters for concerts, festivals, theatre, film and live events across the UK and Ireland.",
+    "Name Performance Interpreting as the BSL or ISL provider in your funding bid or tender. Interpreters for concerts, festivals, theatre, film and other live events across the UK and Ireland.",
   alternates: { canonical: PAGE_URL },
 };
 
@@ -51,7 +51,7 @@ const FUNDING_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "Can you be our exclusive access consultants?",
     answer:
-      "Yes. We can act as your project's exclusive Deaf access consultants: planning the BSL and ISL access, providing the interpreter team and managing it on the day. Agree this with us when you name us in your application.",
+      "Yes. We can act as your project's exclusive Deaf access consultants: planning the BSL and ISL access, providing the interpreter team and managing it on the day. Confirm this with us before you name us in your application.",
   },
   {
     question: "Will you quote before our funding is confirmed?",
@@ -230,7 +230,7 @@ export default function FundingPage() {
                   </div>
                   <div>
                     <h3 className="text-sm font-semibold text-pi-ink">Your exclusive access consultants</h3>
-                    <p className="mt-0.5 text-base text-pi-ink/65">We can plan all the Deaf access for your project, from the application to the day itself.</p>
+                    <p className="mt-0.5 text-base text-pi-ink/65">Appoint us as your project&rsquo;s exclusive Deaf access consultants. We plan and manage all the Deaf access, from the application to the day itself.</p>
                   </div>
                 </div>
               </div>
