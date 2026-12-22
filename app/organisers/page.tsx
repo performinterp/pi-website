@@ -246,7 +246,7 @@ export default function OrganisersPage() {
                 Deaf access consultancy and full-service interpreting
               </h2>
               <p className="mt-5 text-lg leading-relaxed text-pi-ink/80">
-                We don&rsquo;t just supply interpreters - we consult, plan and deliver. From advising on your legal obligations under the Equality Act 2010, through to designing your access plan and managing the interpreter team on the day. Running a festival? Our dedicated <Link href="/festivals" className="font-semibold text-pi-accent underline decoration-2 underline-offset-2 hover:text-pi-ink">festival sign language access</Link> page covers the multi-stage playbook in detail. Applying for funding or bidding for a contract? Get a <Link href="/funding" className="font-semibold text-pi-accent underline decoration-2 underline-offset-2 hover:text-pi-ink">BSL quote for your funding bid or tender</Link>.
+                We don&rsquo;t just supply interpreters - we consult, plan and deliver. From advising on your legal obligations under the Equality Act 2010, through to designing your access plan and managing the interpreter team on the day. Running a festival? Our dedicated <Link href="/festivals" className="font-semibold text-pi-accent underline decoration-2 underline-offset-2 hover:text-pi-ink">festival sign language access</Link> page covers the multi-stage playbook in detail. Applying for funding or bidding for a contract? <Link href="/funding" className="font-semibold text-pi-accent underline decoration-2 underline-offset-2 hover:text-pi-ink">Name us as your BSL provider</Link> in your bid.
               </p>
 
               <div className="mt-8 space-y-5">

@@ -12,9 +12,9 @@ const PAGE_URL = "https://performanceinterpreting.co.uk/funding/";
 const QUOTE_HREF = "/contact/?enquiry_type=organiser";
 
 export const metadata: Metadata = {
-  title: "BSL Interpreter Quotes for Funding Bids and Tenders - Performance Interpreting",
+  title: "BSL Interpreters for Funded Projects and Tenders - Performance Interpreting",
   description:
-    "Get a written BSL or ISL interpreter quote for your Arts Council, BFI or other funding application, or tender-stage pricing for your bid. UK and Ireland.",
+    "Name Performance Interpreting as the BSL or ISL provider in your funding bid or tender. Interpreters for concerts, festivals, theatre, film and live events across the UK and Ireland.",
   alternates: { canonical: PAGE_URL },
 };
 
@@ -41,12 +41,27 @@ const FUNDING_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "Can I include BSL interpreters in an Arts Council England application?",
     answer:
-      "Yes. Arts Council England expects your application to include the extra access costs needed to deliver your project. A written quote from us shows the figure in your budget is real. Always check the current guidance for the fund you are applying to.",
+      "Yes. Arts Council England expects your application to include the extra access costs needed to deliver your project. Name Performance Interpreting as your BSL provider and include our written quote in your budget. Always check the current guidance for the fund you are applying to.",
+  },
+  {
+    question: "Can we name you as our BSL provider in the application?",
+    answer:
+      "Yes. Name Performance Interpreting as your preferred supplier of BSL or ISL interpreters. We give you a written quote to include, then provide the interpreters when your project goes ahead.",
+  },
+  {
+    question: "Can you be our exclusive access consultants?",
+    answer:
+      "Yes. We can act as your project's exclusive Deaf access consultants: planning the BSL and ISL access, providing the interpreter team and managing it on the day. Agree this with us when you name us in your application.",
   },
   {
     question: "Will you quote before our funding is confirmed?",
     answer:
-      "Yes. We give you an indicative quote for your application. Once your funding is confirmed, we confirm the dates and the interpreter team.",
+      "Yes. We give you an indicative quote for your application. Once your funding is confirmed, we book the interpreter team and deliver on the day.",
+  },
+  {
+    question: "What kind of projects do you interpret?",
+    answer:
+      "Live events and performance: concerts, festivals, theatre, comedy, sport, film screenings, talks, conferences and awards, and arts and community projects across the UK and Ireland.",
   },
   {
     question: "What do you need from us for a quote?",
@@ -66,7 +81,7 @@ const FUNDING_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "Can you be named as the BSL provider in our tender?",
     answer:
-      "Yes. We give agencies and producers indicative pricing at tender stage and can be named as your BSL or ISL access partner. If you are a public body buying interpreting through a tender, send it to us and we will respond.",
+      "Yes. Name Performance Interpreting as your BSL and ISL provider. We give agencies and producers pricing at tender stage, and deliver the interpreting if you win. If you are a public body buying interpreting through a tender, send it to us and we will respond.",
   },
   {
     question: "Do you cover Ireland and Northern Ireland?",
@@ -85,8 +100,11 @@ export default function FundingPage() {
             "@context": "https://schema.org",
             "@type": "Service",
             "@id": `${PAGE_URL}#funding-service`,
-            name: "BSL and ISL interpreter quotes for funding applications and tenders",
+            name: "BSL and ISL interpreters for funded projects and tenders",
             alternateName: [
+              "BSL interpreter provider for funded projects",
+              "Preferred supplier of BSL interpreters",
+              "Exclusive Deaf access consultants for funded projects",
               "BSL interpreter quote for funding application",
               "Access costs for BSL interpreters",
               "Arts Council access costs BSL",
@@ -96,7 +114,7 @@ export default function FundingPage() {
               "Sign language interpreting supplier for tenders",
               "ISL interpreter quote Ireland",
             ],
-            serviceType: "Sign language interpreting quotes for access budgets and tenders",
+            serviceType: "Sign language interpreting for funded projects and tenders",
             provider: { "@id": "https://performanceinterpreting.co.uk/#organization" },
             areaServed: [
               { "@type": "Country", name: "United Kingdom" },
@@ -145,8 +163,8 @@ export default function FundingPage() {
       />
 
       <PageHero
-        title="BSL quotes for funding bids and tenders"
-        subtitle="Applying to Arts Council England, the BFI or another funder, or bidding for a contract? We'll give you a written BSL or ISL quote for your access budget."
+        title="BSL interpreters for funded projects and tenders"
+        subtitle="Applying to Arts Council England, the BFI or another funder, or bidding for a contract? Name Performance Interpreting as your BSL or ISL provider. We don't just quote: we deliver the interpreting, and can be your exclusive access consultants."
         backgroundImage="/images/theatre-interpreting.jpg"
       />
 
@@ -169,23 +187,41 @@ export default function FundingPage() {
           <AnimateIn delay={150}>
             <div>
               <p className="text-xs font-semibold uppercase tracking-widest text-pi-gold-dark">
-                Access in your budget
+                Your BSL provider
               </p>
               <h2 className="mt-3 font-display text-2xl leading-snug text-pi-ink md:text-3xl">
-                Put BSL interpreters in your funding application
+                Not just a quote: we provide the service
               </h2>
               <p className="mt-5 text-lg leading-relaxed text-pi-ink/80">
-                Funders ask how your project will be accessible, and many let you include the cost. A written quote turns &ldquo;we will provide BSL&rdquo; into a real line in your budget.
+                Performance Interpreting is the UK and Ireland&rsquo;s largest, award-winning performance interpreting provider. We provide BSL and ISL interpreters for concerts, festivals, theatre, comedy, sport, film screenings and live events. Name us as your preferred supplier in your funding application or tender. We give you the written quote, provide the interpreters, and can act as your exclusive Deaf access consultants for the whole project.
               </p>
 
               <div className="mt-8 space-y-5">
+                <div className="flex items-start gap-4">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-pi-gold/10">
+                    <Icon name="award" size={18} className="text-pi-gold" />
+                  </div>
+                  <div>
+                    <h3 className="text-sm font-semibold text-pi-ink">Named in your application</h3>
+                    <p className="mt-0.5 text-base text-pi-ink/65">Your bid names an established BSL and ISL provider, not a vague promise of access.</p>
+                  </div>
+                </div>
                 <div className="flex items-start gap-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-pi-gold/10">
                     <Icon name="clipboard-check" size={18} className="text-pi-gold" />
                   </div>
                   <div>
                     <h3 className="text-sm font-semibold text-pi-ink">A written, itemised quote</h3>
-                    <p className="mt-0.5 text-base text-pi-ink/65">Interpreters, hours, preparation and travel, ready to attach to your application.</p>
+                    <p className="mt-0.5 text-base text-pi-ink/65">Interpreters, hours, preparation and travel, ready to attach to your budget.</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-pi-gold/10">
+                    <Icon name="hand-metal" size={18} className="text-pi-gold" />
+                  </div>
+                  <div>
+                    <h3 className="text-sm font-semibold text-pi-ink">The interpreting, delivered</h3>
+                    <p className="mt-0.5 text-base text-pi-ink/65">When your project goes ahead, our NRCPD-registered interpreters deliver it, and we can report back to your funder afterwards.</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -193,17 +229,8 @@ export default function FundingPage() {
                     <Icon name="users" size={18} className="text-pi-gold" />
                   </div>
                   <div>
-                    <h3 className="text-sm font-semibold text-pi-ink">The right team for the activity</h3>
-                    <p className="mt-0.5 text-base text-pi-ink/65">An honest steer on how many interpreters you need, so you don&rsquo;t under-budget.</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-pi-gold/10">
-                    <Icon name="book-open" size={18} className="text-pi-gold" />
-                  </div>
-                  <div>
-                    <h3 className="text-sm font-semibold text-pi-ink">Reporting for your funder</h3>
-                    <p className="mt-0.5 text-base text-pi-ink/65">After the event we can report on the access delivered, for your funder or stakeholders.</p>
+                    <h3 className="text-sm font-semibold text-pi-ink">Your exclusive access consultants</h3>
+                    <p className="mt-0.5 text-base text-pi-ink/65">We can plan all the Deaf access for your project, from the application to the day itself.</p>
                   </div>
                 </div>
               </div>
@@ -223,7 +250,7 @@ export default function FundingPage() {
               Access costs in funding applications
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-pi-ink/80">
-              Some examples. Rules change, so always check your funder&rsquo;s current guidance.
+              Many funders let you include access costs in your budget. That is where our quote goes. Some examples below. Rules change, so always check your funder&rsquo;s current guidance.
             </p>
           </div>
         </AnimateIn>
@@ -250,7 +277,7 @@ export default function FundingPage() {
               BSL and ISL interpreting for tenders
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-pi-ink/80">
-              Bidding for an event contract? We give agencies and producers indicative BSL and ISL pricing at tender stage, and can be named as your access partner. Buying interpreting through a tender? Send it to us and we will respond.
+              Bidding for an event contract? Name Performance Interpreting as your BSL and ISL provider. We give agencies and producers pricing at tender stage, and deliver the interpreting if you win. We can also act as your exclusive access consultants for the contract. Buying interpreting through a tender? Send it to us and we will respond.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-pi-ink/80">
               All our interpreters are on the NRCPD register. See how we work with{" "}
@@ -291,9 +318,9 @@ export default function FundingPage() {
 
       <section className="section-padding section-gap">
         <div className="rounded-2xl border border-pi-accent/25 bg-gradient-to-br from-pi-accent/12 to-pi-accent/5 p-10 text-center md:p-16">
-          <h2 className="font-display text-2xl text-pi-ink md:text-3xl">Need a quote for your bid?</h2>
+          <h2 className="font-display text-2xl text-pi-ink md:text-3xl">Name us as your BSL provider</h2>
           <p className="mx-auto mt-4 max-w-md text-base text-pi-ink/70">
-            Tell us your dates, the activity and your funder or tender deadline.
+            Tell us about your project, your funder or tender, and your deadline.
           </p>
           <div className="mt-8">
             <Link

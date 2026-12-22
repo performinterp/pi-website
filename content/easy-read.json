@@ -327,7 +327,7 @@
     "points": [
       {
         "icon": "/icons/easy-read/bsl-interpreter.png",
-        "text": "Are you asking a funder for money for a project? Some funders let you add the cost of BSL interpreters."
+        "text": "We provide BSL interpreters for events. Put our name in your funding form."
       },
       {
         "icon": "📝",
@@ -335,7 +335,15 @@
       },
       {
         "icon": "📋",
-        "text": "Are you bidding for a contract? We can give you a price for your bid."
+        "text": "Are you bidding for a contract? Name us as your BSL provider."
+      },
+      {
+        "icon": "🎭",
+        "text": "When your project goes ahead, our interpreters do the work."
+      },
+      {
+        "icon": "✅",
+        "text": "We can plan all the Deaf access for your project."
       },
       {
         "icon": "📍",
