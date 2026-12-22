@@ -12,7 +12,7 @@ const PAGE_URL = "https://performanceinterpreting.co.uk/funding/";
 const QUOTE_HREF = "/contact/?enquiry_type=organiser";
 
 export const metadata: Metadata = {
-  title: "BSL Interpreters for Funding Applications and Tenders - Performance Interpreting",
+  title: "BSL Interpreter Quotes for Funding Bids and Tenders - Performance Interpreting",
   description:
     "Get a written BSL or ISL interpreter quote for your Arts Council, BFI or other funding application, or tender-stage pricing for your bid. UK and Ireland.",
   alternates: { canonical: PAGE_URL },
@@ -21,11 +21,11 @@ export const metadata: Metadata = {
 const FUNDERS: Array<{ name: string; text: string }> = [
   {
     name: "Arts Council England",
-    text: "National Lottery Project Grants applications must include the extra access costs needed to deliver your project. Its Access Support can also pay for a BSL interpreter for Deaf people working on the project.",
+    text: "National Lottery Project Grants applications must include the extra access costs needed to deliver your project. Its Access Support can also pay for a BSL interpreter for Deaf people directly involved in delivering the project.",
   },
   {
-    name: "Film funding",
-    text: "BFI-backed funds let productions budget for access support, backed by supplier quotes - for example a BSL interpreter working with Deaf cast or crew.",
+    name: "BFI Doc Society funds",
+    text: "Production budgets can include an Access support line, backed by supplier quotes - for example a BSL interpreter working with Deaf cast or crew. Access costs can go on top of the maximum award, but not for anything Access to Work already pays for.",
   },
   {
     name: "Creative Scotland",
@@ -220,7 +220,7 @@ export default function FundingPage() {
               Funders and access costs
             </p>
             <h2 className="mt-3 font-display text-2xl leading-snug text-pi-ink md:text-3xl">
-              Funders that expect access costs
+              Access costs in funding applications
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-pi-ink/80">
               Some examples. Rules change, so always check your funder&rsquo;s current guidance.
