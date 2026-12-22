@@ -24,6 +24,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/`, lastModified: now, changeFrequency: "weekly", priority: 1.0 },
     { url: `${BASE}/events/`, lastModified: now, changeFrequency: "daily", priority: 0.95 },
     { url: `${BASE}/organisers/`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE}/funding/`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/festivals/`, lastModified: now, changeFrequency: "weekly", priority: 0.95 },
     { url: `${BASE}/sports/`, lastModified: now, changeFrequency: "weekly", priority: 0.95 },
     { url: `${BASE}/deaf-community/`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },

@@ -322,6 +322,33 @@
       }
     ]
   },
+  "/funding": {
+    "title": "Funding bids and tenders",
+    "points": [
+      {
+        "icon": "/icons/easy-read/bsl-interpreter.png",
+        "text": "Are you asking a funder for money for a project? You can add the cost of BSL interpreters."
+      },
+      {
+        "icon": "📝",
+        "text": "We give you a written price. You add it to your funding form."
+      },
+      {
+        "icon": "📋",
+        "text": "Are you bidding for a contract? We can give you a price for your bid."
+      },
+      {
+        "icon": "📍",
+        "text": "We work across the UK and Ireland. We provide BSL and ISL."
+      }
+    ],
+    "actions": [
+      {
+        "label": "Ask for a quote",
+        "href": "/contact/?enquiry_type=organiser"
+      }
+    ]
+  },
   "/interpreters": {
     "title": "Join Our Interpreter Team",
     "points": [
