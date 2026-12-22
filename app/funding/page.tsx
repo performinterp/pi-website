@@ -37,6 +37,29 @@ const FUNDERS: Array<{ name: string; text: string }> = [
   },
 ];
 
+const FEATURES: Array<{ icon: string; title: string; text: string }> = [
+  {
+    icon: "award",
+    title: "Named in your application",
+    text: "Your bid names an established BSL and ISL provider, not a vague promise of access.",
+  },
+  {
+    icon: "clipboard-check",
+    title: "A written, itemised quote",
+    text: "Interpreters, hours, preparation and travel, ready to attach to your budget.",
+  },
+  {
+    icon: "hand-metal",
+    title: "The interpreting, delivered",
+    text: "When your project goes ahead, our NRCPD-registered interpreters deliver it, and we can report back to your funder afterwards.",
+  },
+  {
+    icon: "users",
+    title: "Your exclusive access consultants",
+    text: "Appoint us as your project\u2019s exclusive Deaf access consultants. We plan and manage all the Deaf access, from the application to the day itself.",
+  },
+];
+
 const FUNDING_FAQS: Array<{ question: string; answer: string }> = [
   {
     question: "Can I include BSL interpreters in an Arts Council England application?",
@@ -165,26 +188,15 @@ export default function FundingPage() {
       <PageHero
         title="BSL interpreters for funded projects and tenders"
         subtitle="Applying to Arts Council England, the BFI or another funder, or bidding for a contract? Name Performance Interpreting as your BSL or ISL provider. We don't just quote: we deliver the interpreting, and can be your exclusive access consultants."
-        backgroundImage="/images/theatre-interpreting.jpg"
+        backgroundImage="/images/PI-interpreter-2.jpg"
       />
 
       <EasyReadSummary page={getEasyRead("/funding")} />
 
-      {/* ─── What you get ─────────────────────────────────── */}
+      {/* ─── Your BSL provider ──────────────────────────── */}
       <section className="section-padding section-gap">
         <div className="grid items-center gap-10 md:grid-cols-2 md:gap-16">
           <AnimateIn>
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-              <Image
-                src="/images/interpreter-closeup.jpg"
-                alt="BSL interpreter signing during a performance"
-                fill
-                className="object-cover"
-              />
-            </div>
-          </AnimateIn>
-
-          <AnimateIn delay={150}>
             <div>
               <p className="text-xs font-semibold uppercase tracking-widest text-pi-gold-dark">
                 Your BSL provider
@@ -193,49 +205,39 @@ export default function FundingPage() {
                 Not just a quote: we provide the service
               </h2>
               <p className="mt-5 text-lg leading-relaxed text-pi-ink/80">
-                Performance Interpreting is the UK and Ireland&rsquo;s largest, award-winning performance interpreting provider. We provide BSL and ISL interpreters for concerts, festivals, theatre, comedy, sport, film screenings and live events. Name us as your preferred supplier in your funding application or tender. We give you the written quote, provide the interpreters, and can act as your exclusive Deaf access consultants for the whole project.
+                Performance Interpreting is the UK and Ireland&rsquo;s largest, award-winning performance interpreting provider. We provide BSL and ISL interpreters for concerts, festivals, theatre, comedy, sport, film screenings and live events.
               </p>
-
-              <div className="mt-8 space-y-5">
-                <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-pi-gold/10">
-                    <Icon name="award" size={18} className="text-pi-gold" />
-                  </div>
-                  <div>
-                    <h3 className="text-sm font-semibold text-pi-ink">Named in your application</h3>
-                    <p className="mt-0.5 text-base text-pi-ink/65">Your bid names an established BSL and ISL provider, not a vague promise of access.</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-pi-gold/10">
-                    <Icon name="clipboard-check" size={18} className="text-pi-gold" />
-                  </div>
-                  <div>
-                    <h3 className="text-sm font-semibold text-pi-ink">A written, itemised quote</h3>
-                    <p className="mt-0.5 text-base text-pi-ink/65">Interpreters, hours, preparation and travel, ready to attach to your budget.</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-pi-gold/10">
-                    <Icon name="hand-metal" size={18} className="text-pi-gold" />
-                  </div>
-                  <div>
-                    <h3 className="text-sm font-semibold text-pi-ink">The interpreting, delivered</h3>
-                    <p className="mt-0.5 text-base text-pi-ink/65">When your project goes ahead, our NRCPD-registered interpreters deliver it, and we can report back to your funder afterwards.</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-pi-gold/10">
-                    <Icon name="users" size={18} className="text-pi-gold" />
-                  </div>
-                  <div>
-                    <h3 className="text-sm font-semibold text-pi-ink">Your exclusive access consultants</h3>
-                    <p className="mt-0.5 text-base text-pi-ink/65">Appoint us as your project&rsquo;s exclusive Deaf access consultants. We plan and manage all the Deaf access, from the application to the day itself.</p>
-                  </div>
-                </div>
-              </div>
+              <p className="mt-4 text-lg leading-relaxed text-pi-ink/80">
+                Name us as your preferred supplier in your funding application or tender. We give you the written quote, provide the interpreters, and can act as your exclusive Deaf access consultants for the whole project.
+              </p>
             </div>
           </AnimateIn>
+
+          <AnimateIn delay={150}>
+            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+              <Image
+                src="/images/pi-stand.jpg"
+                alt="Performance Interpreting's British Sign Language interpreters stand at a festival, with an interpreter signing"
+                fill
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+          </AnimateIn>
+        </div>
+
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {FEATURES.map((f, i) => (
+            <AnimateIn key={f.title} delay={i * 80}>
+              <div className="h-full rounded-2xl border border-pi-ink/10 bg-white p-6">
+                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-pi-gold/10">
+                  <Icon name={f.icon} size={18} className="text-pi-gold" />
+                </div>
+                <h3 className="mt-4 text-base font-semibold text-pi-ink">{f.title}</h3>
+                <p className="mt-2 text-base leading-relaxed text-pi-ink/70">{f.text}</p>
+              </div>
+            </AnimateIn>
+          ))}
         </div>
       </section>
 
@@ -268,26 +270,40 @@ export default function FundingPage() {
 
       {/* ─── Tenders ──────────────────────────────────────── */}
       <section className="section-padding section-gap">
-        <AnimateIn>
-          <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-widest text-pi-gold-dark">
-              Tenders and procurement
-            </p>
-            <h2 className="mt-3 font-display text-2xl leading-snug text-pi-ink md:text-3xl">
-              BSL and ISL interpreting for tenders
-            </h2>
-            <p className="mt-5 text-lg leading-relaxed text-pi-ink/80">
-              Bidding for an event contract? Name Performance Interpreting as your BSL and ISL provider. We give agencies and producers pricing at tender stage, and deliver the interpreting if you win. We can also act as your exclusive access consultants for the contract. Buying interpreting through a tender? Send it to us and we will respond.
-            </p>
-            <p className="mt-4 text-lg leading-relaxed text-pi-ink/80">
-              All our interpreters are on the NRCPD register. See how we work with{" "}
-              <Link href="/organisers" className="font-semibold text-pi-accent underline decoration-2 underline-offset-2 hover:text-pi-ink">
-                event organisers
-              </Link>
-              .
-            </p>
-          </div>
-        </AnimateIn>
+        <div className="grid items-center gap-10 md:grid-cols-2 md:gap-16">
+          <AnimateIn className="order-last md:order-first">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+              <Image
+                src="/images/interpreter-festival.jpg"
+                alt="BSL interpreter signing on site at a live event"
+                fill
+                sizes="(min-width: 768px) 50vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+          </AnimateIn>
+
+          <AnimateIn delay={150}>
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-widest text-pi-gold-dark">
+                Tenders and procurement
+              </p>
+              <h2 className="mt-3 font-display text-2xl leading-snug text-pi-ink md:text-3xl">
+                BSL and ISL interpreting for tenders
+              </h2>
+              <p className="mt-5 text-lg leading-relaxed text-pi-ink/80">
+                Bidding for an event contract? Name Performance Interpreting as your BSL and ISL provider. We give agencies and producers pricing at tender stage, and deliver the interpreting if you win. We can also act as your exclusive access consultants for the contract.
+              </p>
+              <p className="mt-4 text-lg leading-relaxed text-pi-ink/80">
+                Buying interpreting through a tender? Send it to us and we will respond. All our interpreters are on the NRCPD register. See how we work with{" "}
+                <Link href="/organisers" className="font-semibold text-pi-accent underline decoration-2 underline-offset-2 hover:text-pi-ink">
+                  event organisers
+                </Link>
+                .
+              </p>
+            </div>
+          </AnimateIn>
+        </div>
       </section>
 
       {/* FAQs — visible accordion mirrored by FAQPage schema above */}
