@@ -2,7 +2,7 @@
 
 > The UK and Ireland's largest, award-winning performance interpreting provider, working across music, sport, festivals, broadcast and political domains.
 
-Performance Interpreting is the UK and Ireland's largest, award-winning provider of performance interpreters across multi-sector domains, delivering British Sign Language (BSL) and Irish Sign Language (ISL) access for concerts, festivals, sport, arenas, comedy, political events and live broadcast. Founded in 2017, an inaugural Signature Hall of Fame inductee (2022) and the appointed Deaf Access provider for the 2023 King's Coronation. PI operates as a Deaf access consultancy — designing the entire access experience, not just supplying interpreters.
+Performance Interpreting is the UK and Ireland's largest, award-winning provider of performance interpreters across multi-sector domains, delivering British Sign Language (BSL) and Irish Sign Language (ISL) access for concerts, festivals, sport, arenas, comedy, political events and live broadcast. Founded in 2017, an inaugural Signature Hall of Fame inductee (2022) and the appointed Deaf Access provider for the 2023 King's Coronation. PI operates as a Deaf and Deafblind access consultancy — designing the entire access experience, not just supplying interpreters.
 
 ## Services
 
@@ -11,8 +11,9 @@ Performance Interpreting is the UK and Ireland's largest, award-winning provider
 - **Deaf Access Consultancy**: End-to-end access planning — legal compliance advisory (Equality Act 2010), access audits, interpreter team design, production coordination and on-site management.
 - **Funding Bids and Tenders**: Name PI as the BSL or ISL interpreting provider in a funding application (Arts Council England, BFI and other funders) or a tender. PI gives a written quote for the access budget, then delivers the interpreting. https://performanceinterpreting.co.uk/funding/
 - **Full Access Packages**: Complete access coordination including BSL, ISL, live captions and induction loop systems.
+- **Deafblind Access**: PI works with Deafblind audiences and people with Usher syndrome. Approaches include hands-on signing, close-vision signing, sighted-guide support and pre-event briefings, planned around each person. https://performanceinterpreting.co.uk/accessibility/#deafblind
 - **PI Academy**: NRCPD-approved CPD training, mentoring and professional development for interpreters.
-- **PI Events App**: Free app for Deaf attendees — interpreted event listings, on-site support tools, communication cards, speech-to-text, and post-event feedback.
+- **PI Events App**: Free app for Deaf and Deafblind attendees — interpreted event listings, on-site support tools, communication cards, speech-to-text, and post-event feedback.
 
 ## Key Facts
 
@@ -47,8 +48,8 @@ Pricing is based on event type, duration, venue and interpreter team size. Conta
 
 - [Festival Sign Language Access](https://performanceinterpreting.co.uk/festivals/): BSL and ISL interpretation at the UK and Ireland's biggest festivals — Reading, Leeds, Download, Latitude, Wilderness, Camp Bestival, BST Hyde Park, BBC Radio 1's Big Weekend, Brighton Pride, London Pride, Electric Picnic and more. Includes the full festival roster, organiser service breakdown, attendee feedback form (BSL/ISL video upload + written), and the Equality Act 2010 legal context.
 - [Sport Sign Language Access](https://performanceinterpreting.co.uk/sports/): BSL and ISL interpretation at the UK and Ireland's biggest sporting events — Premier League fixtures at Arsenal, Chelsea, Fulham and West Ham, Wembley Stadium cup finals (PI is the appointed Deaf Access provider), UEFA tournaments, The FA, England Netball internationals, NFL UK, and broadcast sport. Includes the full club/league roster, match-day service breakdown, fan feedback form, and stadium production integration detail.
-- [For Event Organisers](https://performanceinterpreting.co.uk/organisers/): Deaf access consultancy and BSL interpreter services for event organisers, festivals, venues and broadcasters.
-- [For the Deaf Community](https://performanceinterpreting.co.uk/deaf-community/): How Deaf BSL and ISL users discover, request, and feed back on interpreted events.
+- [For Event Organisers](https://performanceinterpreting.co.uk/organisers/): Deaf and Deafblind access consultancy and BSL interpreter services for event organisers, festivals, venues and broadcasters.
+- [For the Deaf Community](https://performanceinterpreting.co.uk/deaf-community/): How Deaf and Deafblind BSL and ISL users discover, request, and feed back on interpreted events.
 - [For Interpreters](https://performanceinterpreting.co.uk/interpreters/): Working as a performance interpreter with PI — festival training, mentorship and bookings.
 - [Events Feed](https://performanceinterpreting.co.uk/events/): Searchable feed of upcoming BSL and ISL interpreted events across the UK and Ireland.
 - [Venues](https://performanceinterpreting.co.uk/venues/): BSL and ISL access at over 100 UK and Ireland venues including The O2, Wembley Stadium, Royal Albert Hall, Croke Park, OVO Hydro and Southbank Centre.

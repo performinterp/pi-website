@@ -49,6 +49,7 @@ export default function AccessibilityPage() {
       {page.sections.map((section, i) => (
         <ContentSection
           key={section.heading ?? i}
+          id={section.id}
           label={section.label}
           heading={section.heading}
           body={section.body}

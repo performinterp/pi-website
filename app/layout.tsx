@@ -173,6 +173,7 @@ export default function RootLayout({
                 "BSL interpreting",
                 "ISL interpreting",
                 "Deaf access consultancy",
+                "Deafblind access",
                 "live event interpreting",
                 "festival interpreting",
                 "sport interpreting",

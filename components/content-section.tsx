@@ -3,6 +3,7 @@ import AnimateIn from "./animate-in";
 import Icon from "./icon";
 
 interface ContentSectionProps {
+  id?: string;
   label?: string;
   heading?: string;
   body: string[];
@@ -17,6 +18,7 @@ interface ContentSectionProps {
 }
 
 export default function ContentSection({
+  id,
   label,
   heading,
   body,
@@ -32,7 +34,7 @@ export default function ContentSection({
   const hasImage = Boolean(image);
 
   return (
-    <section className="section-padding pt-10 pb-14 md:pt-12 md:pb-20">
+    <section id={id} className="scroll-mt-24 section-padding pt-10 pb-14 md:pt-12 md:pb-20">
       <div className={`mx-auto border-t border-pi-ink/10 pt-10 md:pt-12 ${hasImage ? "max-w-6xl" : "max-w-4xl"}`}>
         <AnimateIn>
           {label && (

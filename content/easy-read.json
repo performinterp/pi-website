@@ -56,6 +56,10 @@
       {
         "icon": "✉️",
         "text": "Ask for an interpreter at an event. Use the app or this website."
+      },
+      {
+        "icon": "🤝",
+        "text": "Are you Deafblind? We can plan support just for you. Tell us before the event."
       }
     ],
     "actions": [

@@ -7,6 +7,7 @@ import { getEasyRead } from "@/lib/content";
 import AnimateIn from "@/components/animate-in";
 import AppStoreButtons from "@/components/app-store-buttons";
 import AppScreenshotCarousel from "@/components/app-screenshot-carousel";
+import DeafblindAccess from "@/components/deafblind-access";
 import ReviewCarousel from "@/components/review-carousel";
 import MobileTestimonialsCarousel from "@/components/mobile-testimonials-carousel";
 import MobileEventCard from "@/components/mobile-event-card";
@@ -395,6 +396,8 @@ export default function DeafCommunityPage() {
           </div>
         </AnimateIn>
       </section>
+
+      <DeafblindAccess audience="community" />
 
       {/* ─── Volunteering ─────────────────────────────────── */}
       <section className="section-padding section-gap bg-pi-canvas-soft">

@@ -133,6 +133,7 @@ export interface PageContent {
   heroImage: string;
   metaDescription: string;
   sections: {
+    id?: string;
     heading?: string;
     label?: string;
     body: string[];

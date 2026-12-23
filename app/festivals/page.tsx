@@ -7,6 +7,8 @@ import { getEasyRead } from "@/lib/content";
 import ContactCta from "@/components/contact-cta";
 import AnimateIn from "@/components/animate-in";
 import Icon from "@/components/icon";
+import FundingSignpost from "@/components/funding-signpost";
+import DeafblindAccess from "@/components/deafblind-access";
 import MobileTestimonialsCarousel from "@/components/mobile-testimonials-carousel";
 import VideoFeedback from "@/components/video-feedback";
 import { jsonLd } from "@/lib/json-ld";
@@ -409,7 +411,7 @@ export default function FestivalsPage() {
 
       <PageHero
         title="Festival Sign Language Access"
-        subtitle="BSL and ISL interpretation at the UK and Ireland's biggest festivals - designed, staffed and delivered end-to-end."
+        subtitle="BSL and ISL interpretation for Deaf and Deafblind festival-goers at the UK and Ireland's biggest festivals - designed, staffed and delivered end-to-end."
         backgroundImage="/images/festival-signing.jpg"
       />
 
@@ -574,6 +576,8 @@ export default function FestivalsPage() {
         </div>
       </section>
 
+      <DeafblindAccess audience="community" />
+
       {/* ─── For organisers - service breakdown ────────────────────── */}
       <section className="section-padding section-gap bg-pi-canvas-soft">
         <div className="grid items-center gap-10 md:grid-cols-2 md:gap-16">
@@ -659,6 +663,8 @@ export default function FestivalsPage() {
           </AnimateIn>
         </div>
       </section>
+
+      <FundingSignpost heading="Applying for funding for your festival?" />
 
       {/* ─── Authority signal - Little Mix / Equality Act ──────────── */}
       <section className="section-padding section-gap">
