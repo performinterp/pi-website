@@ -307,7 +307,7 @@ export default function FundingPage() {
       </section>
 
       {/* FAQs — visible accordion mirrored by FAQPage schema above */}
-      <section className="section-padding pb-12 bg-white">
+      <section className="section-padding section-gap bg-white">
         <div className="max-w-3xl mx-auto">
           <AnimateIn>
             <h2 className="font-display text-2xl font-bold text-center mb-8 text-pi-ink md:text-3xl">
