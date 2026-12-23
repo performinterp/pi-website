@@ -411,7 +411,7 @@ export default function FestivalsPage() {
 
       <PageHero
         title="Festival Sign Language Access"
-        subtitle="BSL and ISL interpretation for Deaf and Deafblind festival-goers at the UK and Ireland's biggest festivals - designed, staffed and delivered end-to-end."
+        subtitle="BSL and ISL interpretation at the UK and Ireland's biggest festivals, and Deafblind access on request - designed, staffed and delivered end-to-end."
         backgroundImage="/images/festival-signing.jpg"
       />
 
