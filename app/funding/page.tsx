@@ -12,10 +12,29 @@ const PAGE_URL = "https://performanceinterpreting.co.uk/funding/";
 const QUOTE_HREF = "/contact/?enquiry_type=organiser";
 
 export const metadata: Metadata = {
-  title: "BSL Interpreters for Funded Projects and Tenders - Performance Interpreting",
+  title: "BSL Interpreters: Funding Bids & Tenders - Performance Interpreting",
   description:
-    "Name Performance Interpreting as the BSL or ISL provider in your funding bid or tender. Interpreters for concerts, festivals, theatre, film and other live events across the UK and Ireland.",
+    "Name Performance Interpreting as the BSL or ISL provider in your funding bid or tender. Interpreters for live events across the UK and Ireland.",
   alternates: { canonical: PAGE_URL },
+  openGraph: {
+    title: "BSL Interpreters for Funding Bids and Tenders - Performance Interpreting",
+    description:
+      "Name us as your BSL or ISL provider in your funding application or tender. We quote, provide the interpreters, and can be your exclusive access consultants.",
+    url: PAGE_URL,
+    siteName: "Performance Interpreting",
+    locale: "en_GB",
+    type: "website",
+    images: [
+      { url: "/images/interpreter-festival.jpg", width: 2400, height: 1600, alt: "BSL interpreter signing on site at a live event" },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BSL Interpreters for Funding Bids and Tenders - Performance Interpreting",
+    description:
+      "Name us as your BSL or ISL provider in your funding application or tender. We quote, provide the interpreters, and can be your exclusive access consultants.",
+    images: ["/images/interpreter-festival.jpg"],
+  },
 };
 
 const FUNDERS: Array<{ name: string; text: string }> = [
