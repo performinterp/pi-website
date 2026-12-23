@@ -138,12 +138,19 @@ export default function Footer() {
       {/* Bottom bar - combined company + copyright on a single subtle band */}
       <div className="bg-pi-deep/60 section-padding py-6">
         <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
-          <p className="max-w-2xl text-xs leading-relaxed text-white/55">
-            Performance Interpreting Ltd is registered in England and Wales. Company
-            No. 10684652. VAT No. 265 5979 48. Registered office: Onega House, 112
-            Main Road, Sidcup, United Kingdom, DA14 6NE. The PI logo is a trade
-            mark of Performance Interpreting Ltd (UK application UK00004458619).
-          </p>
+          <div className="max-w-2xl space-y-2 text-xs leading-relaxed text-white/55">
+            <p>
+              Performance Interpreting Ltd is registered in England and Wales. Company
+              No. 10684652. VAT No. 265 5979 48. Registered office: Onega House, 112
+              Main Road, Sidcup, United Kingdom, DA14 6NE. The PI logo is a trade
+              mark of Performance Interpreting Ltd (UK application UK00004458619).
+            </p>
+            <p>
+              We try to keep information on this website current. Details and
+              advice can change at any time. We update the site as quickly as we
+              can once we are aware of a change.
+            </p>
+          </div>
           <div className="flex flex-col gap-2 md:items-end md:text-right">
             <p className="text-xs text-white/65">
               &copy; {new Date().getFullYear()} Performance Interpreting Ltd
